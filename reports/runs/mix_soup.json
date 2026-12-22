@@ -1,0 +1,27 @@
+{
+ "ckpt": "models/runs/r1/last.pt,models/runs/r2/last.pt",
+ "rows": [
+  {
+   "mix": "0.1+0.2",
+   "val": {
+    "cer": 2.003,
+    "line_acc": 96.19,
+    "role_acc": {
+     "amount": 97.9,
+     "days": 100.0,
+     "etc": 93.7,
+     "head": 98.7,
+     "name": 96.6,
+     "times": 100.0
+    }
+   },
+   "real_dev": {
+    "cer": 3.535,
+    "line_acc": 77.42,
+    "role_acc": {
+     "text": 77.4
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+[
+ {
+  "label": "공개 모델",
+  "ckpt": "base",
+  "val": 4.578,
+  "val_line_acc": 83.28,
+  "val_roles": {
+   "amount": 80.8,
+   "days": 99.2,
+   "etc": 74.6,
+   "head": 90.6,
+   "name": 79.1,
+   "times": 100.0
+  },
+  "real_dev": 4.105,
+  "real_dev_line_acc": 77.42
+ },
+ {
+  "label": "1회차",
+  "ckpt": "r1",
+  "val": 3.245,
+  "val_line_acc": 88.28,
+  "val_roles": {
+   "amount": 96.2,
+   "days": 99.2,
+   "etc": 89.6,
+   "head": 69.1,
+   "name": 75.7,
+   "times": 100.0
+  },
+  "real_dev": 22.463,
+  "real_dev_line_acc": 29.03
+ },
+ {
+  "label": "2회차",
+  "ckpt": "r2",
+  "val": 3.496,
+  "val_line_acc": 86.96,
+  "val_roles": {
+   "amount": 97.9,
+   "days": 99.6,
+   "etc": 83.1,
+   "head": 79.9,
+   "name": 74.5,
+   "times": 100.0
+  },
+  "real_dev": 19.156,
+  "real_dev_line_acc": 30.11
+ },
+ {
+  "label": "3회차",
+  "ckpt": "r3",
+  "val": 1.987,
+  "val_line_acc": 94.78,
+  "val_roles": {
+   "amount": 98.3,
+   "days": 99.2,
+   "etc": 91.9,
+   "head": 95.1,
+   "name": 92.9,
+   "times": 100.0
+  },
+  "real_dev": 4.903,
+  "real_dev_line_acc": 75.27
+ },
+ {
+  "label": "4회차",
+  "ckpt": "r4",
+  "val": 3.836,
+  "val_line_acc": 91.91,
+  "val_roles": {
+   "amount": 94.1,
+   "days": 98.3,
+   "etc": 87.3,
+   "head": 95.1,
+   "name": 92.1,
+   "times": 97.9
+  },
+  "real_dev": 6.956,
+  "real_dev_line_acc": 69.89
+ },
+ {
+  "label": "5회차",
+  "ckpt": "r5",
+  "val": 1.836,
+  "val_line_acc": 95.55,
+  "val_roles": {
+   "amount": 97.9,
+   "days": 99.6,
+   "etc": 93.0,
+   "head": 96.2,
+   "name": 94.1,
+   "times": 100.0
+  },
+  "real_dev": 5.245,
+  "real_dev_line_acc": 73.12
+ },
+ {
+  "label": "최종 (1·2회차를 5%, 15% 섞음)",
+  "ckpt": "m05_15",
+  "val": 2.012,
+  "val_line_acc": 95.0,
+  "val_roles": {
+   "amount": 96.7,
+   "days": 99.6,
+   "etc": 92.2,
+   "head": 96.5,
+   "name": 93.3,
+   "times": 100.0
+  },
+  "real_dev": 3.193,
+  "real_dev_line_acc": 80.65
+ }
+]

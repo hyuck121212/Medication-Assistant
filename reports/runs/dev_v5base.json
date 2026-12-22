@@ -1,0 +1,3539 @@
+{
+ "config": {
+  "data": "synthetic/val",
+  "engine": "onnx",
+  "det": null,
+  "rec": null,
+  "side": 1280,
+  "pre": "none",
+  "conditions": "",
+  "every": 2,
+  "limit": 0,
+  "name": "dev_v5base"
+ },
+ "images": 72,
+ "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+ "results": {
+  "all": {
+   "cer": 4.55,
+   "line_acc": 84.72,
+   "det_recall": 98.55,
+   "name_acc": 89.33,
+   "times_acc": 96.89,
+   "days_acc": 92.44,
+   "amount_acc": 87.11,
+   "med_all_ok": 80.44,
+   "cand_top5": 97.33,
+   "missing": 6.33,
+   "wrong_confirmed": 0.11,
+   "check_rate": 12.89,
+   "extra_meds": 8,
+   "meds": 225,
+   "p50_s": 0.884,
+   "p95_s": 1.059
+  },
+  "cond:clean": {
+   "cer": 1.04,
+   "line_acc": 92.41,
+   "det_recall": 100.0,
+   "name_acc": 100.0,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 92.0,
+   "med_all_ok": 92.0,
+   "cand_top5": 100.0,
+   "missing": 2.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 9.0,
+   "extra_meds": 0,
+   "meds": 25,
+   "p50_s": 0.914,
+   "p95_s": 1.033
+  },
+  "layout:photo_table": {
+   "cer": 4.55,
+   "line_acc": 84.72,
+   "det_recall": 98.55,
+   "name_acc": 89.33,
+   "times_acc": 96.89,
+   "days_acc": 92.44,
+   "amount_acc": 87.11,
+   "med_all_ok": 80.44,
+   "cand_top5": 97.33,
+   "missing": 6.33,
+   "wrong_confirmed": 0.11,
+   "check_rate": 12.89,
+   "extra_meds": 8,
+   "meds": 225,
+   "p50_s": 0.884,
+   "p95_s": 1.059
+  },
+  "cond:rotate": {
+   "cer": 1.22,
+   "line_acc": 91.14,
+   "det_recall": 100.0,
+   "name_acc": 100.0,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 88.0,
+   "med_all_ok": 88.0,
+   "cand_top5": 100.0,
+   "missing": 3.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 13.0,
+   "extra_meds": 3,
+   "meds": 25,
+   "p50_s": 0.884,
+   "p95_s": 1.08
+  },
+  "cond:perspective": {
+   "cer": 1.1,
+   "line_acc": 91.98,
+   "det_recall": 100.0,
+   "name_acc": 100.0,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 96.0,
+   "med_all_ok": 96.0,
+   "cand_top5": 100.0,
+   "missing": 1.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 8.0,
+   "extra_meds": 0,
+   "meds": 25,
+   "p50_s": 0.907,
+   "p95_s": 1.047
+  },
+  "cond:shadow": {
+   "cer": 0.75,
+   "line_acc": 94.51,
+   "det_recall": 100.0,
+   "name_acc": 100.0,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 96.0,
+   "med_all_ok": 96.0,
+   "cand_top5": 100.0,
+   "missing": 1.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 10.0,
+   "extra_meds": 0,
+   "meds": 25,
+   "p50_s": 0.893,
+   "p95_s": 1.028
+  },
+  "cond:glare": {
+   "cer": 1.28,
+   "line_acc": 90.72,
+   "det_recall": 100.0,
+   "name_acc": 96.0,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 92.0,
+   "med_all_ok": 88.0,
+   "cand_top5": 100.0,
+   "missing": 2.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 9.0,
+   "extra_meds": 0,
+   "meds": 25,
+   "p50_s": 0.891,
+   "p95_s": 1.106
+  },
+  "cond:blur": {
+   "cer": 7.84,
+   "line_acc": 70.46,
+   "det_recall": 100.0,
+   "name_acc": 68.0,
+   "times_acc": 100.0,
+   "days_acc": 76.0,
+   "amount_acc": 76.0,
+   "med_all_ok": 56.0,
+   "cand_top5": 96.0,
+   "missing": 12.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 21.0,
+   "extra_meds": 2,
+   "meds": 25,
+   "p50_s": 0.854,
+   "p95_s": 0.969
+  },
+  "cond:lowres": {
+   "cer": 4.35,
+   "line_acc": 77.22,
+   "det_recall": 99.58,
+   "name_acc": 84.0,
+   "times_acc": 100.0,
+   "days_acc": 84.0,
+   "amount_acc": 88.0,
+   "med_all_ok": 64.0,
+   "cand_top5": 100.0,
+   "missing": 7.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 17.0,
+   "extra_meds": 0,
+   "meds": 25,
+   "p50_s": 0.878,
+   "p95_s": 1.013
+  },
+  "cond:crumple": {
+   "cer": 1.39,
+   "line_acc": 89.87,
+   "det_recall": 100.0,
+   "name_acc": 100.0,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 92.0,
+   "med_all_ok": 92.0,
+   "cand_top5": 100.0,
+   "missing": 2.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 10.0,
+   "extra_meds": 2,
+   "meds": 25,
+   "p50_s": 0.857,
+   "p95_s": 1.008
+  },
+  "cond:mixed": {
+   "cer": 22.0,
+   "line_acc": 64.14,
+   "det_recall": 87.34,
+   "name_acc": 56.0,
+   "times_acc": 72.0,
+   "days_acc": 72.0,
+   "amount_acc": 64.0,
+   "med_all_ok": 52.0,
+   "cand_top5": 80.0,
+   "missing": 27.0,
+   "wrong_confirmed": 1.0,
+   "check_rate": 19.0,
+   "extra_meds": 1,
+   "meds": 25,
+   "p50_s": 0.852,
+   "p95_s": 1.003
+  }
+ },
+ "details": [
+  {
+   "image": "val_00000_photo_table_clean.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "·졸릴 수 있으니 운전에 주의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00000_photo_table_rotate.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "·직사광선을 피해 실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "•졸릴 수 있으니 운전에 주의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00000_photo_table_perspective.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "·직사광선을 피해 실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00000_photo_table_shadow.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "·졸릴 수 있으니 운전에 주의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00000_photo_table_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "·졸릴 수 있으니 운전에 주의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00000_photo_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※테스트용 가상 생품(실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해 실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "·졸립 수 있으니 운전에 주의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL, 000-0000-0000"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00000_photo_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※테스트용 가상 샘품(실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "·직사광선을 피해실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "·졸릴 수 있으니 운전에 주의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00000_photo_table_crumple.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "·직사광선을 피해 실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "·졸릴 수 있으니 운전에 주의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00000_photo_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※테스트용 가상 생품(실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "텔로살탄플러스정40/12.5mg",
+     "pred": "델로살탄플러스정40/12.5mg"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "·직사광선을 피해 실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "·좋릴 수 있으니 운전에 주의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "텔로살탄플러스정40/12.5mg",
+      "times": 2,
+      "days": 28,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "델로살탄플러스정40/12.5mg",
+       "check",
+       "델로살탄플러스정40/12.5mg"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       28,
+       "ok",
+       "28일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00002_photo_table_clean.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "•씽거나 부수지 말고삼켜서 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수있으니 운전에 주의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께복용하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00002_photo_table_rotate.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전에 주의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께복용하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00002_photo_table_perspective.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화를돌는 약"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00002_photo_table_shadow.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화를 돌는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전에 주의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00002_photo_table_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "•씹거나 부수지 말고삼켜서 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수있으니 운전에 주의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00002_photo_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "name",
+     "gt": "모노루카츄정4mg(몬테루카스트나트륨)",
+     "pred": "모노루카쥬정4mg(몬테루카스트나트륨)"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소파를 돌는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "·쉽거나 부수지 말고 삼켜서 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 불과 함께 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL. 000-0000-0000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "모노루카츄정4mg(몬테루카스트나트륨)",
+      "times": 1,
+      "days": 5,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "모노루카쥬정4mg(몬테루카스트나트륨)",
+       "check",
+       "모노루카쥬정4mg(몬테루카스트나트륨)"
+      ],
+      "times": [
+       1,
+       "ok",
+       "1"
+      ],
+      "days": [
+       5,
+       "ok",
+       "5"
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00002_photo_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "name",
+     "gt": "모노루카츄정4mg(몬테루카스트나트륨)",
+     "pred": "모노루카추정4mg(몬테루카스트나트륨)"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화를돌는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씽거나 부수지 말고삼켜서 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴수 있으니 운전에 주의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께복용하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "모노루카츄정4mg(몬테루카스트나트륨)",
+      "times": 1,
+      "days": 5,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "모노루카추정4mg(몬테루카스트나트륨)",
+       "check",
+       "모노루카추정4mg(몬테루카스트나트륨)"
+      ],
+      "times": [
+       1,
+       "ok",
+       "1"
+      ],
+      "days": [
+       5,
+       "ok",
+       "5"
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00002_photo_table_crumple.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "•씹거나 부수지 말고 삼켜서 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전에 주의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00002_photo_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "조제일자 2026-04-26",
+     "pred": "조개일42005-0436"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": ""
+    },
+    {
+     "role": "head",
+     "gt": "약품명 / 효능",
+     "pred": "백에/초)"
+    },
+    {
+     "role": "head",
+     "gt": "1회량",
+     "pred": ""
+    },
+    {
+     "role": "head",
+     "gt": "1일횟수",
+     "pred": ""
+    },
+    {
+     "role": "head",
+     "gt": "총일수",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "모노루카츄정4mg(몬테루카스트나트륨)",
+     "pred": "노"
+    },
+    {
+     "role": "etc",
+     "gt": "어지러움 완화",
+     "pred": ""
+    },
+    {
+     "role": "amount",
+     "gt": "0.25",
+     "pred": ""
+    },
+    {
+     "role": "times",
+     "gt": "1",
+     "pred": ""
+    },
+    {
+     "role": "days",
+     "gt": "5",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "한신맥담산",
+     "pred": "반신백당선"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": ""
+    },
+    {
+     "role": "amount",
+     "gt": "2.00",
+     "pred": ""
+    },
+    {
+     "role": "times",
+     "gt": "1",
+     "pred": ""
+    },
+    {
+     "role": "days",
+     "gt": "7",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "청계란소프라졸정15mg",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "어지러움 완화",
+     "pred": ""
+    },
+    {
+     "role": "amount",
+     "gt": "1",
+     "pred": ""
+    },
+    {
+     "role": "times",
+     "gt": "3",
+     "pred": ""
+    },
+    {
+     "role": "days",
+     "gt": "30",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "-"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "샘플종로약국",
+     "pred": "생출종로백국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TML"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": ""
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "모노루카츄정4mg(몬테루카스트나트륨)",
+      "times": 1,
+      "days": 5,
+      "amount": "0.25"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "한신맥담산",
+      "times": 1,
+      "days": 7,
+      "amount": "2"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "청계란소프라졸정15mg",
+      "times": 3,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": null
+    }
+   ]
+  },
+  {
+   "image": "val_00004_photo_table_clean.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_rotate.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_perspective.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "•씽거나 부수지 말고 삼켜서복용하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_shadow.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을피해 실온에 보관하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "위산문비 억제제"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해 실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※테스트용 까상 셀플(실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "비브락스정",
+     "pred": "비에락스정"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "위산분비 역제제"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "유장운동 조절제"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "적사광산을 피해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 할께 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "·접겨나 부수지 발고 삼켜서 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL. 000-0000-0000"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 역사에게 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "비브락스정",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "비에락스정",
+       "check",
+       "비에락스정"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       4,
+       "ok",
+       "4일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00004_photo_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※테스트용 가상 생품(실제 처방 아님)"
+    },
+    {
+     "role": "head",
+     "gt": "총일수",
+     "pred": "총입수"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "위장운동 조정제"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "위장운동 조정제"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해 실은에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 음과 함께 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "•법거나 부수지말고삼켜서 복용하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "페니목스정500mg",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "페니목스정500mg",
+       "check",
+       "페니목스정500mg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "비브락스정",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "비브락스정",
+       "check",
+       "비브락스정"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "디오탄플러스정",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "디오탄플러스정",
+       "ok",
+       "디오탄플러스정"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00004_photo_table_crumple.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해 실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "•씽거나 부수지말고삼켜서 복용하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "테스트용 가상 생플(심제 처방 아님)"
+    },
+    {
+     "role": "head",
+     "gt": "1일횟수",
+     "pred": "1일윗수"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해 실은에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 용과 함께복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "법거나부수지 말고삼켜서 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL, 000-0000-0000"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00006_photo_table_clean.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전에 주의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00006_photo_table_rotate.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전에 주의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00006_photo_table_perspective.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전에 주의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00006_photo_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00006_photo_table_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "name",
+     "gt": "유마프론캡슐1.5밀리그램",
+     "pred": "유마프론캡술1.5밀리그램"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "•씹거나 부수지 말고삼켜서 복용하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "유마프론캡슐1.5밀리그램",
+      "times": 3,
+      "days": 30,
+      "amount": "2"
+     },
+     "pred": {
+      "name": [
+       "유마프론캡술1.5밀리그램",
+       "check",
+       "유마프론캡술1.5밀리그램"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30"
+      ],
+      "amount": [
+       2.0,
+       "ok",
+       "2.00"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00006_photo_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※테스트용 가상생플(실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "유마프론캡슐1.5밀리그램",
+     "pred": "유마프론캡슬1.5밀리그램"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화를돌는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "알레르기 증상 완화",
+     "pred": "알례르기 증상 완화"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "했당을낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "·쉽거나 부수지 말고 삼켜서 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL.000-0000-0000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "유마프론캡슐1.5밀리그램",
+      "times": 3,
+      "days": 30,
+      "amount": "2"
+     },
+     "pred": {
+      "name": [
+       "유마프론캡슬1.5밀리그램",
+       "check",
+       "유마프론캡슬1.5밀리그램"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30"
+      ],
+      "amount": [
+       2.0,
+       "check",
+       "2.00"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00006_photo_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※테스트용 가상 샘품(실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "유마프론캡슐1.5밀리그램",
+     "pred": "유마프론캡습1.5밀리그램"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화를돌는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "협당을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해 실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전에 주의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "쉽거나 부수지 말고 삼켜서 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL, 000-0000-0000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "유마프론캡슐1.5밀리그램",
+      "times": 3,
+      "days": 30,
+      "amount": "2"
+     },
+     "pred": {
+      "name": [
+       "유마프론캡습1.5밀리그램",
+       "check",
+       "유마프론캡습1.5밀리그램"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30"
+      ],
+      "amount": [
+       2.0,
+       "check",
+       "2.00"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00006_photo_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00006_photo_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "박예시 님",
+     "pred": "박에시 님"
+    },
+    {
+     "role": "etc",
+     "gt": "조제일자 2026-12-09",
+     "pred": "시2026-12-09"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": " ()"
+    },
+    {
+     "role": "head",
+     "gt": "약품명 / 효능",
+     "pred": "백출법/표능"
+    },
+    {
+     "role": "head",
+     "gt": "1회량",
+     "pred": "1"
+    },
+    {
+     "role": "head",
+     "gt": "1일횟수",
+     "pred": "1일"
+    },
+    {
+     "role": "head",
+     "gt": "총일수",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "유마프론캡슐1.5밀리그램",
+     "pred": "유바프15일이그램"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "경진오적산",
+     "pred": "경진도제산"
+    },
+    {
+     "role": "etc",
+     "gt": "알레르기 증상 완화",
+     "pred": " em"
+    },
+    {
+     "role": "amount",
+     "gt": "1.00",
+     "pred": "1,00"
+    },
+    {
+     "role": "times",
+     "gt": "3",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "한불라베린정10mg",
+     "pred": "만불베렁10mg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": ""
+    },
+    {
+     "role": "times",
+     "gt": "3",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "뉴코포지정10/160mg",
+     "pred": "뉴보요지10/160mg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": ""
+    },
+    {
+     "role": "times",
+     "gt": "3",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "예시중앙약국",
+     "pred": "예사중앙막국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "T00 0000000"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "e "
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "유마프론캡슐1.5밀리그램",
+      "times": 3,
+      "days": 30,
+      "amount": "2"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "경진오적산",
+      "times": 3,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "경진도제산",
+       "check",
+       "경진도제산"
+      ],
+      "times": [
+       null,
+       "missing",
+       ""
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "한불라베린정10mg",
+      "times": 3,
+      "days": 7,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "만불베렁10mg",
+       "check",
+       "만불베렁10mg"
+      ],
+      "times": [
+       null,
+       "missing",
+       ""
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "뉴코포지정10/160mg",
+      "times": 3,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "뉴보요지10/160mg",
+       "check",
+       "뉴보요지10/160mg"
+      ],
+      "times": [
+       null,
+       "missing",
+       ""
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_clean.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열 진통, 소염제"
+    },
+    {
+     "role": "etc",
+     "gt": "• 충분한 물과 함께 복용하세요.",
+     "pred": "·충분한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00008_photo_table_rotate.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열 진통,소염제"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캡슬"
+    },
+    {
+     "role": "etc",
+     "gt": "• 충분한 물과 함께 복용하세요.",
+     "pred": "·충분한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "듀로스캡슐60mg",
+      "times": 3,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "듀로스캡슐60mg",
+       "check",
+       "듀로스캡슐60mg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캡슬"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_perspective.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "• 충분한 물과 함께 복용하세요.",
+     "pred": "· 충분한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00008_photo_table_shadow.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화를 돌는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00008_photo_table_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00008_photo_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "테스트용 가상 생를(실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "듀로스캡슐60mg",
+     "pred": "듀로스캡슬60mg"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "법.전통.소제"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1컵순"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화를동는 약"
+    },
+    {
+     "role": "name",
+     "gt": "한중도인승기탕혼합단미엑스산",
+     "pred": "한중도인승기탕혼합단미액스산"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "위장운동조정제"
+    },
+    {
+     "role": "etc",
+     "gt": "• 충분한 물과 함께 복용하세요.",
+     "pred": "·중분한 물과 항께 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 중상이 있으면 약사와 상의하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닫지 않는 곳에 두세요"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL,000-0000-0000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "듀로스캡슐60mg",
+      "times": 3,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "듀로스캡슬60mg",
+       "check",
+       "듀로스캡슬60mg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1컵순"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "한중도인승기탕혼합단미엑스산",
+      "times": 2,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "한중도인승기탕혼합단미액스산",
+       "check",
+       "한중도인승기탕혼합단미액스산"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25포"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※테스트용 가상 생품(실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "듀로스캡슐60mg",
+     "pred": "듀로스캡슬60mg"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열,전통,소염제"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캡슬"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화를돌는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "• 충분한 물과 함께 복용하세요.",
+     "pred": "·충분한 물과 함께복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "듀로스캡슐60mg",
+      "times": 3,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "듀로스캡슬60mg",
+       "check",
+       "듀로스캡슬60mg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캡슬"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_crumple.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열 진통,소염제"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캡술"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화를돌는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "기침, 가래 완화",
+     "pred": "기침가래 완화"
+    },
+    {
+     "role": "etc",
+     "gt": "• 충분한 물과 함께 복용하세요.",
+     "pred": "·충분한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "듀로스캡슐60mg",
+      "times": 3,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "듀로스캡슐60mg",
+       "check",
+       "듀로스캡슐60mg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캡술"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "name",
+     "gt": "듀로스캡슐60mg",
+     "pred": "듀로스캡술60mg"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열전통, 소임제"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캡술"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화을돕는 약"
+    },
+    {
+     "role": "name",
+     "gt": "한중도인승기탕혼합단미엑스산",
+     "pred": "한중도인승기탕혼합단미에스산"
+    },
+    {
+     "role": "name",
+     "gt": "타리엔정10밀리그램(베포타스틴베실산염)",
+     "pred": "타리엔정10밀리그램(베포타스틴베실산염"
+    },
+    {
+     "role": "etc",
+     "gt": "• 충분한 물과 함께 복용하세요.",
+     "pred": "·충분한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "듀로스캡슐60mg",
+      "times": 3,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "듀로스캡술60mg",
+       "check",
+       "듀로스캡술60mg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캡술"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "한중도인승기탕혼합단미엑스산",
+      "times": 2,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "한중도인승기탕혼합단미에스산",
+       "check",
+       "한중도인승기탕혼합단미에스산"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "타리엔정10밀리그램(베포타스틴베실산염)",
+      "times": 3,
+      "days": 90,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "타리엔정10밀리그램(베포타스틴베실산염",
+       "ok",
+       "타리엔정10밀리그램(베포타스틴베실산염"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00010_photo_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00010_photo_table_rotate.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "•직사광선을 피해 실온에보관하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00010_photo_table_perspective.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열,진통소염제"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "•직사광선을 피해 실온에 보관하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00010_photo_table_shadow.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열 진통,소염제"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00010_photo_table_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씹거나 부수지 말고삼켜서 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00010_photo_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "쉽거나 부수지 말고 삼켜서 복용하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00010_photo_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※테스트용 가상생플(실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열, 진동,소업제"
+    },
+    {
+     "role": "days",
+     "gt": "4",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "쉽거나 부수지 말고삼키서 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "·직사광선을 피해 실온에 보관하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "크로낙정(클로닉신리시네이트)",
+      "times": 2,
+      "days": 4,
+      "amount": "2"
+     },
+     "pred": {
+      "name": [
+       "크로낙정(클로닉신리시네이트)",
+       "ok",
+       "크로낙정(클로닉신리시네이트)"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       2.0,
+       "ok",
+       "2.00"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00010_photo_table_crumple.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "•직사광선을 피해실온에 보관하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00010_photo_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※테스트용 가상 생품(실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": ".통소업제"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "할당을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "쉽거나 부수지 말고상켜서 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "·직사광선을 피해 실온에 보관하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00012_photo_table_clean.jpg",
+   "wrong_lines": [
+    {
+     "role": "amount",
+     "gt": "0.5캡슐",
+     "pred": "0.5캡슬"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캡술"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프레칸캡슐50mg(프레가발린)",
+       "check",
+       "프레칸캡슐50mg(프레가발린)"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "0.5캡슬"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "유니브렉스캡슐100mg",
+      "times": 4,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "유니브렉스캡슐100mg",
+       "check",
+       "유니브렉스캡슐100mg"
+      ],
+      "times": [
+       4,
+       "ok",
+       "4회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캡술"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_rotate.jpg",
+   "wrong_lines": [
+    {
+     "role": "amount",
+     "gt": "0.5캡슐",
+     "pred": "0.5캡술"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캡술"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "·직사광선을 피해실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께복용하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프레칸캡슐50mg(프레가발린)",
+       "check",
+       "프레칸캡슐50mg(프레가발린)"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "0.5캡술"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "유니브렉스캡슐100mg",
+      "times": 4,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "유니브렉스캡슐100mg",
+       "check",
+       "유니브렉스캡슐100mg"
+      ],
+      "times": [
+       4,
+       "ok",
+       "4회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캡술"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_perspective.jpg",
+   "wrong_lines": [
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캡술"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "·직사광선을 피해실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "유니브렉스캡슐100mg",
+      "times": 4,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "유니브렉스캡슐100mg",
+       "check",
+       "유니브렉스캡슐100mg"
+      ],
+      "times": [
+       4,
+       "ok",
+       "4회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캡술"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_shadow.jpg",
+   "wrong_lines": [
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캡술"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "·직사광선을 피해 실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과함께 복용하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "유니브렉스캡슐100mg",
+      "times": 4,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "유니브렉스캡슐100mg",
+       "check",
+       "유니브렉스캡슐100mg"
+      ],
+      "times": [
+       4,
+       "ok",
+       "4회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캡술"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "amount",
+     "gt": "0.5캡슐",
+     "pred": "0.5캡슬"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캡술"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프레칸캡슐50mg(프레가발린)",
+       "check",
+       "프레칸캡슐50mg(프레가발린)"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "0.5캡슬"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "유니브렉스캡슐100mg",
+      "times": 4,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "유니브렉스캡슐100mg",
+       "check",
+       "유니브렉스캡슐100mg"
+      ],
+      "times": [
+       4,
+       "ok",
+       "4회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캡술"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "조제일자 2026-08-20",
+     "pred": "조제일자 2026-05-20"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※테스모용 가상 참품 (실태 처방 여님)"
+    },
+    {
+     "role": "head",
+     "gt": "약품명 / 효능",
+     "pred": "약품면/효능"
+    },
+    {
+     "role": "head",
+     "gt": "1회량",
+     "pred": "1화량"
+    },
+    {
+     "role": "head",
+     "gt": "1일횟수",
+     "pred": "1일환수"
+    },
+    {
+     "role": "head",
+     "gt": "총일수",
+     "pred": "공일수"
+    },
+    {
+     "role": "name",
+     "gt": "한솔지실엑스산",
+     "pred": "한솔자살액스산"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "공아스메용용 낮추는 약"
+    },
+    {
+     "role": "amount",
+     "gt": "1포",
+     "pred": "13"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "할담을 낮추는 력"
+    },
+    {
+     "role": "amount",
+     "gt": "1정",
+     "pred": "18"
+    },
+    {
+     "role": "name",
+     "gt": "프레칸캡슐50mg(프레가발린)",
+     "pred": "프레간렵술50hng(프레가발린)"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열,전표,소령제"
+    },
+    {
+     "role": "amount",
+     "gt": "0.5캡슐",
+     "pred": "0.5법순"
+    },
+    {
+     "role": "name",
+     "gt": "유니브렉스캡슐100mg",
+     "pred": "유니브력스럽술100mg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "을낮는 약"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1법순"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "·복사광산을 파해 실문에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 참께 북문하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 중상이 있으면 력사와 성의하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "T8L.000-0000-0000"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "억은 약사에게 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "한솔지실엑스산",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "한솔자살액스산",
+       "check",
+       "한솔자살액스산"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "리토르정20mg",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "리토르정20mg",
+       "check",
+       "리토르정20mg"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프레간렵술50hng(프레가발린)",
+       "check",
+       "프레간렵술50hng(프레가발린)"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "유니브렉스캡슐100mg",
+      "times": 4,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "유니브력스럽술100mg",
+       "check",
+       "유니브력스럽술100mg"
+      ],
+      "times": [
+       4,
+       "ok",
+       "4회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "테스트용 가상 생품(실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "콤레스테플을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "혈당음 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열전동,소업체"
+    },
+    {
+     "role": "amount",
+     "gt": "0.5캡슐",
+     "pred": "0.5캡"
+    },
+    {
+     "role": "name",
+     "gt": "유니브렉스캡슐100mg",
+     "pred": "유니브렉스캡술100mg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "해압음 낮추는 약"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캡"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "·직사광선을 피해 실은에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함에 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상증상이 있으면 약사와 상의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프레칸캡슐50mg(프레가발린)",
+       "check",
+       "프레칸캡슐50mg(프레가발린)"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "0.5캡"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "유니브렉스캡슐100mg",
+      "times": 4,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "유니브렉스캡술100mg",
+       "check",
+       "유니브렉스캡술100mg"
+      ],
+      "times": [
+       4,
+       "ok",
+       "4회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캡"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_crumple.jpg",
+   "wrong_lines": [
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캡술"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "·직사광선을 피해 실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면약사와 상의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "유니브렉스캡슐100mg",
+      "times": 4,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "유니브렉스캡슐100mg",
+       "ok",
+       "유니브렉스캡슐100mg"
+      ],
+      "times": [
+       4,
+       "ok",
+       "4회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캡술"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캡술"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "·직사광선을 피해 실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과함께복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "유니브렉스캡슐100mg",
+      "times": 4,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "유니브렉스캡슐100mg",
+       "check",
+       "유니브렉스캡슐100mg"
+      ],
+      "times": [
+       4,
+       "ok",
+       "4회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캡술"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00014_photo_table_clean.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전에 주의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00014_photo_table_rotate.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전에 주의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00014_photo_table_perspective.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전에 주의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00014_photo_table_shadow.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00014_photo_table_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전에 주의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00014_photo_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※테스트용 가상 생를 (실제 처방 아님)"
+    },
+    {
+     "role": "head",
+     "gt": "1일횟수",
+     "pred": "1일환수"
+    },
+    {
+     "role": "head",
+     "gt": "총일수",
+     "pred": "층일수"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "활당을 낮추는 약"
+    },
+    {
+     "role": "amount",
+     "gt": "1.00",
+     "pred": "1,.00"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "활입을 낮추는 때"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상중상에 있으면약사와 상의하세오"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "애면에 손이 떻지 않는 곳에 두세오"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "질 수 있으니 운전에 주의하세."
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 액사에계 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "로미텔정40/20mg",
+      "times": 2,
+      "days": 3,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "로미텔정40/20mg",
+       "check",
+       "로미텔정40/20mg"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1,.00"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "뉴로엘리트정",
+      "times": 2,
+      "days": 5,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "뉴로엘리트정",
+       "ok",
+       "뉴로엘리트정"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       0.5,
+       "ok",
+       "0.5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00014_photo_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※테스드용 가상 생플(실제 처방 아님)"
+    },
+    {
+     "role": "head",
+     "gt": "1일횟수",
+     "pred": "1일윗수"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전에 주의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL. 000-0000-0000"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00014_photo_table_crumple.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전에 주의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00014_photo_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전에 주의하세요"
+    }
+   ],
+   "bad_fields": []
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "config": {
+  "data": "real/dev",
+  "engine": "onnx",
+  "det": null,
+  "rec": "models/pretrained/korean_PP-OCRv5_mobile_rec_onnx/inference.onnx",
+  "side": 1280,
+  "pre": "none",
+  "conditions": "",
+  "every": 1,
+  "limit": 0,
+  "name": "realdev_base"
+ },
+ "images": 5,
+ "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+ "results": {
+  "all": {
+   "cer": 3.65,
+   "line_acc": 80.65,
+   "det_recall": 95.7,
+   "p50_s": 1.846,
+   "p95_s": 2.436
+  },
+  "cond:real": {
+   "cer": 3.65,
+   "line_acc": 80.65,
+   "det_recall": 95.7,
+   "p50_s": 1.846,
+   "p95_s": 2.436
+  },
+  "layout:receipt": {
+   "cer": 7.39,
+   "line_acc": 70.49,
+   "det_recall": 93.44,
+   "p50_s": 1.453,
+   "p95_s": 2.124
+  },
+  "layout:product_label": {
+   "cer": 0.0,
+   "line_acc": 100.0,
+   "det_recall": 100.0,
+   "p50_s": 2.171,
+   "p95_s": 2.463
+  }
+ }
+}

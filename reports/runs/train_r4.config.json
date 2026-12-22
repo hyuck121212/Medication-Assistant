@@ -1,0 +1,19 @@
+{
+ "train": "train_r1,lines_r2",
+ "val": "val,real_dev",
+ "init": "models/runs/r2/last.pt",
+ "init_mix": 0.25,
+ "out": "r4",
+ "steps": 600,
+ "px": 7000,
+ "lr": 0.0002,
+ "rel_lr": 0.001,
+ "aug": 1.0,
+ "l2sp": 0.0,
+ "keep": "general",
+ "keep_w": 3.0,
+ "keep_px": 2500,
+ "eval_every": 100,
+ "threads": 8,
+ "resume": false
+}

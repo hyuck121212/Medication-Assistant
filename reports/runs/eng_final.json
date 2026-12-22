@@ -1,0 +1,796 @@
+{
+ "config": {
+  "data": "synthetic/val",
+  "engine": "onnx",
+  "det": null,
+  "rec": "models/weights/medbag_rec.onnx",
+  "side": 1280,
+  "pre": "illumination",
+  "conditions": "",
+  "every": 4,
+  "limit": 0,
+  "name": "eng_final"
+ },
+ "images": 36,
+ "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+ "results": {
+  "all": {
+   "cer": 0.87,
+   "line_acc": 95.86,
+   "det_recall": 100.0,
+   "name_acc": 96.83,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 96.83,
+   "med_all_ok": 96.03,
+   "cand_top5": 100.0,
+   "missing": 0.6,
+   "wrong_confirmed": 0.2,
+   "check_rate": 6.55,
+   "extra_meds": 1,
+   "meds": 126,
+   "p50_s": 0.821,
+   "p95_s": 0.947
+  },
+  "cond:clean": {
+   "cer": 0.0,
+   "line_acc": 100.0,
+   "det_recall": 100.0,
+   "name_acc": 100.0,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 100.0,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 3.57,
+   "extra_meds": 0,
+   "meds": 14,
+   "p50_s": 0.856,
+   "p95_s": 0.914
+  },
+  "layout:photo_table": {
+   "cer": 0.87,
+   "line_acc": 95.86,
+   "det_recall": 100.0,
+   "name_acc": 96.83,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 96.83,
+   "med_all_ok": 96.03,
+   "cand_top5": 100.0,
+   "missing": 0.6,
+   "wrong_confirmed": 0.2,
+   "check_rate": 6.55,
+   "extra_meds": 1,
+   "meds": 126,
+   "p50_s": 0.821,
+   "p95_s": 0.947
+  },
+  "cond:rotate": {
+   "cer": 0.0,
+   "line_acc": 100.0,
+   "det_recall": 100.0,
+   "name_acc": 100.0,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 100.0,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 5.36,
+   "extra_meds": 0,
+   "meds": 14,
+   "p50_s": 0.805,
+   "p95_s": 0.912
+  },
+  "cond:perspective": {
+   "cer": 0.0,
+   "line_acc": 100.0,
+   "det_recall": 100.0,
+   "name_acc": 100.0,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 100.0,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 3.57,
+   "extra_meds": 0,
+   "meds": 14,
+   "p50_s": 0.865,
+   "p95_s": 0.903
+  },
+  "cond:shadow": {
+   "cer": 0.0,
+   "line_acc": 100.0,
+   "det_recall": 100.0,
+   "name_acc": 100.0,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 100.0,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 5.36,
+   "extra_meds": 0,
+   "meds": 14,
+   "p50_s": 0.813,
+   "p95_s": 1.001
+  },
+  "cond:glare": {
+   "cer": 0.11,
+   "line_acc": 99.21,
+   "det_recall": 100.0,
+   "name_acc": 100.0,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 100.0,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 5.36,
+   "extra_meds": 0,
+   "meds": 14,
+   "p50_s": 0.846,
+   "p95_s": 1.073
+  },
+  "cond:blur": {
+   "cer": 5.78,
+   "line_acc": 75.4,
+   "det_recall": 100.0,
+   "name_acc": 78.57,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 71.43,
+   "med_all_ok": 71.43,
+   "cand_top5": 100.0,
+   "missing": 5.36,
+   "wrong_confirmed": 0.0,
+   "check_rate": 17.86,
+   "extra_meds": 0,
+   "meds": 14,
+   "p50_s": 0.806,
+   "p95_s": 0.903
+  },
+  "cond:lowres": {
+   "cer": 1.42,
+   "line_acc": 92.06,
+   "det_recall": 100.0,
+   "name_acc": 100.0,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 100.0,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 3.57,
+   "extra_meds": 0,
+   "meds": 14,
+   "p50_s": 0.763,
+   "p95_s": 0.872
+  },
+  "cond:crumple": {
+   "cer": 0.0,
+   "line_acc": 100.0,
+   "det_recall": 100.0,
+   "name_acc": 100.0,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 100.0,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 5.36,
+   "extra_meds": 0,
+   "meds": 14,
+   "p50_s": 0.797,
+   "p95_s": 0.867
+  },
+  "cond:mixed": {
+   "cer": 0.55,
+   "line_acc": 96.03,
+   "det_recall": 100.0,
+   "name_acc": 92.86,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 92.86,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 1.79,
+   "check_rate": 8.93,
+   "extra_meds": 1,
+   "meds": 14,
+   "p50_s": 0.772,
+   "p95_s": 0.873
+  }
+ },
+ "details": [
+  {
+   "image": "val_00000_photo_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00000_photo_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00000_photo_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00000_photo_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00000_photo_table_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00000_photo_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 생플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "• 졸립 수 있으니 운전에 주의하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00000_photo_table_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00000_photo_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00000_photo_table_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "위산문비 억제제"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 셀플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "위산분비 역제제"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "유장운동 조절제"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광산을 피해 실온에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 할께 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "• 쉽거나 부수지 말고 살켜서 복용하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "위장운동 조정제"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "위장운동 조정제"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 않과 함께 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "• 쉽거나 부수지 말고 삼켜서 복용하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 부용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "• 웹거나 부수지 말고 삼켜서 복용하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00008_photo_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00008_photo_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00008_photo_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00008_photo_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00008_photo_table_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00008_photo_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘를 (실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "듀로스캡슐60mg",
+     "pred": "듀로스캡슬60mg"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "태법 진용, 소염제"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캡순"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화를 동는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "위장문동 조실제"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "위장운동 조정제"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 낮지 않는 곳에 두세요."
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "듀로스캡슐60mg",
+      "times": 3,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "듀로스캡슬60mg",
+       "check",
+       "듀로스캡슬60mg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캡순"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "위장운동 조정제"
+    },
+    {
+     "role": "etc",
+     "gt": "• 충분한 물과 함께 복용하세요.",
+     "pred": "• 충분한 물과 함께 복용하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00008_photo_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00008_photo_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화을 돕는 약"
+    },
+    {
+     "role": "name",
+     "gt": "타리엔정10밀리그램(베포타스틴베실산염)",
+     "pred": "타리엔정10밀리그램(베포타스틴베실산염"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "타리엔정10밀리그램(베포타스틴베실산염)",
+      "times": 3,
+      "days": 90,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "타리엔정10밀리그램(베포타스틴베실산염",
+       "ok",
+       "타리엔정10밀리그램(베포타스틴베실산염"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00012_photo_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00012_photo_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00012_photo_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00012_photo_table_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00012_photo_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "조제일자 2026-08-20",
+     "pred": "조제일자 2026-05-20"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 삼플 (실제 처방 여님)"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "콜레스테홀용 낮추는 약"
+    },
+    {
+     "role": "amount",
+     "gt": "1포",
+     "pred": "13"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "혈담을 낮추는 략"
+    },
+    {
+     "role": "name",
+     "gt": "프레칸캡슐50mg(프레가발린)",
+     "pred": "프레간캡슐50nmg(프레가발린)"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열 전품, 소령제"
+    },
+    {
+     "role": "amount",
+     "gt": "0.5캡슐",
+     "pred": "0.5앱순"
+    },
+    {
+     "role": "name",
+     "gt": "유니브렉스캡슐100mg",
+     "pred": "유니브력스랩솔100mg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "할라을 낮추는 약"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1램술"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "• 적사광안을 복해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 부문하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 중상이 있으면 력사와 상의하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "억은 약사에게 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "한솔지실엑스산",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "한솔지실엑스산",
+       "check",
+       "한솔지실엑스산"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       13.0,
+       "check",
+       "13"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프레간캡슐50nmg(프레가발린)",
+       "check",
+       "프레간캡슐50nmg(프레가발린)"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "0.5앱순"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "유니브렉스캡슐100mg",
+      "times": 4,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "유니브력스랩솔100mg",
+       "check",
+       "유니브력스랩솔100mg"
+      ],
+      "times": [
+       4,
+       "ok",
+       "4회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1램술"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "콤레스테볼을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해일, 진동, 소업제"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "철압을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함에 복용하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00012_photo_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00012_photo_table_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  }
+ ]
+}

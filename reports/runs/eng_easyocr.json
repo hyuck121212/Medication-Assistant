@@ -1,0 +1,6233 @@
+{
+ "config": {
+  "data": "synthetic/val",
+  "engine": "easyocr",
+  "det": null,
+  "rec": null,
+  "side": 1280,
+  "pre": "none",
+  "conditions": "",
+  "every": 4,
+  "limit": 0,
+  "name": "eng_easyocr"
+ },
+ "images": 36,
+ "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+ "results": {
+  "all": {
+   "cer": 21.81,
+   "line_acc": 50.0,
+   "det_recall": 97.97,
+   "name_acc": 7.94,
+   "times_acc": 65.87,
+   "days_acc": 54.76,
+   "amount_acc": 53.17,
+   "med_all_ok": 4.76,
+   "cand_top5": 73.81,
+   "missing": 37.9,
+   "wrong_confirmed": 0.0,
+   "check_rate": 20.04,
+   "extra_meds": 11,
+   "meds": 126,
+   "p50_s": 10.277,
+   "p95_s": 13.882
+  },
+  "cond:clean": {
+   "cer": 9.16,
+   "line_acc": 65.87,
+   "det_recall": 100.0,
+   "name_acc": 14.29,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 78.57,
+   "med_all_ok": 14.29,
+   "cand_top5": 100.0,
+   "missing": 5.36,
+   "wrong_confirmed": 0.0,
+   "check_rate": 33.93,
+   "extra_meds": 2,
+   "meds": 14,
+   "p50_s": 10.67,
+   "p95_s": 12.946
+  },
+  "layout:photo_table": {
+   "cer": 21.81,
+   "line_acc": 50.0,
+   "det_recall": 97.97,
+   "name_acc": 7.94,
+   "times_acc": 65.87,
+   "days_acc": 54.76,
+   "amount_acc": 53.17,
+   "med_all_ok": 4.76,
+   "cand_top5": 73.81,
+   "missing": 37.9,
+   "wrong_confirmed": 0.0,
+   "check_rate": 20.04,
+   "extra_meds": 11,
+   "meds": 126,
+   "p50_s": 10.277,
+   "p95_s": 13.882
+  },
+  "cond:rotate": {
+   "cer": 13.85,
+   "line_acc": 57.94,
+   "det_recall": 99.21,
+   "name_acc": 7.14,
+   "times_acc": 85.71,
+   "days_acc": 78.57,
+   "amount_acc": 42.86,
+   "med_all_ok": 7.14,
+   "cand_top5": 85.71,
+   "missing": 25.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 25.0,
+   "extra_meds": 1,
+   "meds": 14,
+   "p50_s": 10.222,
+   "p95_s": 12.891
+  },
+  "cond:perspective": {
+   "cer": 9.27,
+   "line_acc": 65.87,
+   "det_recall": 100.0,
+   "name_acc": 7.14,
+   "times_acc": 78.57,
+   "days_acc": 64.29,
+   "amount_acc": 71.43,
+   "med_all_ok": 7.14,
+   "cand_top5": 92.86,
+   "missing": 23.21,
+   "wrong_confirmed": 0.0,
+   "check_rate": 26.79,
+   "extra_meds": 3,
+   "meds": 14,
+   "p50_s": 10.528,
+   "p95_s": 12.121
+  },
+  "cond:shadow": {
+   "cer": 9.92,
+   "line_acc": 63.49,
+   "det_recall": 100.0,
+   "name_acc": 7.14,
+   "times_acc": 100.0,
+   "days_acc": 78.57,
+   "amount_acc": 78.57,
+   "med_all_ok": 0.0,
+   "cand_top5": 100.0,
+   "missing": 10.71,
+   "wrong_confirmed": 0.0,
+   "check_rate": 25.0,
+   "extra_meds": 2,
+   "meds": 14,
+   "p50_s": 10.647,
+   "p95_s": 11.77
+  },
+  "cond:glare": {
+   "cer": 10.69,
+   "line_acc": 61.11,
+   "det_recall": 100.0,
+   "name_acc": 14.29,
+   "times_acc": 100.0,
+   "days_acc": 85.71,
+   "amount_acc": 78.57,
+   "med_all_ok": 14.29,
+   "cand_top5": 100.0,
+   "missing": 8.93,
+   "wrong_confirmed": 0.0,
+   "check_rate": 23.21,
+   "extra_meds": 3,
+   "meds": 14,
+   "p50_s": 9.667,
+   "p95_s": 11.761
+  },
+  "cond:blur": {
+   "cer": 68.05,
+   "line_acc": 7.94,
+   "det_recall": 90.48,
+   "name_acc": 0.0,
+   "times_acc": 0.0,
+   "days_acc": 0.0,
+   "amount_acc": 0.0,
+   "med_all_ok": 0.0,
+   "cand_top5": 0.0,
+   "missing": 100.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 0.0,
+   "extra_meds": 0,
+   "meds": 14,
+   "p50_s": 12.414,
+   "p95_s": 14.574
+  },
+  "cond:lowres": {
+   "cer": 35.11,
+   "line_acc": 29.37,
+   "det_recall": 96.03,
+   "name_acc": 0.0,
+   "times_acc": 0.0,
+   "days_acc": 14.29,
+   "amount_acc": 35.71,
+   "med_all_ok": 0.0,
+   "cand_top5": 50.0,
+   "missing": 75.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 14.29,
+   "extra_meds": 0,
+   "meds": 14,
+   "p50_s": 4.859,
+   "p95_s": 5.112
+  },
+  "cond:crumple": {
+   "cer": 10.58,
+   "line_acc": 63.49,
+   "det_recall": 100.0,
+   "name_acc": 21.43,
+   "times_acc": 100.0,
+   "days_acc": 42.86,
+   "amount_acc": 78.57,
+   "med_all_ok": 0.0,
+   "cand_top5": 100.0,
+   "missing": 19.64,
+   "wrong_confirmed": 0.0,
+   "check_rate": 23.21,
+   "extra_meds": 0,
+   "meds": 14,
+   "p50_s": 11.234,
+   "p95_s": 12.956
+  },
+  "cond:mixed": {
+   "cer": 29.66,
+   "line_acc": 34.92,
+   "det_recall": 96.03,
+   "name_acc": 0.0,
+   "times_acc": 28.57,
+   "days_acc": 28.57,
+   "amount_acc": 14.29,
+   "med_all_ok": 0.0,
+   "cand_top5": 35.71,
+   "missing": 73.21,
+   "wrong_confirmed": 0.0,
+   "check_rate": 8.93,
+   "extra_meds": 0,
+   "meds": 14,
+   "p50_s": 7.775,
+   "p95_s": 14.498
+  }
+ },
+ "details": [
+  {
+   "image": "val_00000_photo_table_clean.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "태스트용 가상 챔플 (실제 처방 아님)"
+    },
+    {
+     "role": "head",
+     "gt": "약품명 / 효능",
+     "pred": "약품명 / 호능"
+    },
+    {
+     "role": "name",
+     "gt": "하이잘탄플러스정300정",
+     "pred": "하이잘단플러스정300정"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "'혈답올 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "텔로살탄플러스정40/12.5mg",
+     "pred": "텔로살단플러스정40/12.5mg"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선올 피해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸질 수 있으니 운전에 주의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "하이잘탄플러스정300정",
+      "times": 2,
+      "days": 28,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "하이잘단플러스정300정",
+       "check",
+       "하이잘단플러스정300정"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       28,
+       "ok",
+       "28일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "텔로살탄플러스정40/12.5mg",
+      "times": 2,
+      "days": 28,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "텔로살단플러스정40/12.5mg",
+       "check",
+       "텔로살단플러스정40/12.5mg"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       28,
+       "ok",
+       "28일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00000_photo_table_rotate.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "테스트용 가상 셈m (실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "하이잘탄플러스정300정",
+     "pred": "하이잘단플러스정300정"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "혈합올 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "텔로살탄플러스정40/12.5mg",
+     "pred": "텔로살단플러스정40/12.5mg"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선올 피해 실은에 보관하세요:"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요;"
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸길 수 있으니 운전에 주의하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 약사에계 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "하이잘탄플러스정300정",
+      "times": 2,
+      "days": 28,
+      "amount": "0.25"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "텔로살탄플러스정40/12.5mg",
+      "times": 2,
+      "days": 28,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "텔로살단플러스정40/12.5mg",
+       "check",
+       "텔로살단플러스정40/12.5mg"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00000_photo_table_perspective.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "테스트용 가상 셈풀 (실제 처방 아님)"
+    },
+    {
+     "role": "head",
+     "gt": "총일수",
+     "pred": "종일수"
+    },
+    {
+     "role": "name",
+     "gt": "하이잘탄플러스정300정",
+     "pred": "하이잘단플러스정300정"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "혈합올 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "텔로살탄플러스정40/12.5mg",
+     "pred": "텔로살단 플러스정40/12.5mg"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "'직사광신올 피해 실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸길 수 있으니 운전에 주의하세요."
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "하이잘탄플러스정300정",
+      "times": 2,
+      "days": 28,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "하이잘단플러스정300정",
+       "check",
+       "하이잘단플러스정300정"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "텔로살탄플러스정40/12.5mg",
+      "times": 2,
+      "days": 28,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "텔로살단 플러스정40/12.5mg",
+       "check",
+       "텔로살단 플러스정40/12.5mg"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00000_photo_table_shadow.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "%: 태스트용 가상 셈풀 (실제 처방 아님)"
+    },
+    {
+     "role": "head",
+     "gt": "약품명 / 효능",
+     "pred": "악품명 / 효능"
+    },
+    {
+     "role": "name",
+     "gt": "하이잘탄플러스정300정",
+     "pred": "하이잘단플러스정300정"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "철합은 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "텔로살탄플러스정40/12.5mg",
+     "pred": "텔로살단 플러스정40/12. 5mg"
+    },
+    {
+     "role": "etc",
+     "gt": "근육 이완제",
+     "pred": "근육 '이완제"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선올 피해 실문에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸길 수 있으니 운전에 주의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "하이잘탄플러스정300정",
+      "times": 2,
+      "days": 28,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "하이잘단플러스정300정",
+       "check",
+       "하이잘단플러스정300정"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       28,
+       "ok",
+       "28일"
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "텔로살탄플러스정40/12.5mg",
+      "times": 2,
+      "days": 28,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "텔로살단 플러스정40/12.",
+       "check",
+       "텔로살단 플러스정40/12."
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       28,
+       "ok",
+       "28일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00000_photo_table_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "태스트용 가상 셈플 (실제 처방 아님)"
+    },
+    {
+     "role": "head",
+     "gt": "총일수",
+     "pred": "종일수"
+    },
+    {
+     "role": "name",
+     "gt": "하이잘탄플러스정300정",
+     "pred": "하이잘단플러스정300정"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "험합울 낮주는 약"
+    },
+    {
+     "role": "name",
+     "gt": "텔로살탄플러스정40/12.5mg",
+     "pred": "텔로살단플러스정40/12.Smg"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선올 피해 실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸길 수 있으니 운전에 주의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "악은 약사에게 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "하이잘탄플러스정300정",
+      "times": 2,
+      "days": 28,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "하이잘단플러스정300정",
+       "check",
+       "하이잘단플러스정300정"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "텔로살탄플러스정40/12.5mg",
+      "times": 2,
+      "days": 28,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "텔로살단플러스정40/12.Smg",
+       "check",
+       "텔로살단플러스정40/12.Smg"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00000_photo_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "조제일자 2026-02-13",
+     "pred": "조제임자 2026 02-13"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "W스& 가장 영다 (실력 서빵 하법)"
+    },
+    {
+     "role": "head",
+     "gt": "약품명 / 효능",
+     "pred": "악며명 / 소능"
+    },
+    {
+     "role": "head",
+     "gt": "1회량",
+     "pred": "1u쏘"
+    },
+    {
+     "role": "head",
+     "gt": "총일수",
+     "pred": "8일수"
+    },
+    {
+     "role": "name",
+     "gt": "하이잘탄플러스정300정",
+     "pred": "'하이:다 끌러스정 300정"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "틀입& 냉;산히"
+    },
+    {
+     "role": "amount",
+     "gt": "0.25정",
+     "pred": "029*"
+    },
+    {
+     "role": "times",
+     "gt": "2회",
+     "pred": "2히1"
+    },
+    {
+     "role": "days",
+     "gt": "28일",
+     "pred": "208"
+    },
+    {
+     "role": "name",
+     "gt": "텔로살탄플러스정40/12.5mg",
+     "pred": "보포사난 끌러스성40/12 Smg"
+    },
+    {
+     "role": "etc",
+     "gt": "근육 이완제",
+     "pred": "근w 이랜벼"
+    },
+    {
+     "role": "amount",
+     "gt": "1정",
+     "pred": ""
+    },
+    {
+     "role": "times",
+     "gt": "2회",
+     "pred": "2회1"
+    },
+    {
+     "role": "days",
+     "gt": "28일",
+     "pred": "208"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "'식사J선4 미디 실혼터 보고하렉요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "예상 ?상이 입으면 학사i 상의하다오"
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "8입 수 텍으니 &현기 주이학 세요 "
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "건본 온무리학국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TE oO 0OO %OO"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "학온 학사구겨 # 위하서요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "하이잘탄플러스정300정",
+      "times": 2,
+      "days": 28,
+      "amount": "0.25"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "텔로살탄플러스정40/12.5mg",
+      "times": 2,
+      "days": 28,
+      "amount": "1"
+     },
+     "pred": null
+    }
+   ]
+  },
+  {
+   "image": "val_00000_photo_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "조제일자 2026-02-13",
+     "pred": "조제인자 2026-02-13"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "텍스트용 가상 샌표 (실제 처밤 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "하이잘탄플러스정300정",
+     "pred": "하이잘단플러스정300정"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "험안운 낮추는 약"
+    },
+    {
+     "role": "times",
+     "gt": "2회",
+     "pred": "그회"
+    },
+    {
+     "role": "name",
+     "gt": "텔로살탄플러스정40/12.5mg",
+     "pred": "탤로살단 플러스정40/12.5mg"
+    },
+    {
+     "role": "etc",
+     "gt": "근육 이완제",
+     "pred": "근육 이런제"
+    },
+    {
+     "role": "times",
+     "gt": "2회",
+     "pred": "2회1"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사관선올 피해 실은데 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이심 증심이 있으면 학사화 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸길 수 있으니 문전어 주의하세요 ,"
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "건본온누리약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL 0OO-0000-0000"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 학사에제 분의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "하이잘탄플러스정300정",
+      "times": 2,
+      "days": 28,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "하이잘단플러스정300정",
+       "check",
+       "하이잘단플러스정300정"
+      ],
+      "times": [
+       null,
+       "missing",
+       "그회"
+      ],
+      "days": [
+       28,
+       "ok",
+       "28일"
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "텔로살탄플러스정40/12.5mg",
+      "times": 2,
+      "days": 28,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "탤로살단 플러스정40/12.5mg",
+       "check",
+       "탤로살단 플러스정40/12.5mg"
+      ],
+      "times": [
+       null,
+       "missing",
+       "2회1"
+      ],
+      "days": [
+       28,
+       "ok",
+       "28일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00000_photo_table_crumple.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "테스트용 가상 셈풀 (실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "하이잘탄플러스정300정",
+     "pred": "하이잘단플러스정300정"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "훨입음 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "텔로살탄플러스정40/12.5mg",
+     "pred": "텔로살단플러스정40/12. 5mg"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선올 피해 실문에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사화 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸길 수 있으니 운전에 주의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "건본온누리약국"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "하이잘탄플러스정300정",
+      "times": 2,
+      "days": 28,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "하이잘단플러스정300정",
+       "check",
+       "하이잘단플러스정300정"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       28,
+       "ok",
+       "28일"
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "텔로살탄플러스정40/12.5mg",
+      "times": 2,
+      "days": 28,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "텔로살단플러스정40/12.",
+       "check",
+       "텔로살단플러스정40/12."
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       28,
+       "ok",
+       "28일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00000_photo_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "조제일자 2026-02-13",
+     "pred": "주제일자 2026-02-13"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "텍스트용 가상 셈문 (실제 처밥 미념)"
+    },
+    {
+     "role": "head",
+     "gt": "약품명 / 효능",
+     "pred": "약품영 n능"
+    },
+    {
+     "role": "head",
+     "gt": "1회량",
+     "pred": "1회랑"
+    },
+    {
+     "role": "head",
+     "gt": "1일횟수",
+     "pred": "1일핏수"
+    },
+    {
+     "role": "head",
+     "gt": "총일수",
+     "pred": "종일수"
+    },
+    {
+     "role": "name",
+     "gt": "하이잘탄플러스정300정",
+     "pred": "하이잘단프러스정300심"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "털합울 추는 마"
+    },
+    {
+     "role": "name",
+     "gt": "텔로살탄플러스정40/12.5mg",
+     "pred": "텔로살단 플러스정40/12.5m3"
+    },
+    {
+     "role": "etc",
+     "gt": "근육 이완제",
+     "pred": "미판혀"
+    },
+    {
+     "role": "amount",
+     "gt": "1정",
+     "pred": ""
+    },
+    {
+     "role": "times",
+     "gt": "2회",
+     "pred": "그회"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사림선음 피해 심온에 보간하세R ."
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증삼미 있으면 막사모 상익하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "좀길 입으니 문전O 주의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "건본온누리악국"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "악문 학사네기 문의하서요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "하이잘탄플러스정300정",
+      "times": 2,
+      "days": 28,
+      "amount": "0.25"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "텔로살탄플러스정40/12.5mg",
+      "times": 2,
+      "days": 28,
+      "amount": "1"
+     },
+     "pred": null
+    }
+   ]
+  },
+  {
+   "image": "val_00004_photo_table_clean.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "% 테스트용 가상 셈풀 (실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "페니목스정500mg",
+     "pred": "폐니목스정5oOmg"
+    },
+    {
+     "role": "name",
+     "gt": "디오탄플러스정",
+     "pred": "디오단플러스정"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선올 피해 실온에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씹거나 부수지 말고 삼켜서 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "샘플종로약국",
+     "pred": "심플종로약국"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 약사에계 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "페니목스정500mg",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "폐니목스정5oOmg",
+       "check",
+       "폐니목스정5oOmg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       4,
+       "ok",
+       "4일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "디오탄플러스정",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "디오단플러스정",
+       "check",
+       "디오단플러스정"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       4,
+       "ok",
+       "4일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00004_photo_table_rotate.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "테스트용 '가상 셈풀 (실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "페니목스정500mg",
+     "pred": "폐니목스정5oOmg"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "'위산분비 '어제제"
+    },
+    {
+     "role": "name",
+     "gt": "디오탄플러스정",
+     "pred": "디오단플러스정"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "'위장운동 조절세"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선올 피해 실은에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "'씹기나 부수지 말고 삼켜서 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "샘플종로약국",
+     "pred": "셈플증로약국"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 약사에제 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "페니목스정500mg",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "폐니목스정5oOmg",
+       "check",
+       "폐니목스정5oOmg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       4,
+       "ok",
+       "4일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "디오탄플러스정",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "디오단플러스정",
+       "check",
+       "디오단플러스정"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       4,
+       "ok",
+       "4일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00004_photo_table_perspective.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "* 데스트용 가상 셈풀 (실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "페니목스정500mg",
+     "pred": "폐니목스정5OOmg"
+    },
+    {
+     "role": "name",
+     "gt": "디오탄플러스정",
+     "pred": "디오스플러스정"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선올 피해 실온에 보관하세요 ."
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씹거나 부수지 말고 삼커서 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "샘플종로약국",
+     "pred": "심플증로약국"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 '약사에계 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "페니목스정500mg",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "폐니목스정5OOmg",
+       "check",
+       "폐니목스정5OOmg"
+      ],
+      "times": [
+       null,
+       "missing",
+       "1일횟수"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "비브락스정",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "디오탄플러스정",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "디오스플러스정",
+       "check",
+       "디오스플러스정"
+      ],
+      "times": [
+       null,
+       "missing",
+       ""
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00004_photo_table_shadow.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "테스트용 가상 셈풀 (실제 처방 아님)"
+    },
+    {
+     "role": "head",
+     "gt": "총일수",
+     "pred": "종일수"
+    },
+    {
+     "role": "name",
+     "gt": "페니목스정500mg",
+     "pred": "폐니목스정5oOmg"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "'위산분비 어제제"
+    },
+    {
+     "role": "name",
+     "gt": "디오탄플러스정",
+     "pred": "디오단플러스정"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선올 피해 실은에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씹거나 부수지 말고 삼켜서 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "샘플종로약국",
+     "pred": "심플종로약국"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 약사에계 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "페니목스정500mg",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "폐니목스정5oOmg",
+       "check",
+       "폐니목스정5oOmg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "비브락스정",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "비브락스정",
+       "ok",
+       "비브락스정"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "디오탄플러스정",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "디오단플러스정",
+       "check",
+       "디오단플러스정"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00004_photo_table_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "테스트용 가상 셈풀 (실제 처방 아님)"
+    },
+    {
+     "role": "head",
+     "gt": "약품명 / 효능",
+     "pred": "약품명 / 호능"
+    },
+    {
+     "role": "name",
+     "gt": "페니목스정500mg",
+     "pred": "폐니목스정5oOmg"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "위장운동 조질제"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "'1;1''' '!'I"
+    },
+    {
+     "role": "name",
+     "gt": "디오탄플러스정",
+     "pred": "디오단플러스정"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "위장운동 주질제"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선올 피해 실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씹거나 부수지 말고 삼켜서 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "샘플종로약국",
+     "pred": "심플증로약국"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "페니목스정500mg",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "폐니목스정5oOmg",
+       "check",
+       "폐니목스정5oOmg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       4,
+       "ok",
+       "4일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "디오탄플러스정",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "디오단플러스정",
+       "check",
+       "디오단플러스정"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       4,
+       "ok",
+       "4일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00004_photo_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "조제일자 2026-08-02",
+     "pred": "조일다 N5AS o"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "터스로중 가상 살꼴 (듭비 대층 어님)"
+    },
+    {
+     "role": "head",
+     "gt": "약품명 / 효능",
+     "pred": "악껑명 / t능"
+    },
+    {
+     "role": "head",
+     "gt": "1회량",
+     "pred": "1최:"
+    },
+    {
+     "role": "head",
+     "gt": "1일횟수",
+     "pred": "1일듯수"
+    },
+    {
+     "role": "head",
+     "gt": "총일수",
+     "pred": "중악수"
+    },
+    {
+     "role": "name",
+     "gt": "페니목스정500mg",
+     "pred": "-나목스 :5OOns:"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "부`운 : 소톱터"
+    },
+    {
+     "role": "times",
+     "gt": "3회",
+     "pred": ":"
+    },
+    {
+     "role": "days",
+     "gt": "4일",
+     "pred": "해일"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "음산부벼 >버터"
+    },
+    {
+     "role": "amount",
+     "gt": "1정",
+     "pred": ""
+    },
+    {
+     "role": "times",
+     "gt": "3회",
+     "pred": "I"
+    },
+    {
+     "role": "days",
+     "gt": "4일",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "디오탄플러스정",
+     "pred": "다오단 플러스정"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "a배: TSV"
+    },
+    {
+     "role": "times",
+     "gt": "3회",
+     "pred": "터"
+    },
+    {
+     "role": "days",
+     "gt": "4일",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "부사장 선율 펴체 싶혼어 보습 화세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "분되 불가 참거 부f #세요 "
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "버서나 부수 또고 상부서 X숙 화세요"
+    },
+    {
+     "role": "etc",
+     "gt": "샘플종로약국",
+     "pred": "셈패중로약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "ToVo"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "부은 부사어거 #어하 세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "페니목스정500mg",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "비브락스정",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "디오탄플러스정",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": null
+    }
+   ]
+  },
+  {
+   "image": "val_00004_photo_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "조제일자 2026-08-02",
+     "pred": "조제임자 2026 08-02"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "텍스트람 기심 심찬 (실시 처방 마님)"
+    },
+    {
+     "role": "head",
+     "gt": "약품명 / 효능",
+     "pred": "'약엿명 / 효능"
+    },
+    {
+     "role": "head",
+     "gt": "1회량",
+     "pred": "1회랑"
+    },
+    {
+     "role": "head",
+     "gt": "총일수",
+     "pred": "종일수"
+    },
+    {
+     "role": "name",
+     "gt": "페니목스정500mg",
+     "pred": "폐니목스정5o0mg"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "미장운동 조낌기"
+    },
+    {
+     "role": "amount",
+     "gt": "1정",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "위산문비 얼저자"
+    },
+    {
+     "role": "amount",
+     "gt": "1정",
+     "pred": "1점"
+    },
+    {
+     "role": "days",
+     "gt": "4일",
+     "pred": "서인"
+    },
+    {
+     "role": "name",
+     "gt": "디오탄플러스정",
+     "pred": "디오단플러스정"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "위장온즘 조절기"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사감신유 피하 신문에 부관하서요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분하 #화 업겨 복족하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "법기나 부수지 말고 삼기서 부불하서오 ."
+    },
+    {
+     "role": "etc",
+     "gt": "샘플종로약국",
+     "pred": "셈플증로악국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "ILL DOO-O0OO-oOOO"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "익은 막사예계 문의히시요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "페니목스정500mg",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "비브락스정",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "디오탄플러스정",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": null
+    }
+   ]
+  },
+  {
+   "image": "val_00004_photo_table_crumple.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "테스트용 가상 셈골 (실제 처방 아님)"
+    },
+    {
+     "role": "head",
+     "gt": "총일수",
+     "pred": "종일수"
+    },
+    {
+     "role": "name",
+     "gt": "페니목스정500mg",
+     "pred": "폐니목스정5oOmg"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "'위장운동 조절제"
+    },
+    {
+     "role": "name",
+     "gt": "디오탄플러스정",
+     "pred": "디오단플러스정"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선올 피해 실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씹거나 부수지 말고 삼겨서 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "샘플종로약국",
+     "pred": "셈플증로약국"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "페니목스정500mg",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "폐니목스정5oOmg",
+       "check",
+       "폐니목스정5oOmg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "비브락스정",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "비브락스정",
+       "ok",
+       "비브락스정"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "디오탄플러스정",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "디오단플러스정",
+       "check",
+       "디오단플러스정"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00004_photo_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "조제일자 2026-08-02",
+     "pred": "조제입자 = 2026-08-02"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "서스로장 기상 챔문 {심거 티빵 아님}"
+    },
+    {
+     "role": "head",
+     "gt": "약품명 / 효능",
+     "pred": "악품명 / }능"
+    },
+    {
+     "role": "head",
+     "gt": "1일횟수",
+     "pred": "{밑횟수"
+    },
+    {
+     "role": "head",
+     "gt": "총일수",
+     "pred": "통일수"
+    },
+    {
+     "role": "name",
+     "gt": "페니목스정500mg",
+     "pred": "m니목스장SoOmgs"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "위;오는 조처터"
+    },
+    {
+     "role": "amount",
+     "gt": "1정",
+     "pred": "1점"
+    },
+    {
+     "role": "days",
+     "gt": "4일",
+     "pred": "여일"
+    },
+    {
+     "role": "name",
+     "gt": "비브락스정",
+     "pred": "비브락스점"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "'위관닫다 ' 먹걸기"
+    },
+    {
+     "role": "amount",
+     "gt": "1정",
+     "pred": ""
+    },
+    {
+     "role": "times",
+     "gt": "3회",
+     "pred": ""
+    },
+    {
+     "role": "days",
+     "gt": "4일",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "디오탄플러스정",
+     "pred": "디오단끌러스정"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "버y운5= 소질씨"
+    },
+    {
+     "role": "amount",
+     "gt": "1정",
+     "pred": "1점"
+    },
+    {
+     "role": "times",
+     "gt": "3회",
+     "pred": "국회"
+    },
+    {
+     "role": "days",
+     "gt": "4일",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "식사당신물 '피해 심혼데 '보관 하서요 ."
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분하 몸과 함께  박탕바서오 "
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "~힘기다 부 수자 삼서서 ' 부밥 하서요"
+    },
+    {
+     "role": "etc",
+     "gt": "샘플종로약국",
+     "pred": "씹물중로악국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "FFL 000- '0000-0000"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "악몽 각사에적 #미하서나"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "페니목스정500mg",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "비브락스정",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "디오탄플러스정",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "디오단끌러스정",
+       "check",
+       "디오단끌러스정"
+      ],
+      "times": [
+       null,
+       "missing",
+       ""
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_clean.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "정샘플 님",
+     "pred": "정생플 님"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "테스트용 가상 셈풀 (실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "듀로스캡슐60mg",
+     "pred": "두로스컵술6Omg"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열진통 , 소염제"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캠술"
+    },
+    {
+     "role": "name",
+     "gt": "록소프로정",
+     "pred": "혹소프로정"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화틀 돕는 약"
+    },
+    {
+     "role": "name",
+     "gt": "한중도인승기탕혼합단미엑스산",
+     "pred": "한중도인승기당 혼합단미액스산"
+    },
+    {
+     "role": "name",
+     "gt": "타리엔정10밀리그램(베포타스틴베실산염)",
+     "pred": "타리엔정10밀리그램(베포타스템베실산염)"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "'위장운동 조절제"
+    },
+    {
+     "role": "etc",
+     "gt": "• 충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 당지 않는 곳에 두세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "듀로스캡슐60mg",
+      "times": 3,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "두로스컵술6Omg",
+       "check",
+       "두로스컵술6Omg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캠술"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "록소프로정",
+      "times": 3,
+      "days": 90,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "혹소프로정",
+       "check",
+       "혹소프로정"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       1.5,
+       "ok",
+       "1.5정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "한중도인승기탕혼합단미엑스산",
+      "times": 2,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "한중도인승기당 혼합단미액스산",
+       "check",
+       "한중도인승기당 혼합단미액스산"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "타리엔정10밀리그램(베포타스틴베실산염)",
+      "times": 3,
+      "days": 90,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "타리엔정10밀리그램(베포타스템베실산염)",
+       "check",
+       "타리엔정10밀리그램(베포타스템베실산염)"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_rotate.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "정샘플 님",
+     "pred": "정쨌플 님"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "% 태스트용 가상 셈풀 (실제 '처방 아님)"
+    },
+    {
+     "role": "head",
+     "gt": "1회량",
+     "pred": "'1회량"
+    },
+    {
+     "role": "name",
+     "gt": "듀로스캡슐60mg",
+     "pred": "두로스컵술6Omg"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해월 진통 , '소염제"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캠술"
+    },
+    {
+     "role": "name",
+     "gt": "록소프로정",
+     "pred": "혹소프로정"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화물 출는 약"
+    },
+    {
+     "role": "name",
+     "gt": "보민스정(메클리진염산염수화물)",
+     "pred": "보민스정 (메클리진임산염수화물)"
+    },
+    {
+     "role": "etc",
+     "gt": "기침, 가래 완화",
+     "pred": "기침; 가래 판화"
+    },
+    {
+     "role": "times",
+     "gt": "3회",
+     "pred": "3호"
+    },
+    {
+     "role": "name",
+     "gt": "한중도인승기탕혼합단미엑스산",
+     "pred": "한중도인승기당혼합단미액스산"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "'위장운동 조절제"
+    },
+    {
+     "role": "name",
+     "gt": "타리엔정10밀리그램(베포타스틴베실산염)",
+     "pred": "타리엔정]0밀리그램(베포타스템베실산염)"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "'위장운동 '조절제"
+    },
+    {
+     "role": "etc",
+     "gt": "• 충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 '복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "'이상 좋상이 있으면 '약사와 '상의하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "'어린이 손이 당지 안는 국에 두세요;"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL 000-0000-C -0000"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 '약사에게 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "듀로스캡슐60mg",
+      "times": 3,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "두로스컵술6Omg",
+       "check",
+       "두로스컵술6Omg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "록소프로정",
+      "times": 3,
+      "days": 90,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "혹소프로정",
+       "check",
+       "혹소프로정"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "보민스정(메클리진염산염수화물)",
+      "times": 3,
+      "days": 5,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "보민스정 (메클리진임산염수화물)",
+       "check",
+       "보민스정 (메클리진임산염수화물)"
+      ],
+      "times": [
+       null,
+       "missing",
+       "3호"
+      ],
+      "days": [
+       5,
+       "ok",
+       "5일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "한중도인승기탕혼합단미엑스산",
+      "times": 2,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "한중도인승기당혼합단미액스산",
+       "check",
+       "한중도인승기당혼합단미액스산"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "타리엔정10밀리그램(베포타스틴베실산염)",
+      "times": 3,
+      "days": 90,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "타리엔정]0밀리그램(베포타스템베실산염)",
+       "check",
+       "타리엔정]0밀리그램(베포타스템베실산염)"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_perspective.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "정샘플 님",
+     "pred": "정생플 님"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "테스트용 가상 셈풀 (실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "듀로스캡슐60mg",
+     "pred": "두로스컵술6Omg"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열; 진통 , 소염제"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캠술"
+    },
+    {
+     "role": "name",
+     "gt": "록소프로정",
+     "pred": "목소프로정"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화틀 돕는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "기침, 가래 완화",
+     "pred": "기침 가래 완화"
+    },
+    {
+     "role": "name",
+     "gt": "한중도인승기탕혼합단미엑스산",
+     "pred": "한중도인승기당혼합단미액스산"
+    },
+    {
+     "role": "name",
+     "gt": "타리엔정10밀리그램(베포타스틴베실산염)",
+     "pred": "타리엔정10밀리그램(베포타스템베실산염)"
+    },
+    {
+     "role": "etc",
+     "gt": "• 충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 당지 압는 곳에 두세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "듀로스캡슐60mg",
+      "times": 3,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "두로스컵술6Omg",
+       "check",
+       "두로스컵술6Omg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캠술"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "록소프로정",
+      "times": 3,
+      "days": 90,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "목소프로정",
+       "check",
+       "목소프로정"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       1.5,
+       "check",
+       "1.5정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "한중도인승기탕혼합단미엑스산",
+      "times": 2,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "한중도인승기당혼합단미액스산",
+       "check",
+       "한중도인승기당혼합단미액스산"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "타리엔정10밀리그램(베포타스틴베실산염)",
+      "times": 3,
+      "days": 90,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "타리엔정10밀리그램(베포타스템베실산염)",
+       "check",
+       "타리엔정10밀리그램(베포타스템베실산염)"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_shadow.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "정샘플 님",
+     "pred": "정심m 님"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": ":: 테스트용 가상 셈플 (실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "듀로스캡슐60mg",
+     "pred": "두로스컵술6Omg"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열 '진통, 소염제"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1술"
+    },
+    {
+     "role": "name",
+     "gt": "록소프로정",
+     "pred": "목소프로정"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화물 돕는 약"
+    },
+    {
+     "role": "name",
+     "gt": "보민스정(메클리진염산염수화물)",
+     "pred": "보민스정 (메클리진임산염수화물)"
+    },
+    {
+     "role": "etc",
+     "gt": "기침, 가래 완화",
+     "pred": "기침; 가래 완화"
+    },
+    {
+     "role": "name",
+     "gt": "한중도인승기탕혼합단미엑스산",
+     "pred": "한중도인승기당혼합단미액스산"
+    },
+    {
+     "role": "name",
+     "gt": "타리엔정10밀리그램(베포타스틴베실산염)",
+     "pred": "타리엔정10밀리그램(베포타스템베실산염)"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "'위장운동 조절제"
+    },
+    {
+     "role": "etc",
+     "gt": "• 충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 양는 곳에 두세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "듀로스캡슐60mg",
+      "times": 3,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "두로스컵술6Omg",
+       "check",
+       "두로스컵술6Omg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1술"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "록소프로정",
+      "times": 3,
+      "days": 90,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "목소프로정",
+       "check",
+       "목소프로정"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       1.5,
+       "ok",
+       "1.5정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "보민스정(메클리진염산염수화물)",
+      "times": 3,
+      "days": 5,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "보민스정 (메클리진임산염수화물)",
+       "check",
+       "보민스정 (메클리진임산염수화물)"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       5,
+       "ok",
+       "5일"
+      ],
+      "amount": [
+       1.5,
+       "ok",
+       "1.5정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "한중도인승기탕혼합단미엑스산",
+      "times": 2,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "한중도인승기당혼합단미액스산",
+       "check",
+       "한중도인승기당혼합단미액스산"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "타리엔정10밀리그램(베포타스틴베실산염)",
+      "times": 3,
+      "days": 90,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "타리엔정10밀리그램(베포타스템베실산염)",
+       "check",
+       "타리엔정10밀리그램(베포타스템베실산염)"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "정샘플 님",
+     "pred": "정심플 님"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "* 테스트용 가상 셈플 (실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "듀로스캡슐60mg",
+     "pred": "두로스컵술6Omg"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열 진통 , 소염제"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캠술"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화틀 돕는 약"
+    },
+    {
+     "role": "name",
+     "gt": "보민스정(메클리진염산염수화물)",
+     "pred": "보민스정 (메클리진임산염수화물)"
+    },
+    {
+     "role": "name",
+     "gt": "한중도인승기탕혼합단미엑스산",
+     "pred": "한중도인승기당 혼합단미액스산"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "위장운등 조절제"
+    },
+    {
+     "role": "name",
+     "gt": "타리엔정10밀리그램(베포타스틴베실산염)",
+     "pred": "타리엔정10밀리그램(베포타스템네실산염)"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "'위장운동 조절제"
+    },
+    {
+     "role": "etc",
+     "gt": "• 충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 당지 않눈 곳에 두세요."
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "듀로스캡슐60mg",
+      "times": 3,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "두로스컵술6Omg",
+       "check",
+       "두로스컵술6Omg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캠술"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "보민스정(메클리진염산염수화물)",
+      "times": 3,
+      "days": 5,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "보민스정 (메클리진임산염수화물)",
+       "check",
+       "보민스정 (메클리진임산염수화물)"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       5,
+       "ok",
+       "5일"
+      ],
+      "amount": [
+       1.5,
+       "ok",
+       "1.5정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "한중도인승기탕혼합단미엑스산",
+      "times": 2,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "한중도인승기당 혼합단미액스산",
+       "check",
+       "한중도인승기당 혼합단미액스산"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "타리엔정10밀리그램(베포타스틴베실산염)",
+      "times": 3,
+      "days": 90,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "타리엔정10밀리그램(베포타스템네실산염)",
+       "check",
+       "타리엔정10밀리그램(베포타스템네실산염)"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "정샘플 님",
+     "pred": "정심풀 님"
+    },
+    {
+     "role": "etc",
+     "gt": "조제일자 2026-10-22",
+     "pred": "존제이다 2026-10-22"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "버스로; 가상 현무 (심다 서명 이점)"
+    },
+    {
+     "role": "head",
+     "gt": "약품명 / 효능",
+     "pred": "악w명 / 소능"
+    },
+    {
+     "role": "head",
+     "gt": "1회량",
+     "pred": "J회망"
+    },
+    {
+     "role": "head",
+     "gt": "1일횟수",
+     "pred": "입횟수"
+    },
+    {
+     "role": "head",
+     "gt": "총일수",
+     "pred": "y입수"
+    },
+    {
+     "role": "name",
+     "gt": "듀로스캡슐60mg",
+     "pred": "유물스컵 숙6Omg"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "대T 공"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1청히"
+    },
+    {
+     "role": "times",
+     "gt": "3회",
+     "pred": "39"
+    },
+    {
+     "role": "days",
+     "gt": "90일",
+     "pred": "'90"
+    },
+    {
+     "role": "name",
+     "gt": "록소프로정",
+     "pred": "}소프로정"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "수 y논익"
+    },
+    {
+     "role": "amount",
+     "gt": "1.5정",
+     "pred": "15정"
+    },
+    {
+     "role": "times",
+     "gt": "3회",
+     "pred": "39"
+    },
+    {
+     "role": "days",
+     "gt": "90일",
+     "pred": "90입"
+    },
+    {
+     "role": "name",
+     "gt": "보민스정(메클리진염산염수화물)",
+     "pred": "보민스 ( 예금리진업산임수하물)"
+    },
+    {
+     "role": "etc",
+     "gt": "기침, 가래 완화",
+     "pred": "\"기험 1I 판하"
+    },
+    {
+     "role": "amount",
+     "gt": "1.5정",
+     "pred": "1S정"
+    },
+    {
+     "role": "times",
+     "gt": "3회",
+     "pred": "3리"
+    },
+    {
+     "role": "days",
+     "gt": "5일",
+     "pred": "$입"
+    },
+    {
+     "role": "name",
+     "gt": "한중도인승기탕혼합단미엑스산",
+     "pred": "안충도인습기당혼합단미어스산"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "'허상 꿀 ! 표컬다"
+    },
+    {
+     "role": "amount",
+     "gt": "0.25포",
+     "pred": "0253"
+    },
+    {
+     "role": "times",
+     "gt": "2회",
+     "pred": "291"
+    },
+    {
+     "role": "days",
+     "gt": "30일",
+     "pred": "0입"
+    },
+    {
+     "role": "name",
+     "gt": "타리엔정10밀리그램(베포타스틴베실산염)",
+     "pred": "다리언정10밀리그램(벼포다스템버실산염)"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "위강 물 $ : 컬터"
+    },
+    {
+     "role": "amount",
+     "gt": "0.25정",
+     "pred": "0,25정"
+    },
+    {
+     "role": "times",
+     "gt": "3회",
+     "pred": "3히"
+    },
+    {
+     "role": "days",
+     "gt": "90일",
+     "pred": "90입"
+    },
+    {
+     "role": "etc",
+     "gt": "• 충분한 물과 함께 복용하세요.",
+     "pred": "충보붉 4 합구 보온하데요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "'이생 : 쌍이 입으면 학사대 살짝하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 나- 양논 저1 + 예요"
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "건본 온 누리학국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL 0OO 0oO (OO"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "학온 역사구다 {어하 세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "듀로스캡슐60mg",
+      "times": 3,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "록소프로정",
+      "times": 3,
+      "days": 90,
+      "amount": "1.5"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "보민스정(메클리진염산염수화물)",
+      "times": 3,
+      "days": 5,
+      "amount": "1.5"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "한중도인승기탕혼합단미엑스산",
+      "times": 2,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "타리엔정10밀리그램(베포타스틴베실산염)",
+      "times": 3,
+      "days": 90,
+      "amount": "0.25"
+     },
+     "pred": null
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "정샘플 님",
+     "pred": "정쨌풀 님"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "' 테스트움 가상 셈표 (실패 저밥 아님)"
+    },
+    {
+     "role": "head",
+     "gt": "약품명 / 효능",
+     "pred": "약출명 / 효능"
+    },
+    {
+     "role": "head",
+     "gt": "1일횟수",
+     "pred": "[일핏수"
+    },
+    {
+     "role": "head",
+     "gt": "총일수",
+     "pred": "종일수"
+    },
+    {
+     "role": "name",
+     "gt": "듀로스캡슐60mg",
+     "pred": "두로스컵술6Omg"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "하J 진품 소임대"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캠술"
+    },
+    {
+     "role": "days",
+     "gt": "90일",
+     "pred": "90인"
+    },
+    {
+     "role": "name",
+     "gt": "록소프로정",
+     "pred": "목소프로정"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화 문 돕는"
+    },
+    {
+     "role": "times",
+     "gt": "3회",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "보민스정(메클리진염산염수화물)",
+     "pred": "보민스정 (데 글리진점산염수화물)"
+    },
+    {
+     "role": "etc",
+     "gt": "기침, 가래 완화",
+     "pred": "기점 가리 환화"
+    },
+    {
+     "role": "times",
+     "gt": "3회",
+     "pred": ""
+    },
+    {
+     "role": "days",
+     "gt": "5일",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "한중도인승기탕혼합단미엑스산",
+     "pred": "한중도인승기당혼합단미액스산"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "위상 운동 조집서"
+    },
+    {
+     "role": "days",
+     "gt": "30일",
+     "pred": "30인"
+    },
+    {
+     "role": "name",
+     "gt": "타리엔정10밀리그램(베포타스틴베실산염)",
+     "pred": "타리엔정10밀리그램(배포타스템베신산염)"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "위장균톱 스절체"
+    },
+    {
+     "role": "amount",
+     "gt": "0.25정",
+     "pred": "0,25점"
+    },
+    {
+     "role": "days",
+     "gt": "90일",
+     "pred": "90인"
+    },
+    {
+     "role": "etc",
+     "gt": "• 충분한 물과 함께 복용하세요.",
+     "pred": "충분한 국과 합씨 복공하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 엎으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손미 날지 맘는 긋어 두세요"
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "건본 온누리약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL UUO-OCDO-DUDO"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "막은 학사어제 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "듀로스캡슐60mg",
+      "times": 3,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "두로스컵술6Omg",
+       "check",
+       "두로스컵술6Omg"
+      ],
+      "times": [
+       null,
+       "missing",
+       ""
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캠술"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "록소프로정",
+      "times": 3,
+      "days": 90,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "목소프로정",
+       "check",
+       "목소프로정"
+      ],
+      "times": [
+       null,
+       "missing",
+       ""
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.5,
+       "ok",
+       "1.5정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "보민스정(메클리진염산염수화물)",
+      "times": 3,
+      "days": 5,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "보민스정 (데 글리진점산염수화물)",
+       "check",
+       "보민스정 (데 글리진점산염수화물)"
+      ],
+      "times": [
+       null,
+       "missing",
+       ""
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.5,
+       "ok",
+       "1.5정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "한중도인승기탕혼합단미엑스산",
+      "times": 2,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "한중도인승기당혼합단미액스산",
+       "check",
+       "한중도인승기당혼합단미액스산"
+      ],
+      "times": [
+       null,
+       "missing",
+       ""
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "타리엔정10밀리그램(베포타스틴베실산염)",
+      "times": 3,
+      "days": 90,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "타리엔정10밀리그램(배포타스템베신산염)",
+       "check",
+       "타리엔정10밀리그램(배포타스템베신산염)"
+      ],
+      "times": [
+       null,
+       "missing",
+       ""
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       null,
+       "missing",
+       "0,25점"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_crumple.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "정샘플 님",
+     "pred": "정쨌플 님"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "'태스트용 가상 셈뜰 (실제 처방 아님)"
+    },
+    {
+     "role": "head",
+     "gt": "총일수",
+     "pred": "종일수"
+    },
+    {
+     "role": "name",
+     "gt": "듀로스캡슐60mg",
+     "pred": "두로스컵술6Omg"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열 진동 , 소염제"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캠술"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화루 돕는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "기침, 가래 완화",
+     "pred": "\"기침; 가래 완화"
+    },
+    {
+     "role": "name",
+     "gt": "한중도인승기탕혼합단미엑스산",
+     "pred": "한중도인승기당혼합단미액스산"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "'위장운동 조절제"
+    },
+    {
+     "role": "name",
+     "gt": "타리엔정10밀리그램(베포타스틴베실산염)",
+     "pred": "타리엔정10밀리그램(베포타스템베실산염"
+    },
+    {
+     "role": "etc",
+     "gt": "• 충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 당지 안는 곳에 두세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "듀로스캡슐60mg",
+      "times": 3,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "두로스컵술6Omg",
+       "check",
+       "두로스컵술6Omg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캠술"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "록소프로정",
+      "times": 3,
+      "days": 90,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "록소프로정",
+       "check",
+       "록소프로정"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.5,
+       "ok",
+       "1.5정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "보민스정(메클리진염산염수화물)",
+      "times": 3,
+      "days": 5,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "보민스정 (메클리진염산염수화물)",
+       "check",
+       "보민스정 (메클리진염산염수화물)"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.5,
+       "ok",
+       "1.5정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "한중도인승기탕혼합단미엑스산",
+      "times": 2,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "한중도인승기당혼합단미액스산",
+       "check",
+       "한중도인승기당혼합단미액스산"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "타리엔정10밀리그램(베포타스틴베실산염)",
+      "times": 3,
+      "days": 90,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "타리엔정10밀리그램(베포타스템베실산염",
+       "check",
+       "타리엔정10밀리그램(베포타스템베실산염"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "정샘플 님",
+     "pred": "'정심m 님"
+    },
+    {
+     "role": "etc",
+     "gt": "조제일자 2026-10-22",
+     "pred": "'조제일자 2026- 10-22"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "'텍스트용 가상 # '(실제 처방 아버"
+    },
+    {
+     "role": "head",
+     "gt": "약품명 / 효능",
+     "pred": "'악품명 / 효능"
+    },
+    {
+     "role": "head",
+     "gt": "1회량",
+     "pred": "\"1회량"
+    },
+    {
+     "role": "head",
+     "gt": "총일수",
+     "pred": "'홍일수"
+    },
+    {
+     "role": "name",
+     "gt": "듀로스캡슐60mg",
+     "pred": "'두로스컵 숙6Omg"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": " ' ;'; ' 소무"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1객술"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "오  "
+    },
+    {
+     "role": "amount",
+     "gt": "1.5정",
+     "pred": "15정"
+    },
+    {
+     "role": "name",
+     "gt": "보민스정(메클리진염산염수화물)",
+     "pred": "'보민스정 (메글리진임산영 (수화물)"
+    },
+    {
+     "role": "etc",
+     "gt": "기침, 가래 완화",
+     "pred": "기방 가래 원히"
+    },
+    {
+     "role": "name",
+     "gt": "한중도인승기탕혼합단미엑스산",
+     "pred": "한중도인승기당 혼합단미액스산"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "'위장운등 조>히"
+    },
+    {
+     "role": "name",
+     "gt": "타리엔정10밀리그램(베포타스틴베실산염)",
+     "pred": "타리엔정]0밀리그램(베포타스템베실산염)"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "'위장운동 조절제"
+    },
+    {
+     "role": "amount",
+     "gt": "0.25정",
+     "pred": "25정"
+    },
+    {
+     "role": "etc",
+     "gt": "• 충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 '복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "'이상 증상이 있으면 '약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 당지 압는 국어 두세요"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL 000 -0000-( 0000"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 '약사에제 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "듀로스캡슐60mg",
+      "times": 3,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "록소프로정",
+      "times": 3,
+      "days": 90,
+      "amount": "1.5"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "보민스정(메클리진염산염수화물)",
+      "times": 3,
+      "days": 5,
+      "amount": "1.5"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "한중도인승기탕혼합단미엑스산",
+      "times": 2,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "타리엔정10밀리그램(베포타스틴베실산염)",
+      "times": 3,
+      "days": 90,
+      "amount": "0.25"
+     },
+     "pred": null
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_clean.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "정샘플 님",
+     "pred": "정심풀 님"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": ":: 테스트용 가상 셈풀 (실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "한솔지실엑스산",
+     "pred": "한습지실액스산"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "골레스데롬올 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "리토르정20mg",
+     "pred": "리토르정2Omg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "혈당올 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "프레칸캡슐50mg(프레가발린)",
+     "pred": "프레칸캠술5Omg(프레가발린)"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열 진통, 소염제"
+    },
+    {
+     "role": "amount",
+     "gt": "0.5캡슐",
+     "pred": "0.5캠술"
+    },
+    {
+     "role": "name",
+     "gt": "유니브렉스캡슐100mg",
+     "pred": "유니브렉스컵술IOOmg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "혈합올 낮추는 약"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캠술"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선올 피해 실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요:"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 약사에제 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "한솔지실엑스산",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "한습지실액스산",
+       "check",
+       "한습지실액스산"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "리토르정20mg",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "리토르정2Omg",
+       "check",
+       "리토르정2Omg"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프레칸캠술5Omg(프레가발린)",
+       "check",
+       "프레칸캠술5Omg(프레가발린)"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "0.5캠술"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "유니브렉스캡슐100mg",
+      "times": 4,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "유니브렉스컵술IOOmg",
+       "check",
+       "유니브렉스컵술IOOmg"
+      ],
+      "times": [
+       4,
+       "ok",
+       "4회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캠술"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_rotate.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "정샘플 님",
+     "pred": "정심풀 님"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "테스트용 가상 셈풀 (실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "한솔지실엑스산",
+     "pred": "한속지실액스산"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "골레스데 물올 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "리토르정20mg",
+     "pred": "리토르정2Omg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "혈당올 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "프레칸캡슐50mg(프레가발린)",
+     "pred": "프래라객술50mg(프레가발린)"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열"
+    },
+    {
+     "role": "amount",
+     "gt": "0.5캡슐",
+     "pred": "0.5캠술"
+    },
+    {
+     "role": "name",
+     "gt": "유니브렉스캡슐100mg",
+     "pred": "유니브렉스컵숙]oOmg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": ""
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캠술"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선올 피해 실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "'충분한 물과 함께 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 약사에계 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "한솔지실엑스산",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "한속지실액스산",
+       "check",
+       "한속지실액스산"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       null,
+       "missing",
+       "총일수"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "리토르정20mg",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "리토르정2Omg",
+       "check",
+       "리토르정2Omg"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프래라객술50mg(프레가발린)",
+       "check",
+       "프래라객술50mg(프레가발린)"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "0.5캠술"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "유니브렉스캡슐100mg",
+      "times": 4,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "유니브렉스컵숙]oOmg",
+       "check",
+       "유니브렉스컵숙]oOmg"
+      ],
+      "times": [
+       4,
+       "ok",
+       "4회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캠술"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_perspective.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "정샘플 님",
+     "pred": "정심플 님"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "테스트용 가상 셈풀 (실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "한솔지실엑스산",
+     "pred": "한슬지실액스산"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "골레스데출올 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "리토르정20mg",
+     "pred": "리토르정2Omg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "혈당올 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "프레칸캡슐50mg(프레가발린)",
+     "pred": "프레칸캠술5Omg( 프레가발린)"
+    },
+    {
+     "role": "amount",
+     "gt": "0.5캡슐",
+     "pred": "0.5캠술"
+    },
+    {
+     "role": "name",
+     "gt": "유니브렉스캡슐100mg",
+     "pred": "유니브렉스컵술IOOmg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "혈합올 낮추는 약"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캠술"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선올 피해 실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "'이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "악은 약사에게 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "한솔지실엑스산",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "한슬지실액스산",
+       "check",
+       "한슬지실액스산"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "리토르정20mg",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "리토르정2Omg",
+       "check",
+       "리토르정2Omg"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프레칸캠술5Omg( 프레가발린)",
+       "check",
+       "프레칸캠술5Omg( 프레가발린)"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "0.5캠술"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "유니브렉스캡슐100mg",
+      "times": 4,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "유니브렉스컵술IOOmg",
+       "check",
+       "유니브렉스컵술IOOmg"
+      ],
+      "times": [
+       4,
+       "ok",
+       "4회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캠술"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_shadow.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "정샘플 님",
+     "pred": "정쨌풀 님"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "% 테스트용 가상 셈플 (실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "한솔지실엑스산",
+     "pred": "한속지실액스산"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "플레스데m올 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "리토르정20mg",
+     "pred": "리토르정2Omg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "혈당올 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "프레칸캡슐50mg(프레가발린)",
+     "pred": "프레칸캠술5Omg( 프레가발린)"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열; 진동 , 소염제"
+    },
+    {
+     "role": "amount",
+     "gt": "0.5캡슐",
+     "pred": "0.5캠술"
+    },
+    {
+     "role": "name",
+     "gt": "유니브렉스캡슐100mg",
+     "pred": "유니브렉스컵술IOOmg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "혈합올 낮추는 약"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캠술"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선올 피해 실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "한솔지실엑스산",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "한속지실액스산",
+       "check",
+       "한속지실액스산"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "리토르정20mg",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "리토르정2Omg",
+       "check",
+       "리토르정2Omg"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프레칸캠술5Omg( 프레가발린)",
+       "check",
+       "프레칸캠술5Omg( 프레가발린)"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "check",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "0.5캠술"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "유니브렉스캡슐100mg",
+      "times": 4,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "유니브렉스컵술IOOmg",
+       "check",
+       "유니브렉스컵술IOOmg"
+      ],
+      "times": [
+       4,
+       "ok",
+       "4회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캠술"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "정샘플 님",
+     "pred": "정쨌플 님"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "% 테스트용 가상 셈플 (실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "한솔지실엑스산",
+     "pred": "한속지실액스산"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "골레스데물올 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "리토르정20mg",
+     "pred": "리토르정2Omg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "철당올 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "프레칸캡슐50mg(프레가발린)",
+     "pred": "프레칸캠술5Omg ( 프레가발린)"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열;진통 , 소염제"
+    },
+    {
+     "role": "amount",
+     "gt": "0.5캡슐",
+     "pred": "0.5캠술"
+    },
+    {
+     "role": "name",
+     "gt": "유니브렉스캡슐100mg",
+     "pred": "유니브렉스컵술IOOmg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "혈합올 낮추는 약"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캠술"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선올 피해 실온에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 약사에계 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "한솔지실엑스산",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "한속지실액스산",
+       "check",
+       "한속지실액스산"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "리토르정20mg",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "리토르정2Omg",
+       "check",
+       "리토르정2Omg"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프레칸캠술5Omg ( 프레가발린)",
+       "check",
+       "프레칸캠술5Omg ( 프레가발린)"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "0.5캠술"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "유니브렉스캡슐100mg",
+      "times": 4,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "유니브렉스컵술IOOmg",
+       "check",
+       "유니브렉스컵술IOOmg"
+      ],
+      "times": [
+       4,
+       "ok",
+       "4회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캠술"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "정샘플 님",
+     "pred": "'W청물"
+    },
+    {
+     "role": "etc",
+     "gt": "조제일자 2026-08-20",
+     "pred": "SN:VN' W N"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "벼 `보: 서{ ## ( Y버 Nr s)"
+    },
+    {
+     "role": "head",
+     "gt": "약품명 / 효능",
+     "pred": "님#W / #늘"
+    },
+    {
+     "role": "head",
+     "gt": "1회량",
+     "pred": "IN;"
+    },
+    {
+     "role": "head",
+     "gt": "1일횟수",
+     "pred": "WV ="
+    },
+    {
+     "role": "head",
+     "gt": "총일수",
+     "pred": "{\"'"
+    },
+    {
+     "role": "name",
+     "gt": "한솔지실엑스산",
+     "pred": "다; V나`N"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "내'"
+    },
+    {
+     "role": "amount",
+     "gt": "1포",
+     "pred": ""
+    },
+    {
+     "role": "times",
+     "gt": "2회",
+     "pred": ""
+    },
+    {
+     "role": "days",
+     "gt": "90일",
+     "pred": "나"
+    },
+    {
+     "role": "name",
+     "gt": "리토르정20mg",
+     "pred": "' VXAtt'"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "5 년"
+    },
+    {
+     "role": "amount",
+     "gt": "1정",
+     "pred": ""
+    },
+    {
+     "role": "times",
+     "gt": "2회",
+     "pred": ""
+    },
+    {
+     "role": "days",
+     "gt": "90일",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "프레칸캡슐50mg(프레가발린)",
+     "pred": "\"예선밥철  YSits( #o 사발터)"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "~무터"
+    },
+    {
+     "role": "amount",
+     "gt": "0.5캡슐",
+     "pred": "C>a"
+    },
+    {
+     "role": "times",
+     "gt": "2회",
+     "pred": ""
+    },
+    {
+     "role": "days",
+     "gt": "90일",
+     "pred": "나"
+    },
+    {
+     "role": "name",
+     "gt": "유니브렉스캡슐100mg",
+     "pred": "나시무다 ` #잡Ktht"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "'y 낫"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1셈"
+    },
+    {
+     "role": "times",
+     "gt": "4회",
+     "pred": ""
+    },
+    {
+     "role": "days",
+     "gt": "30일",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": ">'V 세i 서 A"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "NI 서버A"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "k시 보사다"
+    },
+    {
+     "role": "etc",
+     "gt": "예시중앙약국",
+     "pred": "WV망y"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "N't'ii"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "부보 밝버거거 | 바o~ *"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "한솔지실엑스산",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "리토르정20mg",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "유니브렉스캡슐100mg",
+      "times": 4,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": null
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "정샘플 님",
+     "pred": "정생뜰 님"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "터스트곰 가심 셈품 (실패 터방 이념)"
+    },
+    {
+     "role": "head",
+     "gt": "약품명 / 효능",
+     "pred": "'사품염 효능"
+    },
+    {
+     "role": "head",
+     "gt": "1일횟수",
+     "pred": "1임릿수"
+    },
+    {
+     "role": "head",
+     "gt": "총일수",
+     "pred": "출민수"
+    },
+    {
+     "role": "name",
+     "gt": "한솔지실엑스산",
+     "pred": "한슬지실렉스산"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "규산스레-곧음 수년다"
+    },
+    {
+     "role": "times",
+     "gt": "2회",
+     "pred": "그회"
+    },
+    {
+     "role": "name",
+     "gt": "리토르정20mg",
+     "pred": "리토트질-Omng"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "설담금 낮주는"
+    },
+    {
+     "role": "amount",
+     "gt": "1정",
+     "pred": ""
+    },
+    {
+     "role": "times",
+     "gt": "2회",
+     "pred": "그회"
+    },
+    {
+     "role": "name",
+     "gt": "프레칸캡슐50mg(프레가발린)",
+     "pred": "프레간캠술-5Omg( 프래가발린)"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "진동 , 소입'"
+    },
+    {
+     "role": "amount",
+     "gt": "0.5캡슐",
+     "pred": "0.5캠술"
+    },
+    {
+     "role": "days",
+     "gt": "90일",
+     "pred": "90밑"
+    },
+    {
+     "role": "name",
+     "gt": "유니브렉스캡슐100mg",
+     "pred": "유니브렉스컵술]ODmg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "회합문 남무님"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캠순"
+    },
+    {
+     "role": "times",
+     "gt": "4회",
+     "pred": "다리"
+    },
+    {
+     "role": "days",
+     "gt": "30일",
+     "pred": "30밀"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사감선물 피a 식본데 보관히 색요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 육과 합거 복끔하새요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 충돌이 침므면 탁사과 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "예시중앙약국",
+     "pred": "예시중임악국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL UOU-DODC-OOUO"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "탁문 약사메개 문의하세R"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "한솔지실엑스산",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "리토르정20mg",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "유니브렉스캡슐100mg",
+      "times": 4,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": null
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_crumple.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "정샘플 님",
+     "pred": "정쨌플 님"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "% 테스트용 가상 셈풀 (실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "한솔지실엑스산",
+     "pred": "한속지실액스산"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "골레스데물올 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "리토르정20mg",
+     "pred": "리토르정2Omg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "철당올 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "프레칸캡슐50mg(프레가발린)",
+     "pred": "프레칸캠술SOmg ( 프레가발린)"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열;진통 , 소염제"
+    },
+    {
+     "role": "amount",
+     "gt": "0.5캡슐",
+     "pred": "0.5캠술"
+    },
+    {
+     "role": "name",
+     "gt": "유니브렉스캡슐100mg",
+     "pred": "유니브렉스컵술IOOmg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "혈입올 낮추는 약"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캠술"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선올 피해 실은에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 약사에계 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "한솔지실엑스산",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "한속지실액스산",
+       "check",
+       "한속지실액스산"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "리토르정20mg",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "리토르정2Omg",
+       "check",
+       "리토르정2Omg"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프레칸캠술SOmg ( 프레가발린)",
+       "check",
+       "프레칸캠술SOmg ( 프레가발린)"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "0.5캠술"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "유니브렉스캡슐100mg",
+      "times": 4,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "유니브렉스컵술IOOmg",
+       "check",
+       "유니브렉스컵술IOOmg"
+      ],
+      "times": [
+       4,
+       "ok",
+       "4회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캠술"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "정샘플 님",
+     "pred": "정쨌플 님"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "테스트용 가상 셈풀 (실제 처방 아님)"
+    },
+    {
+     "role": "head",
+     "gt": "약품명 / 효능",
+     "pred": "약품명 / 호능"
+    },
+    {
+     "role": "name",
+     "gt": "한솔지실엑스산",
+     "pred": "한속지실액스산"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "골레스데물올 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "리토르정20mg",
+     "pred": "리토르정2Omg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "혈당올 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "프레칸캡슐50mg(프레가발린)",
+     "pred": "프레칸캠술5Omg ( 프레가발린)"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열; 진통 , 소염제"
+    },
+    {
+     "role": "amount",
+     "gt": "0.5캡슐",
+     "pred": "0.5캠술"
+    },
+    {
+     "role": "name",
+     "gt": "유니브렉스캡슐100mg",
+     "pred": "유니브렉스컵술IOOmg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "혈입올 낮추는 약"
+    },
+    {
+     "role": "amount",
+     "gt": "1캡슐",
+     "pred": "1캠술"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선올 피해 실용에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "예시중앙약국",
+     "pred": "예시중앙악국"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "한솔지실엑스산",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "한속지실액스산",
+       "check",
+       "한속지실액스산"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "리토르정20mg",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "리토르정2Omg",
+       "check",
+       "리토르정2Omg"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프레칸캠술5Omg ( 프레가발린)",
+       "check",
+       "프레칸캠술5Omg ( 프레가발린)"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       90,
+       "ok",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "0.5캠술"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "유니브렉스캡슐100mg",
+      "times": 4,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "유니브렉스컵술IOOmg",
+       "check",
+       "유니브렉스컵술IOOmg"
+      ],
+      "times": [
+       4,
+       "ok",
+       "4회"
+      ],
+      "days": [
+       30,
+       "ok",
+       "30일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1캠술"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

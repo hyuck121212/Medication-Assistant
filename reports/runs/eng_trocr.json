@@ -1,0 +1,2832 @@
+{
+ "config": {
+  "data": "synthetic/val",
+  "engine": "trocr",
+  "det": null,
+  "rec": null,
+  "side": 1280,
+  "pre": "none",
+  "conditions": "",
+  "every": 4,
+  "limit": 0,
+  "name": "eng_trocr"
+ },
+ "images": 36,
+ "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+ "results": {
+  "all": {
+   "cer": 5.68,
+   "line_acc": 83.6,
+   "det_recall": 100.0,
+   "name_acc": 65.87,
+   "times_acc": 100.0,
+   "days_acc": 97.62,
+   "amount_acc": 92.86,
+   "med_all_ok": 61.9,
+   "cand_top5": 89.68,
+   "missing": 2.38,
+   "wrong_confirmed": 0.0,
+   "check_rate": 97.62,
+   "extra_meds": 0,
+   "meds": 126,
+   "p50_s": 11.495,
+   "p95_s": 18.204
+  },
+  "cond:clean": {
+   "cer": 4.8,
+   "line_acc": 84.92,
+   "det_recall": 100.0,
+   "name_acc": 64.29,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 64.29,
+   "cand_top5": 85.71,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 100.0,
+   "extra_meds": 0,
+   "meds": 14,
+   "p50_s": 12.358,
+   "p95_s": 16.421
+  },
+  "layout:photo_table": {
+   "cer": 5.68,
+   "line_acc": 83.6,
+   "det_recall": 100.0,
+   "name_acc": 65.87,
+   "times_acc": 100.0,
+   "days_acc": 97.62,
+   "amount_acc": 92.86,
+   "med_all_ok": 61.9,
+   "cand_top5": 89.68,
+   "missing": 2.38,
+   "wrong_confirmed": 0.0,
+   "check_rate": 97.62,
+   "extra_meds": 0,
+   "meds": 126,
+   "p50_s": 11.495,
+   "p95_s": 18.204
+  },
+  "cond:rotate": {
+   "cer": 5.02,
+   "line_acc": 84.92,
+   "det_recall": 100.0,
+   "name_acc": 64.29,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 64.29,
+   "cand_top5": 85.71,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 100.0,
+   "extra_meds": 0,
+   "meds": 14,
+   "p50_s": 12.018,
+   "p95_s": 15.662
+  },
+  "cond:perspective": {
+   "cer": 4.8,
+   "line_acc": 85.71,
+   "det_recall": 100.0,
+   "name_acc": 71.43,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 71.43,
+   "cand_top5": 92.86,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 100.0,
+   "extra_meds": 0,
+   "meds": 14,
+   "p50_s": 12.044,
+   "p95_s": 17.231
+  },
+  "cond:shadow": {
+   "cer": 4.91,
+   "line_acc": 85.71,
+   "det_recall": 100.0,
+   "name_acc": 71.43,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 71.43,
+   "cand_top5": 92.86,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 100.0,
+   "extra_meds": 0,
+   "meds": 14,
+   "p50_s": 11.34,
+   "p95_s": 17.35
+  },
+  "cond:glare": {
+   "cer": 7.2,
+   "line_acc": 84.92,
+   "det_recall": 100.0,
+   "name_acc": 64.29,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 92.86,
+   "med_all_ok": 64.29,
+   "cand_top5": 85.71,
+   "missing": 1.79,
+   "wrong_confirmed": 0.0,
+   "check_rate": 98.21,
+   "extra_meds": 0,
+   "meds": 14,
+   "p50_s": 11.716,
+   "p95_s": 16.518
+  },
+  "cond:blur": {
+   "cer": 7.52,
+   "line_acc": 77.78,
+   "det_recall": 100.0,
+   "name_acc": 57.14,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 64.29,
+   "med_all_ok": 42.86,
+   "cand_top5": 85.71,
+   "missing": 8.93,
+   "wrong_confirmed": 0.0,
+   "check_rate": 91.07,
+   "extra_meds": 0,
+   "meds": 14,
+   "p50_s": 10.819,
+   "p95_s": 17.337
+  },
+  "cond:lowres": {
+   "cer": 4.91,
+   "line_acc": 81.75,
+   "det_recall": 100.0,
+   "name_acc": 64.29,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 92.86,
+   "med_all_ok": 64.29,
+   "cand_top5": 85.71,
+   "missing": 1.79,
+   "wrong_confirmed": 0.0,
+   "check_rate": 98.21,
+   "extra_meds": 0,
+   "meds": 14,
+   "p50_s": 10.497,
+   "p95_s": 17.496
+  },
+  "cond:crumple": {
+   "cer": 5.23,
+   "line_acc": 85.71,
+   "det_recall": 100.0,
+   "name_acc": 71.43,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 92.86,
+   "med_all_ok": 71.43,
+   "cand_top5": 100.0,
+   "missing": 1.79,
+   "wrong_confirmed": 0.0,
+   "check_rate": 98.21,
+   "extra_meds": 0,
+   "meds": 14,
+   "p50_s": 10.54,
+   "p95_s": 16.185
+  },
+  "cond:mixed": {
+   "cer": 6.76,
+   "line_acc": 80.95,
+   "det_recall": 100.0,
+   "name_acc": 64.29,
+   "times_acc": 100.0,
+   "days_acc": 78.57,
+   "amount_acc": 92.86,
+   "med_all_ok": 42.86,
+   "cand_top5": 92.86,
+   "missing": 7.14,
+   "wrong_confirmed": 0.0,
+   "check_rate": 92.86,
+   "extra_meds": 0,
+   "meds": 14,
+   "p50_s": 11.21,
+   "p95_s": 15.626
+  }
+ },
+ "details": [
+  {
+   "image": "val_00000_photo_table_clean.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플 [실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "하이잘탄플러스정300정",
+     "pred": "하이잘플러스정300정"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "• 직사광선을 피해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "견본누리약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-00-0000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "하이잘탄플러스정300정",
+      "times": 2,
+      "days": 28,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "하이잘플러스정300정",
+       "check",
+       "하이잘플러스정300정"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       28,
+       "check",
+       "28일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00000_photo_table_rotate.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플《실제 처방》"
+    },
+    {
+     "role": "name",
+     "gt": "하이잘탄플러스정300정",
+     "pred": "하이잘플러스정300정"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "• 직사광선을 피해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "견본누리약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-0000-0000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "하이잘탄플러스정300정",
+      "times": 2,
+      "days": 28,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "하이잘플러스정300정",
+       "check",
+       "하이잘플러스정300정"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       28,
+       "check",
+       "28일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00000_photo_table_perspective.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플《실제 처방》"
+    },
+    {
+     "role": "name",
+     "gt": "하이잘탄플러스정300정",
+     "pred": "하이잘플러스정300정"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "• 직사광선을 피해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "견본누리약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-00은3000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "하이잘탄플러스정300정",
+      "times": 2,
+      "days": 28,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "하이잘플러스정300정",
+       "check",
+       "하이잘플러스정300정"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       28,
+       "check",
+       "28일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00000_photo_table_shadow.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플 [실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "하이잘탄플러스정300정",
+     "pred": "하이잘플러스정300정"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "• 직사광선을 피해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "견본누리약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-0000-00"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "하이잘탄플러스정300정",
+      "times": 2,
+      "days": 28,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "하이잘플러스정300정",
+       "check",
+       "하이잘플러스정300정"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       28,
+       "check",
+       "28일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00000_photo_table_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플 [실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "하이잘탄플러스정300정",
+     "pred": "하이잘플러스정300정"
+    },
+    {
+     "role": "amount",
+     "gt": "0.25정",
+     "pred": "0.25점"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "• 직사광선을 피해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "견본누리약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-00-00"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "하이잘탄플러스정300정",
+      "times": 2,
+      "days": 28,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "하이잘플러스정300정",
+       "check",
+       "하이잘플러스정300정"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       28,
+       "check",
+       "28일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "0.25점"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00000_photo_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플 [실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "하이잘탄플러스정300정",
+     "pred": "하이잘플러스정300정"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "• 직사광선을 피해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "견본누리약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL O00~000~000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "하이잘탄플러스정300정",
+      "times": 2,
+      "days": 28,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "하이잘플러스정300정",
+       "check",
+       "하이잘플러스정300정"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       28,
+       "check",
+       "28일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00000_photo_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플 [실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "하이잘탄플러스정300정",
+     "pred": "하이잘플러스정300정"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "• 직사광선을 피해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "견본누리약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-0000-0000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "하이잘탄플러스정300정",
+      "times": 2,
+      "days": 28,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "하이잘플러스정300정",
+       "check",
+       "하이잘플러스정300정"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       28,
+       "check",
+       "28일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00000_photo_table_crumple.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플 [실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "하이잘탄플러스정300정",
+     "pred": "하이잘플러스정300정"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "• 직사광선을 피해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "견본누리약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-0000-0000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "하이잘탄플러스정300정",
+      "times": 2,
+      "days": 28,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "하이잘플러스정300정",
+       "check",
+       "하이잘플러스정300정"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       28,
+       "check",
+       "28일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00000_photo_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플《실제 처방 아님》"
+    },
+    {
+     "role": "name",
+     "gt": "하이잘탄플러스정300정",
+     "pred": "하이잘플러스정300정"
+    },
+    {
+     "role": "etc",
+     "gt": "근육 이완제",
+     "pred": "근육 이완체"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "• 직사광선을 피해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "견본누리약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL O00-0000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "하이잘탄플러스정300정",
+      "times": 2,
+      "days": 28,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "하이잘플러스정300정",
+       "check",
+       "하이잘플러스정300정"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       28,
+       "check",
+       "28일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00004_photo_table_clean.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플《실제 처방》"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-0000-00"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_rotate.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플《실제 처방》"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-00-0000"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_perspective.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플 [실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-00-0000"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_shadow.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플(실제 처방​"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-00이0-0000"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플《실제 처방》"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL O O O O"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플 [실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL OOO~000~#000"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플 [실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해 살온에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL O00-000"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_crumple.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플《실제 처방 아님》"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-00-00"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "val_00004_photo_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 기상 샘플 [실제 처방​아님)"
+    },
+    {
+     "role": "head",
+     "gt": "총일수",
+     "pred": "총임수"
+    },
+    {
+     "role": "amount",
+     "gt": "1정",
+     "pred": "1점"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 몸과 함께 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL ODD-000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "페니목스정500mg",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "페니목스정500mg",
+       "check",
+       "페니목스정500mg"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       null,
+       "missing",
+       "1점"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "비브락스정",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "비브락스정",
+       "check",
+       "비브락스정"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.0,
+       "check",
+       "1정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "디오탄플러스정",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "디오탄플러스정",
+       "check",
+       "디오탄플러스정"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.0,
+       "check",
+       "1정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_clean.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플 [실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "보민스정(메클리진염산염수화물)",
+     "pred": "보민스정[메클리진염산염)"
+    },
+    {
+     "role": "name",
+     "gt": "한중도인승기탕혼합단미엑스산",
+     "pred": "한중도인승기탕단미엑스산"
+    },
+    {
+     "role": "name",
+     "gt": "타리엔정10밀리그램(베포타스틴베실산염)",
+     "pred": "타리엔정10밀리그램[베포타스틴베실산염)"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿는 곳에 두세요."
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "견본누리약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-0000-0000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "보민스정(메클리진염산염수화물)",
+      "times": 3,
+      "days": 5,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "보민스정[메클리진염산염)",
+       "check",
+       "보민스정[메클리진염산염)"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       5,
+       "check",
+       "5일"
+      ],
+      "amount": [
+       1.5,
+       "check",
+       "1.5정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "한중도인승기탕혼합단미엑스산",
+      "times": 2,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "한중도인승기탕단미엑스산",
+       "check",
+       "한중도인승기탕단미엑스산"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       30,
+       "check",
+       "30일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "타리엔정10밀리그램(베포타스틴베실산염)",
+      "times": 3,
+      "days": 90,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "타리엔정10밀리그램[베포타스틴베실산염)",
+       "check",
+       "타리엔정10밀리그램[베포타스틴베실산염)"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       90,
+       "check",
+       "90일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_rotate.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플 [실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "보민스정(메클리진염산염수화물)",
+     "pred": "보민스정<메클리진염산염수화물>"
+    },
+    {
+     "role": "name",
+     "gt": "한중도인승기탕혼합단미엑스산",
+     "pred": "한중도인승기탕단미엑스산"
+    },
+    {
+     "role": "name",
+     "gt": "타리엔정10밀리그램(베포타스틴베실산염)",
+     "pred": "타리엔정10밀리그램[베포타스틴베실산염)"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿는 곳에 두세요."
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "견본누리약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL O000-000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "보민스정(메클리진염산염수화물)",
+      "times": 3,
+      "days": 5,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "보민스정<메클리진염산염수화물>",
+       "check",
+       "보민스정<메클리진염산염수화물>"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       5,
+       "check",
+       "5일"
+      ],
+      "amount": [
+       1.5,
+       "check",
+       "1.5정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "한중도인승기탕혼합단미엑스산",
+      "times": 2,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "한중도인승기탕단미엑스산",
+       "check",
+       "한중도인승기탕단미엑스산"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       30,
+       "check",
+       "30일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "타리엔정10밀리그램(베포타스틴베실산염)",
+      "times": 3,
+      "days": 90,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "타리엔정10밀리그램[베포타스틴베실산염)",
+       "check",
+       "타리엔정10밀리그램[베포타스틴베실산염)"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       90,
+       "check",
+       "90일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_perspective.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플 [실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "한중도인승기탕혼합단미엑스산",
+     "pred": "한중도인승기탕단미엑스산"
+    },
+    {
+     "role": "name",
+     "gt": "타리엔정10밀리그램(베포타스틴베실산염)",
+     "pred": "타리엔정10밀리그램[베포타스틴베실산염)"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿는 곳에 두세요."
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "견본누리약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-000-000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "한중도인승기탕혼합단미엑스산",
+      "times": 2,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "한중도인승기탕단미엑스산",
+       "check",
+       "한중도인승기탕단미엑스산"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       30,
+       "check",
+       "30일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "타리엔정10밀리그램(베포타스틴베실산염)",
+      "times": 3,
+      "days": 90,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "타리엔정10밀리그램[베포타스틴베실산염)",
+       "check",
+       "타리엔정10밀리그램[베포타스틴베실산염)"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       90,
+       "check",
+       "90일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_shadow.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플《실제 처방》"
+    },
+    {
+     "role": "name",
+     "gt": "한중도인승기탕혼합단미엑스산",
+     "pred": "한중도인승기탕단미엑스산"
+    },
+    {
+     "role": "name",
+     "gt": "타리엔정10밀리그램(베포타스틴베실산염)",
+     "pred": "타리엔정10밀리그램[베포타스틴베실산염)"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿는 곳에 두세요."
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "견본누리약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-00은3000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "한중도인승기탕혼합단미엑스산",
+      "times": 2,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "한중도인승기탕단미엑스산",
+       "check",
+       "한중도인승기탕단미엑스산"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       30,
+       "check",
+       "30일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "타리엔정10밀리그램(베포타스틴베실산염)",
+      "times": 3,
+      "days": 90,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "타리엔정10밀리그램[베포타스틴베실산염)",
+       "check",
+       "타리엔정10밀리그램[베포타스틴베실산염)"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       90,
+       "check",
+       "90일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플《실제 처방》"
+    },
+    {
+     "role": "name",
+     "gt": "보민스정(메클리진염산염수화물)",
+     "pred": "보민스정[메클리진염산염)"
+    },
+    {
+     "role": "name",
+     "gt": "한중도인승기탕혼합단미엑스산",
+     "pred": "한중도인승기탕단미엑스산"
+    },
+    {
+     "role": "name",
+     "gt": "타리엔정10밀리그램(베포타스틴베실산염)",
+     "pred": "타리엔정10밀리그램[베포타스틴베실산염)"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿는 곳에 두세요."
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "견본누리약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL ODD-0000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "보민스정(메클리진염산염수화물)",
+      "times": 3,
+      "days": 5,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "보민스정[메클리진염산염)",
+       "check",
+       "보민스정[메클리진염산염)"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       5,
+       "check",
+       "5일"
+      ],
+      "amount": [
+       1.5,
+       "check",
+       "1.5정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "한중도인승기탕혼합단미엑스산",
+      "times": 2,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "한중도인승기탕단미엑스산",
+       "check",
+       "한중도인승기탕단미엑스산"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       30,
+       "check",
+       "30일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "타리엔정10밀리그램(베포타스틴베실산염)",
+      "times": 3,
+      "days": 90,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "타리엔정10밀리그램[베포타스틴베실산염)",
+       "check",
+       "타리엔정10밀리그램[베포타스틴베실산염)"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       90,
+       "check",
+       "90일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플 [실제 처방 아님]"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해염, 진룡, 소염제"
+    },
+    {
+     "role": "name",
+     "gt": "보민스정(메클리진염산염수화물)",
+     "pred": "보민스정[메클리진염산염수화물]"
+    },
+    {
+     "role": "name",
+     "gt": "한중도인승기탕혼합단미엑스산",
+     "pred": "한중도인승기탕단미엑스산"
+    },
+    {
+     "role": "name",
+     "gt": "타리엔정10밀리그램(베포타스틴베실산염)",
+     "pred": "타리엔정10밀리그램[베포타스틴베실산염)"
+    },
+    {
+     "role": "amount",
+     "gt": "0.25정",
+     "pred": "0.25점"
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "견본누리약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL 000-000-8000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "보민스정(메클리진염산염수화물)",
+      "times": 3,
+      "days": 5,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "보민스정[메클리진염산염수화물]",
+       "check",
+       "보민스정[메클리진염산염수화물]"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       5,
+       "check",
+       "5일"
+      ],
+      "amount": [
+       1.5,
+       "check",
+       "1.5정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "한중도인승기탕혼합단미엑스산",
+      "times": 2,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "한중도인승기탕단미엑스산",
+       "check",
+       "한중도인승기탕단미엑스산"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       30,
+       "check",
+       "30일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "타리엔정10밀리그램(베포타스틴베실산염)",
+      "times": 3,
+      "days": 90,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "타리엔정10밀리그램[베포타스틴베실산염)",
+       "check",
+       "타리엔정10밀리그램[베포타스틴베실산염)"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       90,
+       "check",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "0.25점"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플 [실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열, 진통, 소임제"
+    },
+    {
+     "role": "name",
+     "gt": "보민스정(메클리진염산염수화물)",
+     "pred": "보민스정[메클리진염산염)"
+    },
+    {
+     "role": "name",
+     "gt": "한중도인승기탕혼합단미엑스산",
+     "pred": "한중도인승기탕단미엑스산"
+    },
+    {
+     "role": "name",
+     "gt": "타리엔정10밀리그램(베포타스틴베실산염)",
+     "pred": "타리엔정10밀리그램《베포타스틴베실산염》"
+    },
+    {
+     "role": "amount",
+     "gt": "0.25정",
+     "pred": "0.25점"
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "견본누리약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL O00-000-000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "보민스정(메클리진염산염수화물)",
+      "times": 3,
+      "days": 5,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "보민스정[메클리진염산염)",
+       "check",
+       "보민스정[메클리진염산염)"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       5,
+       "check",
+       "5일"
+      ],
+      "amount": [
+       1.5,
+       "check",
+       "1.5정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "한중도인승기탕혼합단미엑스산",
+      "times": 2,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "한중도인승기탕단미엑스산",
+       "check",
+       "한중도인승기탕단미엑스산"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       30,
+       "check",
+       "30일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "타리엔정10밀리그램(베포타스틴베실산염)",
+      "times": 3,
+      "days": 90,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "타리엔정10밀리그램《베포타스틴베실산염》",
+       "check",
+       "타리엔정10밀리그램《베포타스틴베실산염》"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       90,
+       "check",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "0.25점"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_crumple.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플 [실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "한중도인승기탕혼합단미엑스산",
+     "pred": "한중도인승기탕단미엑스산"
+    },
+    {
+     "role": "name",
+     "gt": "타리엔정10밀리그램(베포타스틴베실산염)",
+     "pred": "타리엔정10밀리그램《베포타스틱》"
+    },
+    {
+     "role": "amount",
+     "gt": "0.25정",
+     "pred": "0.25점"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿는 곳에 두세요."
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "견본누리약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-0000-0000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "한중도인승기탕혼합단미엑스산",
+      "times": 2,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "한중도인승기탕단미엑스산",
+       "check",
+       "한중도인승기탕단미엑스산"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       30,
+       "check",
+       "30일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "타리엔정10밀리그램(베포타스틴베실산염)",
+      "times": 3,
+      "days": 90,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "타리엔정10밀리그램《베포타스틱》",
+       "check",
+       "타리엔정10밀리그램《베포타스틱》"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       90,
+       "check",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       "0.25점"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00008_photo_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플 [실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "보민스정(메클리진염산염수화물)",
+     "pred": "보민스정[메클리진염산염수화물]"
+    },
+    {
+     "role": "name",
+     "gt": "한중도인승기탕혼합단미엑스산",
+     "pred": "한중도인승기탕단미엑스산"
+    },
+    {
+     "role": "name",
+     "gt": "타리엔정10밀리그램(베포타스틴베실산염)",
+     "pred": "타리엔정10밀리그램<베포타스틱"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿는 곳에 두세요."
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "견본누리약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-0000-0000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "보민스정(메클리진염산염수화물)",
+      "times": 3,
+      "days": 5,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "보민스정[메클리진염산염수화물]",
+       "check",
+       "보민스정[메클리진염산염수화물]"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       5,
+       "check",
+       "5일"
+      ],
+      "amount": [
+       1.5,
+       "check",
+       "1.5정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "한중도인승기탕혼합단미엑스산",
+      "times": 2,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "한중도인승기탕단미엑스산",
+       "check",
+       "한중도인승기탕단미엑스산"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       30,
+       "check",
+       "30일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "타리엔정10밀리그램(베포타스틴베실산염)",
+      "times": 3,
+      "days": 90,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "타리엔정10밀리그램<베포타스틱",
+       "check",
+       "타리엔정10밀리그램<베포타스틱"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       90,
+       "check",
+       "90일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_clean.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플 [실제 처방​"
+    },
+    {
+     "role": "name",
+     "gt": "프레칸캡슐50mg(프레가발린)",
+     "pred": "프레칸슐50mg《프레가발린》"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "• 직사광선을 피해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "예시중앙약국",
+     "pred": "예시중앙국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-0000-0000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프레칸슐50mg《프레가발린》",
+       "check",
+       "프레칸슐50mg《프레가발린》"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       90,
+       "check",
+       "90일"
+      ],
+      "amount": [
+       0.5,
+       "check",
+       "0.5캡슐"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_rotate.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플《실제 처방》"
+    },
+    {
+     "role": "name",
+     "gt": "프레칸캡슐50mg(프레가발린)",
+     "pred": "프레칸슐50mg《프레가발린》"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "• 직사광선을 피해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "예시중앙약국",
+     "pred": "예시중앙국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-0000-0000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프레칸슐50mg《프레가발린》",
+       "check",
+       "프레칸슐50mg《프레가발린》"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       90,
+       "check",
+       "90일"
+      ],
+      "amount": [
+       0.5,
+       "check",
+       "0.5캡슐"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_perspective.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플《실제 처방​"
+    },
+    {
+     "role": "name",
+     "gt": "프레칸캡슐50mg(프레가발린)",
+     "pred": "프레칸슐50mg《프레가발린》"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "• 직사광선을 피해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "예시중앙약국",
+     "pred": "예시중앙국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-0000-0000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프레칸슐50mg《프레가발린》",
+       "check",
+       "프레칸슐50mg《프레가발린》"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       90,
+       "check",
+       "90일"
+      ],
+      "amount": [
+       0.5,
+       "check",
+       "0.5캡슐"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_shadow.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플《실제 처방》"
+    },
+    {
+     "role": "name",
+     "gt": "프레칸캡슐50mg(프레가발린)",
+     "pred": "프레칸슐50mg《프레가발린》"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "• 직사광선을 피해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "예시중앙약국",
+     "pred": "예시중앙국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-0000-0000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프레칸슐50mg《프레가발린》",
+       "check",
+       "프레칸슐50mg《프레가발린》"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       90,
+       "check",
+       "90일"
+      ],
+      "amount": [
+       0.5,
+       "check",
+       "0.5캡슐"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플《실제 처방》"
+    },
+    {
+     "role": "name",
+     "gt": "프레칸캡슐50mg(프레가발린)",
+     "pred": "프레칸슐50mg《프레가발린》"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "• 직사광선을 피해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-00은3000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프레칸슐50mg《프레가발린》",
+       "check",
+       "프레칸슐50mg《프레가발린》"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       90,
+       "check",
+       "90일"
+      ],
+      "amount": [
+       0.5,
+       "check",
+       "0.5캡슐"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "조제일자 2026-08-20",
+     "pred": "조제일자 2025-08-20"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플 <심폐 처방 아님)"
+    },
+    {
+     "role": "head",
+     "gt": "1회량",
+     "pred": "회향"
+    },
+    {
+     "role": "amount",
+     "gt": "1포",
+     "pred": "1 홀"
+    },
+    {
+     "role": "name",
+     "gt": "리토르정20mg",
+     "pred": "리도르정20mg"
+    },
+    {
+     "role": "name",
+     "gt": "프레칸캡슐50mg(프레가발린)",
+     "pred": "프레건캡슐50mg《프레가발린》"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열, 진룡, 소림제"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "혈귀을 낮추는 악"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "* 작사당신을 위해 힘든데 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 역사와 동의하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TRI... 000~000~2000"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "무슨 의사에게 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "한솔지실엑스산",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "한솔지실엑스산",
+       "check",
+       "한솔지실엑스산"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       90,
+       "check",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "리토르정20mg",
+      "times": 2,
+      "days": 90,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "리도르정20mg",
+       "check",
+       "리도르정20mg"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       90,
+       "check",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프레건캡슐50mg《프레가발린》",
+       "check",
+       "프레건캡슐50mg《프레가발린》"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       90,
+       "check",
+       "90일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "유니브렉스캡슐100mg",
+      "times": 4,
+      "days": 30,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "유니브렉스캡슐100mg",
+       "check",
+       "유니브렉스캡슐100mg"
+      ],
+      "times": [
+       4,
+       "check",
+       "4회"
+      ],
+      "days": [
+       30,
+       "check",
+       "30일"
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플 [실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "콜레스테롤을 낮추는 악"
+    },
+    {
+     "role": "name",
+     "gt": "프레칸캡슐50mg(프레가발린)",
+     "pred": "프레칸캡슐50mg《프레가발린》"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열, 진동, 소엽체"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "혈압을 낮추는 악"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "• 직사광선을 피해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL OOO-D000-D000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프레칸캡슐50mg《프레가발린》",
+       "check",
+       "프레칸캡슐50mg《프레가발린》"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       90,
+       "check",
+       "90일"
+      ],
+      "amount": [
+       0.5,
+       "check",
+       "0.5캡슐"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_crumple.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플《실제 처방 아님》"
+    },
+    {
+     "role": "name",
+     "gt": "프레칸캡슐50mg(프레가발린)",
+     "pred": "프레칸슐50mg《프레가발린》"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열, 소염제"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-00은3000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프레칸슐50mg《프레가발린》",
+       "check",
+       "프레칸슐50mg《프레가발린》"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       90,
+       "check",
+       "90일"
+      ],
+      "amount": [
+       0.5,
+       "check",
+       "0.5캡슐"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "val_00012_photo_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플《실제 처방》"
+    },
+    {
+     "role": "name",
+     "gt": "프레칸캡슐50mg(프레가발린)",
+     "pred": "프레칸슐50mg《프레가발린》"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "• 직사광선을 피해 실은에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "예시중앙약국",
+     "pred": "예시중앙국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL-00은3000"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "프레칸캡슐50mg(프레가발린)",
+      "times": 2,
+      "days": 90,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "프레칸슐50mg《프레가발린》",
+       "check",
+       "프레칸슐50mg《프레가발린》"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       90,
+       "check",
+       "90일"
+      ],
+      "amount": [
+       0.5,
+       "check",
+       "0.5캡슐"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

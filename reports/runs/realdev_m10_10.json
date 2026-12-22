@@ -1,0 +1,46 @@
+{
+ "config": {
+  "data": "real/dev",
+  "engine": "onnx",
+  "det": null,
+  "rec": "models/runs/m10_10/rec.onnx",
+  "side": 1280,
+  "pre": "none",
+  "conditions": "",
+  "every": 1,
+  "limit": 0,
+  "name": "realdev_m10_10"
+ },
+ "images": 5,
+ "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+ "results": {
+  "all": {
+   "cer": 4.33,
+   "line_acc": 78.49,
+   "det_recall": 95.7,
+   "p50_s": 1.975,
+   "p95_s": 2.714
+  },
+  "cond:real": {
+   "cer": 4.33,
+   "line_acc": 78.49,
+   "det_recall": 95.7,
+   "p50_s": 1.975,
+   "p95_s": 2.714
+  },
+  "layout:receipt": {
+   "cer": 8.08,
+   "line_acc": 70.49,
+   "det_recall": 93.44,
+   "p50_s": 1.624,
+   "p95_s": 2.438
+  },
+  "layout:product_label": {
+   "cer": 0.68,
+   "line_acc": 93.75,
+   "det_recall": 100.0,
+   "p50_s": 2.368,
+   "p95_s": 2.722
+  }
+ }
+}

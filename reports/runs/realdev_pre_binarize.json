@@ -1,0 +1,46 @@
+{
+ "config": {
+  "data": "real/dev",
+  "engine": "onnx",
+  "det": null,
+  "rec": "models/weights/medbag_rec.onnx",
+  "side": 1280,
+  "pre": "binarize",
+  "conditions": "",
+  "every": 1,
+  "limit": 0,
+  "name": "realdev_pre_binarize"
+ },
+ "images": 5,
+ "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+ "results": {
+  "all": {
+   "cer": 7.64,
+   "line_acc": 62.37,
+   "det_recall": 90.32,
+   "p50_s": 2.847,
+   "p95_s": 3.602
+  },
+  "cond:real": {
+   "cer": 7.64,
+   "line_acc": 62.37,
+   "det_recall": 90.32,
+   "p50_s": 2.847,
+   "p95_s": 3.602
+  },
+  "layout:receipt": {
+   "cer": 10.39,
+   "line_acc": 59.02,
+   "det_recall": 90.16,
+   "p50_s": 2.785,
+   "p95_s": 3.425
+  },
+  "layout:product_label": {
+   "cer": 4.95,
+   "line_acc": 68.75,
+   "det_recall": 90.62,
+   "p50_s": 3.238,
+   "p95_s": 3.59
+  }
+ }
+}

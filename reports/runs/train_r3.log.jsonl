@@ -1,0 +1,4 @@
+{"step": 0, "train_lines": 107119, "cer": 2.081, "line_acc": 94.68, "role_acc": {"amount": 97.9, "days": 99.6, "etc": 91.3, "head": 96.2, "name": 92.9, "times": 100.0}, "real_dev": {"cer": 3.649, "line_acc": 76.34, "role_acc": {"text": 76.3}}}
+{"step": 100, "loss": 0.6869, "lr": 2.92e-05, "min": 5.1}
+{"step": 200, "loss": 0.5675, "lr": 2.59e-05, "min": 11.0}
+{"step": 200, "cer": 1.987, "line_acc": 94.78, "role_acc": {"amount": 98.3, "days": 99.2, "etc": 91.9, "head": 95.1, "name": 92.9, "times": 100.0}, "real_dev": {"cer": 4.903, "line_acc": 75.27, "role_acc": {"text": 75.3}}}

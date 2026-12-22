@@ -1,0 +1,14 @@
+{
+ "train": "train_r1,lines_r2",
+ "val": "val,real_dev",
+ "init": "",
+ "out": "r2",
+ "steps": 1200,
+ "px": 9000,
+ "lr": 0.00015,
+ "aug": 1.0,
+ "l2sp": 0.0,
+ "eval_every": 300,
+ "threads": 8,
+ "resume": false
+}
