@@ -1,0 +1,10 @@
+<resources>
+    <color name="lavender">#C2CDFF</color>
+    <color name="blue">#2F4BD1</color>
+    <style name="Theme.Med" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/blue</item>
+        <item name="colorAccent">@color/blue</item>
+        <item name="android:windowBackground">@color/lavender</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
