@@ -1,0 +1,8 @@
+# 시험, 의약품 목록 만들기, 가상 약봉투 만들기
+-r requirements.txt
+pytest==9.2.0
+pytest-xdist==3.9.0
+playwright==1.66.1
+pandas==3.1.2
+fonttools==4.69.1
+matplotlib==3.11.2

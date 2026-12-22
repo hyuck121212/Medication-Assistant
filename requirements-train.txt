@@ -1,0 +1,12 @@
+# 추가 학습과 엔진 비교. 앱과 다른 가상환경에 설치한다.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0
+torchvision==0.29.2
+transformers==5.27.1
+onnx==1.17.0
+onnxruntime==1.32.0
+opencv-python-headless==5.1.0.95
+pyclipper==1.4.0
+sentencepiece
+easyocr==1.7.2
+# Tesseract 비교에는 tesserocr 2.11.0 (Tesseract 5.5.3)을 따로 설치했다: https://github.com/simonflueckiger/tesserocr-windows_build
