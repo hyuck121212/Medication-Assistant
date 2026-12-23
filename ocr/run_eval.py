@@ -15,7 +15,8 @@ import cv2
 
 from . import evaluate as ev
 from .engines import build
-from .parse import Parser
+from .parse import Parser, ask_all
+from .preprocess import BLURRY, sharpness
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -49,6 +50,8 @@ def main():
         t = time.perf_counter()
         lines = engine(img)
         parsed = parser(lines) if "medications" in r else None
+        if parsed and sharpness(img) < BLURRY:
+            ask_all(parsed, "사진이 흐려요")
         dt = time.perf_counter() - t
         sl = ev.score_lines(r["lines"], lines)
         sf = ev.score_fields(r, parsed) if parsed else None

@@ -38,8 +38,26 @@ def edit_distance(a: str, b: str) -> int:
     return prev[-1]
 
 
+def _jamo(c: str) -> tuple:
+    """한글 한 글자를 초성, 가운뎃소리, 끝소리로 나눈다."""
+    k = ord(c) - 0xAC00
+    return (k // 588, k % 588 // 28, k % 28) if 0 <= k < 11172 else (c, c, c)
+
+
+def glyph_distance(a: str, b: str) -> float:
+    """편집 거리와 같지만, 자모 셋 중 하나만 다르면 1/3만 센다. '두약량'과 '투약량'은 1/3만큼 다르다."""
+    ja, jb = [_jamo(c) for c in a], [_jamo(c) for c in b]
+    prev = [float(j) for j in range(len(b) + 1)]
+    for i, x in enumerate(ja, 1):
+        cur = [float(i)]
+        for j, y in enumerate(jb, 1):
+            cur.append(min(prev[j] + 1, cur[-1] + 1, prev[j - 1] + sum(p != q for p, q in zip(x, y)) / 3))
+        prev = cur
+    return prev[-1]
+
+
 class DrugIndex:
-    """글자 2-gram 역색인으로 후보를 추린 뒤 편집 거리로 정렬한다."""
+    """글자 2-gram 역색인과 편집 거리로 후보를 추리고, 비슷하게 생긴 글자일수록 앞에 오도록 자모 거리로 정렬한다."""
 
     def __init__(self, path: Path = DB_PATH):
         self.rows: list[dict] = []
@@ -76,6 +94,11 @@ class DrugIndex:
             if score >= min_score:
                 out.append((score - (0.03 if r["cancelled"] else 0), i))
         out.sort(key=lambda x: (-x[0], len(self.rows[x[1]]["norm"])))
+
+        def look(x):  # 앞부분만 입력한 검색은 원래 점수를, 잘못 읽은 이름은 글자 모양을 따른다
+            n, off = self.rows[x[1]]["norm"], 0.03 if self.rows[x[1]]["cancelled"] else 0
+            return min(1 - x[0], glyph_distance(q, n) / max(len(q), len(n)) + off), len(n)
+        out = sorted(out[:max(40, limit)], key=look)
         return [{**{k: self.rows[i][k] for k in ("name", "company", "spec", "form", "kind", "item_code", "atc", "look", "effect")},
                  "cancelled": bool(self.rows[i]["cancelled"]), "score": round(s, 3),
                  "same_numbers": numbers(query) == numbers(self.rows[i]["name"])} for s, i in out[:limit]]

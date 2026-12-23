@@ -11,7 +11,7 @@ from matplotlib import font_manager  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 RUNS, OUT = ROOT / "reports/runs", ROOT / "docs/images"
 INK, INK2, GRID = "#191919", "#666666", "#e6e6e6"
-BLUE, ORANGE = "#257de0", "#f47230"
+BLUE, GREEN, ORANGE = "#257de0", "#1a9e6e", "#f47230"
 for f in ("NanumGothic-Regular.ttf", "NanumGothic-Bold.ttf"):
     font_manager.fontManager.addfont(str(ROOT / "data/fonts/train" / f))
 plt.rcParams.update({"font.family": "NanumGothic", "font.size": 10.5, "text.color": INK, "axes.labelcolor": INK2, "xtick.color": INK2, "ytick.color": INK,
@@ -68,12 +68,12 @@ def rounds():
 
 def conditions():
     names = {"clean": "깨끗함", "rotate": "기울어짐", "perspective": "비스듬함", "shadow": "그림자", "glare": "빛 반사", "crumple": "구김", "blur": "흐림", "lowres": "낮은 해상도", "mixed": "여러 조건 겹침"}
-    keys = [k for k in names if f"cond:{k}" in json.loads((RUNS / "final_test_base.json").read_text("utf-8"))["results"]]
-    fig, ax = plt.subplots(figsize=(8.2, 0.56 * len(keys) + 1.3))
-    hbars(ax, [names[k] for k in keys], [("공개 모델", [run("final_test_base", f"cond:{k}")["med_all_ok"] for k in keys], ORANGE),
-                                         ("최종 (추가 학습 + 조명 보정)", [run("final_test_tuned", f"cond:{k}")["med_all_ok"] for k in keys], BLUE)],
-          "가상 약봉투 시험: 약 정보가 모두 맞은 비율 (%)", hi=112)
-    ax.legend(loc="upper center", bbox_to_anchor=(0.45, -0.07), ncol=2, frameon=False)
+    runs = [("t2_base", "공개 모델", ORANGE), ("t2_prev", "1차 최종", GREEN), ("t2_new", "현재", BLUE)]
+    keys = list(names)
+    fig, ax = plt.subplots(figsize=(8.2, 0.72 * len(keys) + 1.3))
+    hbars(ax, [names[k] for k in keys], [(label, [run(r, f"cond:{k}")["med_all_ok"] for k in keys], color) for r, label, color in runs],
+          "새 가상 약봉투 시험: 약 정보가 모두 맞은 비율 (%)", hi=112)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.45, -0.07), ncol=3, frameon=False)
     save(fig, "chart-conditions.png")
 
 

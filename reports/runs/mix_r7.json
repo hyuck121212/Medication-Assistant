@@ -1,0 +1,93 @@
+{
+ "ckpt": "models/runs/mix6/last.pt,models/runs/r7/last.pt",
+ "rows": [
+  {
+   "mix": "1+0",
+   "val": {
+    "cer": 1.87,
+    "line_acc": 96.59,
+    "role_acc": {
+     "amount": 98.9,
+     "days": 100.0,
+     "etc": 94.2,
+     "head": 98.7,
+     "name": 96.6,
+     "times": 100.0
+    }
+   },
+   "real_dev": {
+    "cer": 3.76,
+    "line_acc": 79.88,
+    "role_acc": {
+     "text": 79.9
+    }
+   }
+  },
+  {
+   "mix": "0+1",
+   "val": {
+    "cer": 1.793,
+    "line_acc": 96.05,
+    "role_acc": {
+     "amount": 96.8,
+     "days": 100.0,
+     "etc": 93.9,
+     "head": 97.5,
+     "name": 96.6,
+     "times": 100.0
+    }
+   },
+   "real_dev": {
+    "cer": 5.927,
+    "line_acc": 77.44,
+    "role_acc": {
+     "text": 77.4
+    }
+   }
+  },
+  {
+   "mix": "0.7+0.3",
+   "val": {
+    "cer": 1.774,
+    "line_acc": 96.46,
+    "role_acc": {
+     "amount": 97.9,
+     "days": 100.0,
+     "etc": 94.5,
+     "head": 97.5,
+     "name": 96.6,
+     "times": 100.0
+    }
+   },
+   "real_dev": {
+    "cer": 4.143,
+    "line_acc": 80.49,
+    "role_acc": {
+     "text": 80.5
+    }
+   }
+  },
+  {
+   "mix": "0.5+0.5",
+   "val": {
+    "cer": 1.812,
+    "line_acc": 96.46,
+    "role_acc": {
+     "amount": 97.9,
+     "days": 100.0,
+     "etc": 94.2,
+     "head": 97.5,
+     "name": 98.3,
+     "times": 100.0
+    }
+   },
+   "real_dev": {
+    "cer": 4.653,
+    "line_acc": 80.49,
+    "role_acc": {
+     "text": 80.5
+    }
+   }
+  }
+ ]
+}

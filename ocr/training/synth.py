@@ -374,18 +374,21 @@ def main():
     ap.add_argument("--docs", type=int, required=True)
     ap.add_argument("--start", type=int, default=0)
     ap.add_argument("--all-conditions", action="store_true", help="문서마다 모든 촬영 조건을 만든다(평가용)")
+    ap.add_argument("--layouts", default="", help="쉼표로 여러 개. 비우면 그 split의 배치")
+    ap.add_argument("--name", default="", help="data/synthetic 아래 폴더 이름. 비우면 split과 같음")
     ap.add_argument("--workers", type=int, default=6)
     a = ap.parse_args()
-    out = ROOT / "data" / "synthetic" / a.split
+    out = ROOT / "data" / "synthetic" / (a.name or a.split)
+    layouts = a.layouts.split(",") if a.layouts else LAYOUTS[a.split]
     (out / "images").mkdir(parents=True, exist_ok=True)
     rng = random.Random(a.start + 77)
     jobs = []
     for i in range(a.start, a.start + a.docs):
-        layout = LAYOUTS[a.split][i % len(LAYOUTS[a.split])]
+        layout = layouts[i % len(layouts)]
         conds = CONDITIONS if a.all_conditions else [rng.choice(CONDITIONS + ["mixed"] * 4)]
         jobs.append((a.split, i, layout, conds, str(out)))
     n = 0
-    with ProcessPoolExecutor(a.workers) as ex, open(out / "labels.jsonl", "a" if a.start else "w", encoding="utf-8") as f:
+    with ProcessPoolExecutor(a.workers) as ex, open(out / "labels.jsonl", "a" if a.start and not a.name else "w", encoding="utf-8") as f:
         for rows in ex.map(make_one, jobs, chunksize=4):
             for row in rows:
                 f.write(json.dumps(row, ensure_ascii=False) + "\n")

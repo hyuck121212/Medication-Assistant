@@ -1,0 +1,137 @@
+{
+ "ckpt": "models/runs/m05_15/last.pt,models/runs/r6/best.pt,models/runs/r6_300/last.pt",
+ "rows": [
+  {
+   "mix": "1+0+0",
+   "val": {
+    "cer": 2.289,
+    "line_acc": 95.5,
+    "role_acc": {
+     "amount": 95.8,
+     "days": 100.0,
+     "etc": 92.8,
+     "head": 98.7,
+     "name": 96.6,
+     "times": 100.0
+    }
+   },
+   "real_dev": {
+    "cer": 4.143,
+    "line_acc": 78.05,
+    "role_acc": {
+     "text": 78.0
+    }
+   }
+  },
+  {
+   "mix": "0+1+0",
+   "val": {
+    "cer": 1.889,
+    "line_acc": 96.46,
+    "role_acc": {
+     "amount": 97.9,
+     "days": 100.0,
+     "etc": 94.5,
+     "head": 97.5,
+     "name": 96.6,
+     "times": 100.0
+    }
+   },
+   "real_dev": {
+    "cer": 4.525,
+    "line_acc": 78.66,
+    "role_acc": {
+     "text": 78.7
+    }
+   }
+  },
+  {
+   "mix": "0+0+1",
+   "val": {
+    "cer": 2.022,
+    "line_acc": 95.78,
+    "role_acc": {
+     "amount": 98.9,
+     "days": 100.0,
+     "etc": 93.4,
+     "head": 97.5,
+     "name": 93.1,
+     "times": 100.0
+    }
+   },
+   "real_dev": {
+    "cer": 5.736,
+    "line_acc": 73.17,
+    "role_acc": {
+     "text": 73.2
+    }
+   }
+  },
+  {
+   "mix": "0.5+0+0.5",
+   "val": {
+    "cer": 1.87,
+    "line_acc": 96.59,
+    "role_acc": {
+     "amount": 98.9,
+     "days": 100.0,
+     "etc": 94.2,
+     "head": 98.7,
+     "name": 96.6,
+     "times": 100.0
+    }
+   },
+   "real_dev": {
+    "cer": 3.76,
+    "line_acc": 79.88,
+    "role_acc": {
+     "text": 79.9
+    }
+   }
+  },
+  {
+   "mix": "0.7+0+0.3",
+   "val": {
+    "cer": 1.984,
+    "line_acc": 96.46,
+    "role_acc": {
+     "amount": 97.9,
+     "days": 100.0,
+     "etc": 94.2,
+     "head": 98.7,
+     "name": 96.6,
+     "times": 100.0
+    }
+   },
+   "real_dev": {
+    "cer": 3.824,
+    "line_acc": 79.88,
+    "role_acc": {
+     "text": 79.9
+    }
+   }
+  },
+  {
+   "mix": "0.3+0.4+0.3",
+   "val": {
+    "cer": 1.831,
+    "line_acc": 96.59,
+    "role_acc": {
+     "amount": 98.9,
+     "days": 100.0,
+     "etc": 94.5,
+     "head": 97.5,
+     "name": 96.6,
+     "times": 100.0
+    }
+   },
+   "real_dev": {
+    "cer": 4.015,
+    "line_acc": 79.27,
+    "role_acc": {
+     "text": 79.3
+    }
+   }
+  }
+ ]
+}

@@ -50,6 +50,8 @@ def sharpness(img) -> float:
     return float(cv2.Laplacian(cv2.resize(g, None, fx=s, fy=s, interpolation=cv2.INTER_AREA), cv2.CV_64F).var())
 
 
+BLURRY = 50  # 가상 검증 자료에서 흐린 사진은 9~46, 나머지는 64 이상, 실제 사진은 300 이상이었다
+
 METHODS = {
     "none": lambda x: x, "clahe": clahe, "illumination": illumination, "denoise": denoise, "sharpen": sharpen, "upscale": upscale,
     "binarize": binarize, "illumination+sharpen": lambda x: sharpen(illumination(x)),

@@ -96,7 +96,7 @@
   "real_dev_line_acc": 73.12
  },
  {
-  "label": "최종 (1·2회차를 5%, 15% 섞음)",
+  "label": "1차 최종 (1·2회차 섞음)",
   "ckpt": "m05_15",
   "val": 2.012,
   "val_line_acc": 95.0,
@@ -110,5 +110,53 @@
   },
   "real_dev": 3.193,
   "real_dev_line_acc": 80.65
+ },
+ {
+  "label": "6회차",
+  "ckpt": "r6",
+  "val": 1.792,
+  "val_line_acc": 95.46,
+  "val_roles": {
+   "amount": 99.2,
+   "days": 99.2,
+   "etc": 92.9,
+   "head": 95.8,
+   "name": 93.3,
+   "times": 100.0
+  },
+  "real_dev": 4.447,
+  "real_dev_line_acc": 74.19
+ },
+ {
+  "label": "7회차",
+  "ckpt": "r7",
+  "val": 1.622,
+  "val_line_acc": 95.91,
+  "val_roles": {
+   "amount": 97.9,
+   "days": 99.2,
+   "etc": 93.7,
+   "head": 95.8,
+   "name": 95.4,
+   "times": 100.0
+  },
+  "real_dev": 4.447,
+  "real_dev_line_acc": 80.65
+ },
+ {
+  "label": "최종 (1차 최종과 6회차의 평균)",
+  "ckpt": "mix6",
+  "val": 1.685,
+  "val_line_acc": 95.91,
+  "val_roles": {
+   "amount": 99.2,
+   "days": 99.2,
+   "etc": 93.5,
+   "head": 96.2,
+   "name": 94.6,
+   "times": 100.0
+  },
+  "real_dev": 2.737,
+  "real_dev_line_acc": 82.8
  }
 ]

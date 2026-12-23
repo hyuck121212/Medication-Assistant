@@ -1,0 +1,20 @@
+{
+ "train": "train_r1,lines_r7:2",
+ "val": "val,real_dev,real_dev2",
+ "init": "models/runs/mix6/last.pt",
+ "init_mix": 1.0,
+ "out": "r7",
+ "steps": 300,
+ "px": 7000,
+ "lr": 4e-05,
+ "rel_lr": 0.0,
+ "ema": 0.98,
+ "aug": 1.0,
+ "l2sp": 0.0,
+ "keep": "",
+ "keep_w": 1.0,
+ "keep_px": 3000,
+ "eval_every": 100,
+ "threads": 6,
+ "resume": false
+}

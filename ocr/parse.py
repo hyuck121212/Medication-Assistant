@@ -9,10 +9,11 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass
+from functools import lru_cache
 
 import numpy as np
 
-from .drugs import DrugIndex, edit_distance, normalize, numbers
+from .drugs import DrugIndex, glyph_distance, numbers
 from .engine import Line
 
 CHECK_CONF = 0.90       # 값이 든 줄의 최소 글자 확률이 이보다 낮으면 확인 요청 (검증 세트로 정함)
@@ -28,12 +29,15 @@ OTHER_HEADERS = ["약효", "효능", "효능효과", "복약안내", "주의사�
 STOP = re.compile(r"총액|부담금|합계|수납|영수|사업자|전화|TEL|약국|조제일|환자|성명|주의하|보관하|상의하|복용하세요|문의하|님$|가상|일반의약품|전문의약품|용법|용량$|효능|내\s*복\s*약|복약\s*안내|약봉투", re.I)
 FORM = re.compile(r"정(?![가-힣])|정\d|캡슐|시럽|과립|현탁|연질|서방|산(?![가-힣])|환(?![가-힣])|액(?![가-힣])|크림|연고|패취|주(?![가-힣])|탕|\d\s*(?:mg|g|ml|μg|mcg|밀리그[램람])", re.I)
 # 약 이름 아래에 적히는 효능 문구와, 이름 자리에 올 수 없는 짧은 용량 표기
-NOT_NAME = re.compile(r"[가-힣]\s*(?:는|은|한|인|주는|위한)\s*약$|(?:소염|진통|해열|항생|소화|이뇨|진해|거담|제산|항히스타민)제$|치료(?:제|약)$|^\d+(?:\.\d+)?\s*\D{1,3}$")
+NOT_NAME = re.compile(r"[가-힣]\s*(?:는|은|한|인|주는|위한)\s*약$|(?:소염|진통|해열|항생|소화|이뇨|진해|거담|제산|항히스타민)제$|(?:치료|조절|억제|이완)(?:제|약)$|(?:증상|통증|가래|기침)\s*완화$|^\d+(?:\.\d+)?\s*\D{1,3}$")
 UNIT = r"정|캡슐|포|알|mL|ml|cc|방울|환|개|병|스푼"
 NUM = r"\d+(?:\.\d+)?"
 RE_AMOUNT = re.compile(rf"(?<![\d.])({NUM}|반)\s*({UNIT})(?=\s*(?:씩|[,/·]|$|\s))", re.I)
 RE_TIMES = [re.compile(r"(?:1\s*일|하루에?|매일)\s*(\d{1,2})\s*[회번]"), re.compile(r"(?<!\d)(\d{1,2})\s*회(?=\s*,?\s*\d{1,3}\s*일)")]
 RE_DAYS = re.compile(r"(?<![\d.])(\d{1,3})\s*일\s*(?:분|간|치)")
+UNIT_CELL = {"times": re.compile(r"\d{1,2}\s*[회번]"), "days": re.compile(r"\d{1,3}\s*일\s*[분간치]?"), "amount": re.compile(rf"(?:{NUM}|반)\s*(?:{UNIT})", re.I)}
+LOOSE = {"times": r"([1-9])\s*[가-힣]", "days": r"([1-9]\d?)\s*[가-힣]{1,2}", "amount": r"((?:[1-9]\d?|0)(?:\.\d+)?)\s*[가-힣]{1,2}"}
+PRICE = re.compile(r"[\d,.\s]+원|\d{1,3}(?:,\d{3})+")
 KO_NUM = {"한": 1, "두": 2, "세": 3, "네": 4}
 RE_TIMES_KO = re.compile(r"(?:1\s*일|하루에?)\s*(한|두|세|네)\s*번")
 
@@ -92,17 +96,24 @@ def _key(t: str) -> str:
     return re.sub(r"[\s·:()\[\]|]", "", t)
 
 
-def header_kind(text: str) -> str | None:
+SURE, FUZZY = 0.23, 0.45    # 머리글 하나만 보고 믿는 거리, 같은 줄에 확실한 머리글이 있을 때 받아들이는 거리
+
+
+@lru_cache(4096)
+def header_match(text: str) -> tuple[str | None, float]:
+    """가장 비슷한 머리글의 뜻과 거리(글자당 0~1). 뜻이 다른 머리글과 비슷하게 가까우면 정하지 않는다."""
     t = _key(text)
     if not 2 <= len(t) <= 10:
-        return None
-    for kind, words in HEADERS.items():
-        if t in words:
-            return kind
-    if t in OTHER_HEADERS:
-        return "other"
-    best = min(((edit_distance(t, w) / len(w), kind) for kind, words in HEADERS.items() for w in words if len(w) >= 4), default=(1, None))
-    return best[1] if best[0] <= 0.25 else None
+        return None, 1.0
+    best = {k: min(glyph_distance(t, w) / max(len(w), len(t)) for w in words) for k, words in (*HEADERS.items(), ("other", OTHER_HEADERS))}
+    kind = min(best, key=best.get)
+    second = min(v for k, v in best.items() if k != kind)
+    return (kind, best[kind]) if best[kind] == 0 or second - best[kind] >= 0.1 else (None, 1.0)
+
+
+def header_kind(text: str) -> str | None:
+    kind, d = header_match(text)
+    return kind if d <= (SURE if len(_key(text)) > 2 else 0.17) else None
 
 
 def field(value, raw="", line: Line | None = None, ok=True, reason="", source="label"):
@@ -145,11 +156,31 @@ def from_usage(line: Line) -> dict:
 def from_cell(kind: str, cell: Cell) -> dict:
     pat = {"times": r"(\d{1,2})\s*[회번]?", "days": r"(\d{1,3})\s*일?\s*[분간치]?", "amount": rf"({NUM}|반)\s*({UNIT})?"}[kind]
     m = re.fullmatch(pat, cell.text, re.I)
+    if m and re.match(r"0\d", m.group(1)):  # '05정'은 소수점을 놓친 '0.5정'일 수 있다
+        m = None
+    if not m and not any(rx.fullmatch(cell.text) for rx in UNIT_CELL.values()):  # 숫자는 읽었고 단위만 흐린 칸: 1캠슐, 3히
+        loose = re.fullmatch(LOOSE[kind], cell.text)
+        if loose and float(loose[1]) > 0:
+            return {kind: field(float(loose[1]) if kind == "amount" else int(loose[1]), cell.text, cell.line, False, "단위가 흐려요")}
     if not m:
         return {kind: field(None, cell.text, cell.line, reason="숫자를 읽지 못했어요")}
     if kind == "amount":
         return {"amount": read_number(cell.line, m, 1, 0.1, 100, False), "unit": m.group(2)}
     return {kind: read_number(cell.line, m, 1, 1, MAX_TIMES if kind == "times" else MAX_DAYS)}
+
+
+def _inside(name: str) -> str:
+    """괄호 안의 성분명. 닫는 괄호를 놓친 경우도 읽은 데까지 돌려준다."""
+    return re.sub(r"\s", "", name.partition("(")[2].rstrip(") "))
+
+
+def ask_all(parsed: dict, reason: str) -> dict:
+    """사진이 흐리면 또렷해 보이는 값도 믿지 않고 모두 확인을 받는다."""
+    for m in (*parsed["medications"], parsed["common"]):
+        for f in m.values():
+            if isinstance(f, dict) and f.get("status") == "ok":
+                f.update(status="check", reason=reason)
+    return parsed
 
 
 class Parser:
@@ -172,33 +203,60 @@ class Parser:
         return {"medications": meds, "common": common, "warnings": warnings}
 
     # ── 표 ──────────────────────────────────────────────
+    def _header_row(self, cells: list[Cell], slope: Slope) -> tuple[Cell | None, dict[str, Cell], set[str]]:
+        """같은 글줄에 놓인 머리글을 모은다. 확실한 것이 둘 이상이면 같은 줄의 흐린 머리글도 받아들인다."""
+        heads = [(c, *header_match(c.text)) for c in cells]
+        sure = [(c, k) for c, k, _ in heads if k and k != "other" and header_kind(c.text)]
+        best: tuple = (0, None, {}, set())
+        for c, _ in sure:
+            row = [(c2, k2, d2) for c2, k2, d2 in heads if k2 and d2 <= FUZZY and abs(slope.y_on(c.cx, c.y, c2.cx) - c2.y) < 0.9 * max(c.h, c2.h)]
+            certain = {k2 for c2, k2, _ in row if k2 != "other" and header_kind(c2.text)}
+            if len(certain) < 2:
+                row = [r for r in row if header_kind(r[0].text)]
+            cols: dict[str, Cell] = {}
+            weak, name = set(), None
+            for c2, k2, d2 in sorted(row, key=lambda r: r[2]):
+                if k2 == "name":
+                    name = name or c2
+                elif k2 == "other":
+                    cols[f"other{c2.x0:.0f}"] = c2
+                elif k2 not in cols:
+                    cols[k2] = c2
+                    if not header_kind(c2.text):
+                        weak.add(k2)
+            if name:
+                cols = {k: v for k, v in cols.items() if v.x0 > name.x0}
+            score = sum(not k.startswith("other") for k in cols) + bool(name)
+            if score > best[0]:
+                best = (score, name, cols, weak)
+        return best[1:] if best[0] >= 2 and any(not k.startswith("other") for k in best[2]) else (None, {}, set())
+
     def _table(self, cells: list[Cell], slope: Slope) -> list[dict]:
-        heads = [(header_kind(c.text), c) for c in cells]
-        best: dict[str, Cell] = {}
-        for k, c in heads:
-            if k != "name":
-                continue
-            row = {"name": c}
-            for k2, c2 in heads:
-                if k2 and k2 != "name" and c2.x0 > c.x0 and abs(slope.y_on(c.cx, c.y, c2.cx) - c2.y) < 0.9 * max(c.h, c2.h):
-                    row.setdefault(k2 if k2 != "other" else f"other{c2.x0:.0f}", c2)
-            if len({k for k in row if not k.startswith("other")}) > len({k for k in best if not k.startswith("other")}):
-                best = row
-        if len([k for k in best if not k.startswith("other")]) < 2:
+        name_head, heads, weak = self._header_row(cells, slope)
+        cols = {k: c.cx for k, c in heads.items()}
+        ref = name_head or next(iter(heads.values()), None)
+        body = [c for c in cells if not ref or c.y > slope.y_on(ref.cx, ref.y, c.cx) + 0.6 * ref.h]
+        # 머리글을 못 읽은 열은 칸 안에 단위가 적혀 있을 때만(3회, 5일, 1정) 뜻을 정한다
+        for kind, rx in UNIT_CELL.items():
+            xs = [c.cx for c in body if rx.fullmatch(c.text)]
+            if kind not in cols and len(xs) >= (1 if heads else 2):
+                x = float(np.median(xs))
+                if all(abs(x - v) > 1.5 * body[0].h for v in cols.values()):
+                    cols[kind] = x
+        kinds = [k for k in cols if not k.startswith("other")]
+        if len(kinds) + bool(name_head) < 2:
             return []
-        name_head = best.pop("name")
-        cols = {k: c.cx for k, c in best.items()}
         gap = min([abs(a - b) for a in cols.values() for b in cols.values() if a != b] or [160])
         first_col = min(cols.values()) - 0.5 * gap
-        body = [c for c in cells if c.y > slope.y_on(name_head.cx, name_head.y, c.cx) + 0.6 * name_head.h]
+        base_x = name_head.cx if name_head else first_col / 2
         # 숫자 칸이 옆에 있는 줄만 약 이름으로 본다
-        meds, last_y = [], name_head.y
-        for c in sorted(body, key=lambda c: slope.y_on(c.cx, c.y, name_head.cx)):
-            if c.x0 > first_col or c.x0 < name_head.x0 - 3.5 * name_head.h or header_kind(c.text):
+        meds, last_y = [], ref.y if ref else 0
+        for c in sorted(body, key=lambda c: slope.y_on(c.cx, c.y, base_x)):
+            if c.x0 > first_col or (name_head and c.x0 < name_head.x0 - 3.5 * name_head.h) or header_kind(c.text):
                 continue
             row, dist = {}, {}
             for v in body:
-                if v is c or v.x0 < c.x1 - 0.2 * c.h:
+                if v is c or v.x0 < c.x1 - 0.2 * c.h or PRICE.fullmatch(v.text):
                     continue
                 dy = abs(slope.y_on(c.cx, c.y, v.cx) - v.y)
                 kind = min(cols, key=lambda k: abs(cols[k] - v.cx))
@@ -207,7 +265,7 @@ class Parser:
             vals = {k: v for k, v in row.items() if not k.startswith("other")}
             if not vals or not any(re.search(r"\d", v.text) for v in vals.values()):
                 continue
-            y_here = slope.y_on(c.cx, c.y, name_head.cx)
+            y_here = slope.y_on(c.cx, c.y, base_x)
             if meds and y_here - last_y > 6 * c.h:
                 break
             if STOP.search(c.text) and not FORM.search(c.text) or re.fullmatch(r"[\d,.\s원]+", c.text):
@@ -218,9 +276,11 @@ class Parser:
             for k, v in row.items():  # 원근으로 열이 비스듬하면 아래로 갈수록 기준 위치도 옮긴다
                 cols[k] = 0.4 * cols[k] + 0.6 * v.cx
             med = {"name": self._name(c.line)}
-            for k in best:
-                if not k.startswith("other"):
-                    med.update(from_cell(k, vals[k]) if k in vals else {k: field(None, reason="칸을 읽지 못했어요")})
+            for k in kinds:
+                got = from_cell(k, vals[k]) if k in vals else {k: field(None, reason="칸을 읽지 못했어요")}
+                if k in weak and got[k]["status"] == "ok" and not UNIT_CELL[k].fullmatch(vals[k].text):
+                    got[k].update(status="check", reason="열 제목이 흐려요")
+                med.update(got)
             meds.append(med)
         return meds
 
@@ -268,6 +328,9 @@ class Parser:
         if not top or top["score"] < 0.97:
             if f["status"] == "ok":
                 f.update(status="check", reason="공식 목록에 똑같은 이름이 없어요")
+        elif (inner := _inside(f["value"])) and all(inner not in _inside(c["name"]) for c in f["candidates"]):
+            if f["status"] == "ok":
+                f.update(status="check", reason="괄호 안 글자를 확인해 주세요")
         elif numbers(f["value"]) and not top["same_numbers"]:
             f.update(status="check", reason="함량 숫자를 확인해 주세요")
 

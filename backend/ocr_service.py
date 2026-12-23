@@ -8,7 +8,6 @@ import numpy as np
 from PIL import Image, UnidentifiedImageError
 
 MAX_PIXELS = 50_000_000
-BLURRY = 50  # 가상 검증 자료에서 흐린 사진은 9~46, 나머지는 64 이상, 실제 사진은 300 이상이었다
 
 
 class BadImage(ValueError):
@@ -66,7 +65,11 @@ class OcrService:
             t = time.perf_counter()
             lines = engine(img)
             out = parser(lines)
+        from ocr.parse import ask_all
+        from ocr.preprocess import BLURRY, sharpness
         h, w = img.shape[:2]
-        from ocr.preprocess import sharpness
-        return {**out, "found": bool(out["medications"]), "line_count": len(lines), "blurry": sharpness(img) < BLURRY, "image": {"width": w, "height": h}, "engine": engine.name,
+        blurry = sharpness(img) < BLURRY
+        if blurry:
+            ask_all(out, "사진이 흐려요")
+        return {**out, "found": bool(out["medications"]), "line_count": len(lines), "blurry": blurry, "image": {"width": w, "height": h}, "engine": engine.name,
                 "seconds": round(time.perf_counter() - t, 2)}

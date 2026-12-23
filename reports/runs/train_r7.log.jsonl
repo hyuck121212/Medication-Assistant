@@ -1,0 +1,7 @@
+{"step": 0, "train_lines": 107126, "cer": 1.685, "line_acc": 95.91, "role_acc": {"amount": 99.2, "days": 99.2, "etc": 93.5, "head": 96.2, "name": 94.6, "times": 100.0}, "real_dev": {"cer": 2.737, "line_acc": 82.8, "role_acc": {"text": 82.8}}, "real_dev2": {"cer": 5.058, "line_acc": 77.46, "role_acc": {"text": 77.5}}}
+{"step": 100, "loss": 0.5265, "lr": 3.04e-05, "min": 8.5}
+{"step": 100, "cer": 1.578, "line_acc": 96.0, "role_acc": {"amount": 99.2, "days": 99.2, "etc": 93.5, "head": 95.8, "name": 95.8, "times": 100.0}, "real_dev": {"cer": 2.851, "line_acc": 82.8, "role_acc": {"text": 82.8}}, "real_dev2": {"cer": 7.659, "line_acc": 70.42, "role_acc": {"text": 70.4}}}
+{"step": 200, "loss": 0.4784, "lr": 1.04e-05, "min": 16.8}
+{"step": 200, "cer": 1.654, "line_acc": 95.73, "role_acc": {"amount": 97.1, "days": 99.2, "etc": 93.6, "head": 95.5, "name": 95.4, "times": 100.0}, "real_dev": {"cer": 3.763, "line_acc": 81.72, "role_acc": {"text": 81.7}}, "real_dev2": {"cer": 8.526, "line_acc": 70.42, "role_acc": {"text": 70.4}}}
+{"step": 300, "loss": 0.3978, "lr": 4e-07, "min": 24.4}
+{"step": 300, "cer": 1.622, "line_acc": 95.91, "role_acc": {"amount": 97.9, "days": 99.2, "etc": 93.7, "head": 95.8, "name": 95.4, "times": 100.0}, "real_dev": {"cer": 4.447, "line_acc": 80.65, "role_acc": {"text": 80.6}}, "real_dev2": {"cer": 7.948, "line_acc": 71.83, "role_acc": {"text": 71.8}}}

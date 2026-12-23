@@ -1,0 +1,4123 @@
+{
+ "config": {
+  "data": "synthetic/test2",
+  "engine": "onnx",
+  "det": null,
+  "rec": null,
+  "side": 1280,
+  "pre": "illumination",
+  "conditions": "",
+  "every": 1,
+  "limit": 0,
+  "name": "t2_new"
+ },
+ "images": 270,
+ "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+ "results": {
+  "all": {
+   "cer": 1.23,
+   "line_acc": 95.64,
+   "det_recall": 99.68,
+   "name_acc": 95.46,
+   "times_acc": 99.28,
+   "days_acc": 98.81,
+   "amount_acc": 99.16,
+   "med_all_ok": 95.1,
+   "cand_top1": 94.03,
+   "cand_top5": 99.16,
+   "missing": 0.78,
+   "wrong_confirmed": 0.03,
+   "check_rate": 11.98,
+   "extra_meds": 0,
+   "meds": 837,
+   "p50_s": 2.758,
+   "p95_s": 4.542
+  },
+  "cond:clean": {
+   "cer": 0.05,
+   "line_acc": 99.54,
+   "det_recall": 100.0,
+   "name_acc": 98.92,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 98.92,
+   "cand_top1": 94.62,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 4.84,
+   "extra_meds": 0,
+   "meds": 93,
+   "p50_s": 2.923,
+   "p95_s": 4.968
+  },
+  "layout:package": {
+   "cer": 0.56,
+   "line_acc": 97.78,
+   "det_recall": 100.0,
+   "name_acc": 100.0,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 100.0,
+   "cand_top1": 80.0,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 11.39,
+   "extra_meds": 0,
+   "meds": 90,
+   "p50_s": 2.057,
+   "p95_s": 2.87
+  },
+  "cond:rotate": {
+   "cer": 0.02,
+   "line_acc": 99.85,
+   "det_recall": 100.0,
+   "name_acc": 98.92,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 98.92,
+   "cand_top1": 94.62,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 4.57,
+   "extra_meds": 0,
+   "meds": 93,
+   "p50_s": 2.683,
+   "p95_s": 4.644
+  },
+  "cond:perspective": {
+   "cer": 0.03,
+   "line_acc": 99.7,
+   "det_recall": 100.0,
+   "name_acc": 97.85,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 97.85,
+   "cand_top1": 94.62,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 5.38,
+   "extra_meds": 0,
+   "meds": 93,
+   "p50_s": 2.755,
+   "p95_s": 4.389
+  },
+  "cond:shadow": {
+   "cer": 0.03,
+   "line_acc": 99.7,
+   "det_recall": 100.0,
+   "name_acc": 98.92,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 98.92,
+   "cand_top1": 94.62,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 4.84,
+   "extra_meds": 0,
+   "meds": 93,
+   "p50_s": 2.824,
+   "p95_s": 4.491
+  },
+  "cond:glare": {
+   "cer": 0.07,
+   "line_acc": 99.39,
+   "det_recall": 100.0,
+   "name_acc": 98.92,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 98.92,
+   "cand_top1": 94.62,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 5.38,
+   "extra_meds": 0,
+   "meds": 93,
+   "p50_s": 2.894,
+   "p95_s": 4.505
+  },
+  "cond:blur": {
+   "cer": 3.08,
+   "line_acc": 84.35,
+   "det_recall": 99.54,
+   "name_acc": 82.8,
+   "times_acc": 100.0,
+   "days_acc": 96.77,
+   "amount_acc": 100.0,
+   "med_all_ok": 80.65,
+   "cand_top1": 94.62,
+   "cand_top5": 98.92,
+   "missing": 0.81,
+   "wrong_confirmed": 0.0,
+   "check_rate": 38.17,
+   "extra_meds": 0,
+   "meds": 93,
+   "p50_s": 2.722,
+   "p95_s": 4.341
+  },
+  "cond:lowres": {
+   "cer": 0.29,
+   "line_acc": 97.42,
+   "det_recall": 100.0,
+   "name_acc": 97.85,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 97.85,
+   "cand_top1": 94.62,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 7.26,
+   "extra_meds": 0,
+   "meds": 93,
+   "p50_s": 2.618,
+   "p95_s": 4.463
+  },
+  "cond:crumple": {
+   "cer": 0.05,
+   "line_acc": 99.54,
+   "det_recall": 100.0,
+   "name_acc": 97.85,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 97.85,
+   "cand_top1": 94.62,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.27,
+   "check_rate": 5.65,
+   "extra_meds": 0,
+   "meds": 93,
+   "p50_s": 2.775,
+   "p95_s": 4.444
+  },
+  "cond:mixed": {
+   "cer": 7.42,
+   "line_acc": 81.31,
+   "det_recall": 97.57,
+   "name_acc": 87.1,
+   "times_acc": 93.55,
+   "days_acc": 92.47,
+   "amount_acc": 92.47,
+   "med_all_ok": 86.02,
+   "cand_top1": 89.25,
+   "cand_top5": 93.55,
+   "missing": 6.18,
+   "wrong_confirmed": 0.0,
+   "check_rate": 31.72,
+   "extra_meds": 0,
+   "meds": 93,
+   "p50_s": 2.521,
+   "p95_s": 4.219
+  },
+  "layout:two_column": {
+   "cer": 0.84,
+   "line_acc": 95.13,
+   "det_recall": 100.0,
+   "name_acc": 96.22,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 96.22,
+   "cand_top1": 98.11,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.06,
+   "check_rate": 12.53,
+   "extra_meds": 0,
+   "meds": 423,
+   "p50_s": 3.504,
+   "p95_s": 5.015
+  },
+  "layout:reordered_table": {
+   "cer": 1.98,
+   "line_acc": 95.52,
+   "det_recall": 99.34,
+   "name_acc": 93.21,
+   "times_acc": 98.15,
+   "days_acc": 96.91,
+   "amount_acc": 97.84,
+   "med_all_ok": 92.28,
+   "cand_top1": 92.59,
+   "cand_top5": 97.84,
+   "missing": 2.01,
+   "wrong_confirmed": 0.0,
+   "check_rate": 11.42,
+   "extra_meds": 0,
+   "meds": 324,
+   "p50_s": 2.725,
+   "p95_s": 4.331
+  }
+ },
+ "details": [
+  {
+   "image": "test_05000_package_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05000_package_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05000_package_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05000_package_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05000_package_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05000_package_blur.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05000_package_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05000_package_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05000_package_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05001_two_column_clean.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씹거나 부수지 말고 삼켜서 복용하세요"
+    },
+    {
+     "role": "name",
+     "gt": "도네펨정10mg",
+     "pred": "도네펩정10mg"
+    },
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씹거나 부수지 말고 삼켜서 복용하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "도네펨정10mg",
+      "times": 3,
+      "days": 5,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "도네펩정10mg",
+       "check",
+       "도네펩정10mg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "1정씩 3회 5일분"
+      ],
+      "days": [
+       5,
+       "ok",
+       "1정씩 3회 5일분"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정씩 3회 5일분"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05001_two_column_rotate.jpg",
+   "wrong_lines": [
+    {
+     "role": "name",
+     "gt": "도네펨정10mg",
+     "pred": "도네펩정10mg"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "도네펨정10mg",
+      "times": 3,
+      "days": 5,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "도네펩정10mg",
+       "check",
+       "도네펩정10mg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "1정씩 3회 5일분"
+      ],
+      "days": [
+       5,
+       "ok",
+       "1정씩 3회 5일분"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정씩 3회 5일분"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05001_two_column_perspective.jpg",
+   "wrong_lines": [
+    {
+     "role": "name",
+     "gt": "도네펨정10mg",
+     "pred": "도네펩정10mg"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "도네펨정10mg",
+      "times": 3,
+      "days": 5,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "도네펩정10mg",
+       "check",
+       "도네펩정10mg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "1정씩 3회 5일분"
+      ],
+      "days": [
+       5,
+       "ok",
+       "1정씩 3회 5일분"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정씩 3회 5일분"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05001_two_column_shadow.jpg",
+   "wrong_lines": [
+    {
+     "role": "name",
+     "gt": "도네펨정10mg",
+     "pred": "도네펩정10mg"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "도네펨정10mg",
+      "times": 3,
+      "days": 5,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "도네펩정10mg",
+       "check",
+       "도네펩정10mg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "1정씩 3회 5일분"
+      ],
+      "days": [
+       5,
+       "ok",
+       "1정씩 3회 5일분"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정씩 3회 5일분"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05001_two_column_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "name",
+     "gt": "도네펨정10mg",
+     "pred": "도네펩정10mg"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "도네펨정10mg",
+      "times": 3,
+      "days": 5,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "도네펩정10mg",
+       "check",
+       "도네펩정10mg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "1정씩 3회 5일분"
+      ],
+      "days": [
+       5,
+       "ok",
+       "1정씩 3회 5일분"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정씩 3회 5일분"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05001_two_column_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    },
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씹거나 부수지 알고 삼켜서 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "위산문비 억제제"
+    },
+    {
+     "role": "name",
+     "gt": "도네펨정10mg",
+     "pred": "도네팸정10mg"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "위산문비 억제제"
+    },
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씹거나 부수지 말고 상켜서 복용하세요."
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "도네펨정10mg",
+      "times": 3,
+      "days": 5,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "도네팸정10mg",
+       "check",
+       "도네팸정10mg"
+      ],
+      "times": [
+       3,
+       "check",
+       "1정씩 3회 5일분"
+      ],
+      "days": [
+       5,
+       "check",
+       "1정씩 3회 5일분"
+      ],
+      "amount": [
+       1.0,
+       "check",
+       "1정씩 3회 5일분"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05001_two_column_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "위산문비 억제제"
+    },
+    {
+     "role": "name",
+     "gt": "도네펨정10mg",
+     "pred": "도네펩정10mg"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "도네펨정10mg",
+      "times": 3,
+      "days": 5,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "도네펩정10mg",
+       "check",
+       "도네펩정10mg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "1정씩 3회 5일분"
+      ],
+      "days": [
+       5,
+       "ok",
+       "1정씩 3회 5일분"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정씩 3회 5일분"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05001_two_column_crumple.jpg",
+   "wrong_lines": [
+    {
+     "role": "name",
+     "gt": "도네펨정10mg",
+     "pred": "도네펩정10mg"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "도네펨정10mg",
+      "times": 3,
+      "days": 5,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "도네펩정10mg",
+       "check",
+       "도네펩정10mg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "1정씩 3회 5일분"
+      ],
+      "days": [
+       5,
+       "ok",
+       "1정씩 3회 5일분"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정씩 3회 5일분"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05001_two_column_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    },
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씹거나 부수지 말고 삼켜서 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충문한 물과 함께 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씹거나 부수지 말고 삼켜서 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씹거나 부수지 말고 삼켜서 복용하세요"
+    },
+    {
+     "role": "name",
+     "gt": "도네펨정10mg",
+     "pred": "도네펩정10mg"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "위산문비 억제제"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "도네펨정10mg",
+      "times": 3,
+      "days": 5,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "도네펩정10mg",
+       "check",
+       "도네펩정10mg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "1정씩 3회 5일분"
+      ],
+      "days": [
+       5,
+       "ok",
+       "1정씩 3회 5일분"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1정씩 3회 5일분"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05002_reordered_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05002_reordered_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05002_reordered_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05002_reordered_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05002_reordered_table_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05002_reordered_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "* 테스트용 가상 생플 (실제 체방 아님)"
+    },
+    {
+     "role": "head",
+     "gt": "처방의약품의 명칭",
+     "pred": "체방의약품의 명칭"
+    },
+    {
+     "role": "head",
+     "gt": "총투약일수",
+     "pred": "층투약일수"
+    },
+    {
+     "role": "head",
+     "gt": "약효",
+     "pred": "약호"
+    },
+    {
+     "role": "name",
+     "gt": "써티칸정0.25mg(에베로리무스)",
+     "pred": "페티칸정0.25mg(에베로리무스)"
+    },
+    {
+     "role": "days",
+     "gt": "4",
+     "pred": ""
+    },
+    {
+     "role": "days",
+     "gt": "4",
+     "pred": ""
+    },
+    {
+     "role": "days",
+     "gt": "4",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소파를 듬는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전페 주의하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 약사페게 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "써티칸정0.25mg(에베로리무스)",
+      "times": 2,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "페티칸정0.25mg(에베로리무스)",
+       "check",
+       "페티칸정0.25mg(에베로리무스)"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1.00"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "게로나살스프레이0.1%",
+      "times": 2,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "게로나살스프레이0.1%",
+       "check",
+       "게로나살스프레이0.1%"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "아미듀오시럽",
+      "times": 2,
+      "days": 4,
+      "amount": "10"
+     },
+     "pred": {
+      "name": [
+       "아미듀오시럽",
+       "ok",
+       "아미듀오시럽"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       10.0,
+       "ok",
+       "10.0"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05002_reordered_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "즐릴 수 있으니 운전에 주의하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05002_reordered_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05002_reordered_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "조제일자 2026-04-18",
+     "pred": "트제일자 2026-04-18"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "기분 9통 (에처"
+    },
+    {
+     "role": "head",
+     "gt": "처방의약품의 명칭",
+     "pred": "박용의 일"
+    },
+    {
+     "role": "head",
+     "gt": "총투약일수",
+     "pred": ""
+    },
+    {
+     "role": "head",
+     "gt": "1일투여횟수",
+     "pred": "1일0이일수"
+    },
+    {
+     "role": "head",
+     "gt": "1회투약량",
+     "pred": "1회부 개일"
+    },
+    {
+     "role": "head",
+     "gt": "약효",
+     "pred": "EE일"
+    },
+    {
+     "role": "name",
+     "gt": "써티칸정0.25mg(에베로리무스)",
+     "pred": ""
+    },
+    {
+     "role": "days",
+     "gt": "4",
+     "pred": ""
+    },
+    {
+     "role": "times",
+     "gt": "2",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "알레르기 증상 완화",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "게로나살스프레이0.1%",
+     "pred": ""
+    },
+    {
+     "role": "days",
+     "gt": "4",
+     "pred": ""
+    },
+    {
+     "role": "times",
+     "gt": "2",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "아미듀오시럽",
+     "pred": "영요사일"
+    },
+    {
+     "role": "days",
+     "gt": "4",
+     "pred": ""
+    },
+    {
+     "role": "times",
+     "gt": "2",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "동수g8 지 일5"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "2일- D00 30m 2mm"
+    },
+    {
+     "role": "etc",
+     "gt": "샘플종로약국",
+     "pred": "방출증요맥국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "mEL, 000-0000-0"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "넥자에제 원액하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "써티칸정0.25mg(에베로리무스)",
+      "times": 2,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "게로나살스프레이0.1%",
+      "times": 2,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "아미듀오시럽",
+      "times": 2,
+      "days": 4,
+      "amount": "10"
+     },
+     "pred": null
+    }
+   ]
+  },
+  {
+   "image": "test_05003_package_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05003_package_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05003_package_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05003_package_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05003_package_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05003_package_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "용법·용량",
+     "pred": "용법-용량"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05003_package_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05003_package_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05003_package_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "테스트용 가상 샘플 (실제 제품 아님)",
+     "pred": "테스트용 가상 샘플 (실제 제움 아님)"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05004_two_column_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05004_two_column_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05004_two_column_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05004_two_column_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05004_two_column_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05004_two_column_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씹거나 부수지 알고 삼켜서 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씹거나 부수지 알고 삼켜서 복용하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05004_two_column_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05004_two_column_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05004_two_column_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스르용 가상 샘플(실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "어지러움 완화",
+     "pred": "어치라용 완화"
+    },
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "짧거나 부수지떻고상거서 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "콜레스테물을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "좋필 수 있으니 문전에 주의하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해입, 진용, 소염제"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "플말 수 있으니 올건에 주의하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "하거나 부수지됐고 상해서 복용적세요."
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "먹은 약사에게 문의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05005_reordered_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05005_reordered_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05005_reordered_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05005_reordered_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05005_reordered_table_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05005_reordered_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "head",
+     "gt": "처방의약품의 명칭",
+     "pred": "처방의약품의 명침"
+    },
+    {
+     "role": "head",
+     "gt": "1일투여횟수",
+     "pred": "1일투어횟수"
+    },
+    {
+     "role": "head",
+     "gt": "약효",
+     "pred": "약회"
+    },
+    {
+     "role": "name",
+     "gt": "헤모렉스크림(프라목신염산염)",
+     "pred": "헤모렉스크립(프라록신업산업)"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "위산분비 역제제"
+    },
+    {
+     "role": "name",
+     "gt": "라베리튼정20mg",
+     "pred": "라베리든정20mg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "혈담을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 탕지 않는 곳에 두세요."
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "헤모렉스크림(프라목신염산염)",
+      "times": 3,
+      "days": 14,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "헤모렉스크립(프라록신업산업)",
+       "check",
+       "헤모렉스크립(프라록신업산업)"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3"
+      ],
+      "days": [
+       14,
+       "ok",
+       "14"
+      ],
+      "amount": [
+       1.5,
+       "ok",
+       "1.5"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "라베리튼정20mg",
+      "times": 3,
+      "days": 14,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "라베리든정20mg",
+       "check",
+       "라베리든정20mg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3"
+      ],
+      "days": [
+       14,
+       "ok",
+       "14"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1.00"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05005_reordered_table_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05005_reordered_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05005_reordered_table_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05006_package_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05006_package_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05006_package_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05006_package_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05006_package_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05006_package_blur.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05006_package_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05006_package_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05006_package_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05007_two_column_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05007_two_column_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05007_two_column_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05007_two_column_shadow.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05007_two_column_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05007_two_column_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전에 주의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전에 주의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05007_two_column_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전에 주의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씹거나 부수지 말고 삼켜서 복용하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05007_two_column_crumple.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약사와 상의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05007_two_column_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "즐릴 수 있으니 운전에 주의하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "플릴 수 있으니 운전에 주의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씹거나 부수지 말고 삼켜서 복용하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05008_reordered_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05008_reordered_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05008_reordered_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05008_reordered_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05008_reordered_table_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05008_reordered_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "head",
+     "gt": "처방의약품의 명칭",
+     "pred": "체방의약품의 명칭"
+    },
+    {
+     "role": "name",
+     "gt": "빔프로정50mg",
+     "pred": "빙프로정50mg"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "유산분비 억제제"
+    },
+    {
+     "role": "etc",
+     "gt": "• 어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "• 어린이 손이 닿지 알는 곳에 두세요."
+    },
+    {
+     "role": "etc",
+     "gt": "• 이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "• 아상 증상이 있으면 약사와 상의하세요."
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "빔프로정50mg",
+      "times": 3,
+      "days": 60,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "빙프로정50mg",
+       "check",
+       "빙프로정50mg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3"
+      ],
+      "days": [
+       60,
+       "ok",
+       "60"
+      ],
+      "amount": [
+       0.5,
+       "ok",
+       "0.5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05008_reordered_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "name",
+     "gt": "빔프로정50mg",
+     "pred": "빙프로정50mg"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "빔프로정50mg",
+      "times": 3,
+      "days": 60,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "빙프로정50mg",
+       "check",
+       "빙프로정50mg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3"
+      ],
+      "days": [
+       60,
+       "ok",
+       "60"
+      ],
+      "amount": [
+       0.5,
+       "ok",
+       "0.5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05008_reordered_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05008_reordered_table_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05009_package_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05009_package_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05009_package_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05009_package_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05009_package_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05009_package_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "• 이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "• 이상 증상이 있으면 약사와 삼의하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "• 씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "• 씹거나 부수지 말고 샴켜서 복용하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05009_package_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05009_package_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05009_package_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05010_two_column_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05010_two_column_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05010_two_column_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05010_two_column_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05010_two_column_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05010_two_column_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "쉽거나 부수지 알고 살켜서 복용하세요."
+    },
+    {
+     "role": "name",
+     "gt": "에소시드정40mg(에스오메프라졸마그네슘삼수화물)",
+     "pred": "에소시드정40mg(에스오메프라졸마그네슐삼수화물)"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "에소시드정40mg(에스오메프라졸마그네슘삼수화물)",
+      "times": 3,
+      "days": 90,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "에소시드정40mg(에스오메프라졸마그네슐삼수화물)",
+       "check",
+       "에소시드정40mg(에스오메프라졸마그네슐삼수화물)"
+      ],
+      "times": [
+       3,
+       "ok",
+       "1.5정씩 3회 90일분"
+      ],
+      "days": [
+       90,
+       "ok",
+       "1.5정씩 3회 90일분"
+      ],
+      "amount": [
+       1.5,
+       "ok",
+       "1.5정씩 3회 90일분"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05010_two_column_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05010_two_column_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05010_two_column_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "콜레스테몰을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해 실온에 보관하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05011_reordered_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05011_reordered_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05011_reordered_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05011_reordered_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05011_reordered_table_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05011_reordered_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "name",
+     "gt": "알도셉트구강붕해필름10mg",
+     "pred": "알도셉트구강붕해별름10mg"
+    },
+    {
+     "role": "etc",
+     "gt": "기침, 가래 완화",
+     "pred": "기침, 가래 관화"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "알도셉트구강붕해필름10mg",
+      "times": 1,
+      "days": 7,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "알도셉트구강붕해별름10mg",
+       "check",
+       "알도셉트구강붕해별름10mg"
+      ],
+      "times": [
+       1,
+       "check",
+       "1회"
+      ],
+      "days": [
+       7,
+       "check",
+       "7일"
+      ],
+      "amount": [
+       1.0,
+       "check",
+       "1정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05011_reordered_table_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05011_reordered_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05011_reordered_table_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05012_package_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05012_package_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05012_package_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05012_package_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05012_package_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05012_package_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "• 어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "• 여린이 손이 탕지 않는 곳에 두세요."
+    },
+    {
+     "role": "etc",
+     "gt": "• 이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "• 이상 줍삼이 있으면 약사와 삼의하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05012_package_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05012_package_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05012_package_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05013_two_column_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05013_two_column_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05013_two_column_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05013_two_column_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05013_two_column_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05013_two_column_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 문전에 주의하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 약사에계 문의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05013_two_column_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전에 주의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "위산문비 억제제"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05013_two_column_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05013_two_column_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전에 주의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "위산문비 억제제"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충문한 물과 함께 복용하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05014_reordered_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05014_reordered_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05014_reordered_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05014_reordered_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05014_reordered_table_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05014_reordered_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "근육 이완제",
+     "pred": "근육 이원제"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "질당을 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "마니신",
+     "pred": "마나신"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "촬암을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "위정운동 조졸제"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 역사에게 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "마니신",
+      "times": 3,
+      "days": 5,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "마나신",
+       "check",
+       "마나신"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3회"
+      ],
+      "days": [
+       5,
+       "ok",
+       "5일"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1포"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05014_reordered_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05014_reordered_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05014_reordered_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트을 기상 생플 (실제처방 이념)"
+    },
+    {
+     "role": "head",
+     "gt": "처방의약품의 명칭",
+     "pred": "서방의약품의 명침"
+    },
+    {
+     "role": "head",
+     "gt": "1일투여횟수",
+     "pred": "1일투어회수"
+    },
+    {
+     "role": "head",
+     "gt": "1회투약량",
+     "pred": "1회투하량"
+    },
+    {
+     "role": "head",
+     "gt": "약효",
+     "pred": "이료"
+    },
+    {
+     "role": "name",
+     "gt": "크레칸데정5/8mg",
+     "pred": "크래칸데정6/8mg"
+    },
+    {
+     "role": "etc",
+     "gt": "근육 이완제",
+     "pred": "근록 이원제"
+    },
+    {
+     "role": "amount",
+     "gt": "0.5정",
+     "pred": "0.6점"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "얼답을 날추는 와"
+    },
+    {
+     "role": "name",
+     "gt": "마니신",
+     "pred": "마니선"
+    },
+    {
+     "role": "days",
+     "gt": "5일",
+     "pred": "6일"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "혈임을 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "유니페니돈정200mg(피르페니돈)",
+     "pred": "유니메니동정200mg(피르페니)"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "위정운동 조실세"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "총분한 붙과 함께 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "• 어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "5어란의 손이 닿지 않는 곳에 두세요."
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "크레칸데정5/8mg",
+      "times": 2,
+      "days": 60,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "크래칸데정6/8mg",
+       "check",
+       "크래칸데정6/8mg"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       60,
+       "check",
+       "60일"
+      ],
+      "amount": [
+       1.5,
+       "check",
+       "1.5정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "아나타정20밀리그램",
+      "times": 3,
+      "days": 14,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "아나타정20밀리그램",
+       "check",
+       "아나타정20밀리그램"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       14,
+       "check",
+       "14일"
+      ],
+      "amount": [
+       0.6,
+       "check",
+       "0.6점"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "마니신",
+      "times": 3,
+      "days": 5,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "마니선",
+       "check",
+       "마니선"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       6,
+       "check",
+       "6일"
+      ],
+      "amount": [
+       1.0,
+       "check",
+       "1포"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "유니페니돈정200mg(피르페니돈)",
+      "times": 2,
+      "days": 60,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "유니메니동정200mg(피르페니)",
+       "check",
+       "유니메니동정200mg(피르페니)"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       60,
+       "check",
+       "60일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05015_package_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05015_package_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05015_package_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05015_package_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05015_package_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05015_package_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 문전에 주의하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05015_package_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05015_package_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05015_package_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05016_two_column_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05016_two_column_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05016_two_column_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05016_two_column_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05016_two_column_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05016_two_column_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가방 챔플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린미 손이 넣지 않는 곳께 두버요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "아방 중성미 있으면 약세와 성의하세요"
+    },
+    {
+     "role": "name",
+     "gt": "로수엠젯정10/2.5mg(에제티미브,로수바스타틴)",
+     "pred": "로수엠젯정1이/2.5mg(에제티미브,로수바스타틴)"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "환산문비 억제제"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "줄릴 수 있으니 윤편에 주의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 액사께게 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "로수엠젯정10/2.5mg(에제티미브,로수바스타틴)",
+      "times": 3,
+      "days": 5,
+      "amount": "2"
+     },
+     "pred": {
+      "name": [
+       "로수엠젯정1이/2.5mg(에제티미브,로수바스타틴)",
+       "check",
+       "로수엠젯정1이/2.5mg(에제티미브,로수바스타틴)"
+      ],
+      "times": [
+       3,
+       "ok",
+       "2정씩 3회 5일분"
+      ],
+      "days": [
+       5,
+       "ok",
+       "2정씩 3회 5일분"
+      ],
+      "amount": [
+       2.0,
+       "ok",
+       "2정씩 3회 5일분"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05016_two_column_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "즐릴 수 있으니 운전에 주의하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05016_two_column_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05016_two_column_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 생일(실제 처영 약님)"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화를 돌는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "아원이 순의 넣지 3는 곳에 두세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 중상이 있으면 력시약 상의하세요."
+    },
+    {
+     "role": "name",
+     "gt": "로수엠젯정10/2.5mg(에제티미브,로수바스타틴)",
+     "pred": "로수엠넷정10/2.5mg(메제티미브,로수바스타틴)"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "유산분의 억제제"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸일 수 있5닉 운전에 주약하세요."
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "로수엠젯정10/2.5mg(에제티미브,로수바스타틴)",
+      "times": 3,
+      "days": 5,
+      "amount": "2"
+     },
+     "pred": {
+      "name": [
+       "로수엠넷정10/2.5mg(메제티미브,로수바스타틴)",
+       "check",
+       "로수엠넷정10/2.5mg(메제티미브,로수바스타틴)"
+      ],
+      "times": [
+       3,
+       "check",
+       "2정씩 3회 5일분"
+      ],
+      "days": [
+       5,
+       "check",
+       "2정씩 3회 5일분"
+      ],
+      "amount": [
+       2.0,
+       "check",
+       "2정씩 3회 5일분"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05017_reordered_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05017_reordered_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05017_reordered_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05017_reordered_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05017_reordered_table_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05017_reordered_table_blur.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05017_reordered_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "세균 감염 치료제",
+     "pred": "세군 감염 치료제"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05017_reordered_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05017_reordered_table_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05018_package_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05018_package_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05018_package_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05018_package_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05018_package_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05018_package_blur.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05018_package_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05018_package_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05018_package_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05019_two_column_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05019_two_column_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05019_two_column_perspective.jpg",
+   "wrong_lines": [
+    {
+     "role": "name",
+     "gt": "크라블로듀오시럽(아목시실린·클라불란산칼륨(7:1))",
+     "pred": "크라블로듀오시럽(아목시실린·클라불란산칼륨(7:1)"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "크라블로듀오시럽(아목시실린·클라불란산칼륨(7:1))",
+      "times": 3,
+      "days": 5,
+      "amount": "15"
+     },
+     "pred": {
+      "name": [
+       "크라블로듀오시럽(아목시실린·클라불란산칼륨(7:1)",
+       "check",
+       "크라블로듀오시럽(아목시실린·클라불란산칼륨(7:1)"
+      ],
+      "times": [
+       3,
+       "ok",
+       "15mL씩 3회 5일분"
+      ],
+      "days": [
+       5,
+       "ok",
+       "15mL씩 3회 5일분"
+      ],
+      "amount": [
+       15.0,
+       "ok",
+       "15mL씩 3회 5일분"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05019_two_column_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05019_two_column_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05019_two_column_blur.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05019_two_column_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05019_two_column_crumple.jpg",
+   "wrong_lines": [
+    {
+     "role": "name",
+     "gt": "크라블로듀오시럽(아목시실린·클라불란산칼륨(7:1))",
+     "pred": "크라블로듀오시럽(아목시실린·클라불란산칼륨(7:1)"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "크라블로듀오시럽(아목시실린·클라불란산칼륨(7:1))",
+      "times": 3,
+      "days": 5,
+      "amount": "15"
+     },
+     "pred": {
+      "name": [
+       "크라블로듀오시럽(아목시실린·클라불란산칼륨(7:1)",
+       "ok",
+       "크라블로듀오시럽(아목시실린·클라불란산칼륨(7:1)"
+      ],
+      "times": [
+       3,
+       "ok",
+       "15mL씩 3회 5일분"
+      ],
+      "days": [
+       5,
+       "ok",
+       "15mL씩 3회 5일분"
+      ],
+      "amount": [
+       15.0,
+       "ok",
+       "15mL씩 3회 5일분"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05019_two_column_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "출분한 물과 장께 복용작세요."
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해 실온에 보관하세요"
+    },
+    {
+     "role": "name",
+     "gt": "크라블로듀오시럽(아목시실린·클라불란산칼륨(7:1))",
+     "pred": "크라블로듀오시럽(아목시실린·클라불란산칼름(7:1)"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "위산분비 억제게"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴수 있요니 운전에 주과하세드"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "크라블로듀오시럽(아목시실린·클라불란산칼륨(7:1))",
+      "times": 3,
+      "days": 5,
+      "amount": "15"
+     },
+     "pred": {
+      "name": [
+       "크라블로듀오시럽(아목시실린·클라불란산칼름(7:1)",
+       "check",
+       "크라블로듀오시럽(아목시실린·클라불란산칼름(7:1)"
+      ],
+      "times": [
+       3,
+       "check",
+       "15mL씩 3회 5일분"
+      ],
+      "days": [
+       5,
+       "check",
+       "15mL씩 3회 5일분"
+      ],
+      "amount": [
+       15.0,
+       "check",
+       "15mL씩 3회 5일분"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05020_reordered_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05020_reordered_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05020_reordered_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05020_reordered_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05020_reordered_table_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플 (실제 서방 아님)"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05020_reordered_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "head",
+     "gt": "처방의약품의 명칭",
+     "pred": "처방의약품의 명침"
+    },
+    {
+     "role": "name",
+     "gt": "조인트콤비800정",
+     "pred": "조인트콩비800정"
+    },
+    {
+     "role": "name",
+     "gt": "데잘탄정16밀리그램",
+     "pred": "데질탄정16밀리그램"
+    },
+    {
+     "role": "etc",
+     "gt": "알레르기 증상 완화",
+     "pred": "일레르기 증상 완화"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "제표, 진통, 소명제"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "조인트콤비800정",
+      "times": 3,
+      "days": 3,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "조인트콩비800정",
+       "check",
+       "조인트콩비800정"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       3,
+       "check",
+       "3일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "데잘탄정16밀리그램",
+      "times": 3,
+      "days": 3,
+      "amount": "2"
+     },
+     "pred": {
+      "name": [
+       "데질탄정16밀리그램",
+       "check",
+       "데질탄정16밀리그램"
+      ],
+      "times": [
+       3,
+       "check",
+       "3회"
+      ],
+      "days": [
+       3,
+       "check",
+       "3일"
+      ],
+      "amount": [
+       2.0,
+       "check",
+       "2정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05020_reordered_table_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05020_reordered_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05020_reordered_table_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05021_package_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05021_package_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05021_package_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05021_package_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05021_package_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05021_package_blur.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05021_package_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05021_package_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05021_package_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05022_two_column_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05022_two_column_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05022_two_column_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05022_two_column_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05022_two_column_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05022_two_column_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 문전에 주의하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씹거나 부수지 않고 삼켜서 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "위산분비 역제제"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증삼이 있으면 약사와 상의하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 문전에 주의하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05022_two_column_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씹거나 부수지 말고 상켜서 복용하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05022_two_column_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05022_two_column_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05023_reordered_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05023_reordered_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05023_reordered_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05023_reordered_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05023_reordered_table_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "신화를 돕는 약"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05023_reordered_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화를 않는 약"
+    },
+    {
+     "role": "name",
+     "gt": "밤비시럽(밤부테롤염산염)",
+     "pred": "방비시럽(밤부테롤염산염)"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "할업을 낮추는 약"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "밤비시럽(밤부테롤염산염)",
+      "times": 2,
+      "days": 4,
+      "amount": "2.5"
+     },
+     "pred": {
+      "name": [
+       "방비시럽(밤부테롤염산염)",
+       "check",
+       "방비시럽(밤부테롤염산염)"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       4,
+       "check",
+       "4일"
+      ],
+      "amount": [
+       2.5,
+       "check",
+       "2.5mL"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05023_reordered_table_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05023_reordered_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05023_reordered_table_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05024_package_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05024_package_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05024_package_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05024_package_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05024_package_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05024_package_blur.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05024_package_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05024_package_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05024_package_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "일반의약품",
+     "pred": "일만의약물"
+    },
+    {
+     "role": "etc",
+     "gt": "용법·용량",
+     "pred": "용법-용량"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "-직사린신을 직해실번- 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이한 중일바 5으면 맥사와 실부하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "테스트용 가상 샘플 (실제 제품 아님)",
+     "pred": "베스토을 거상 번용 (일제 제용 약님)"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05025_two_column_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05025_two_column_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05025_two_column_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05025_two_column_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05025_two_column_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05025_two_column_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어전여 손이 닿지 않는 곳에 두세요."
+    },
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "짧거나 부수지 알고 성켜서 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "아성 증성이 있으면 약사와 성의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 역사에게 문의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05025_two_column_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05025_two_column_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05025_two_column_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "증분한 물과 향께 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충문한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 약시와 상의하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05026_reordered_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05026_reordered_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05026_reordered_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05026_reordered_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05026_reordered_table_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05026_reordered_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "• 어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "• 어린이 손이 닿지 않는 곳에 투세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05026_reordered_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "어지러움 완화",
+     "pred": "어지러용 완화"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05026_reordered_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05026_reordered_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트"
+    },
+    {
+     "role": "head",
+     "gt": "처방의약품의 명칭",
+     "pred": "처방의약품의 명점"
+    },
+    {
+     "role": "etc",
+     "gt": "알레르기 증상 완화",
+     "pred": "알레르기 증성 완화"
+    },
+    {
+     "role": "etc",
+     "gt": "• 이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "• 이상 증삼이 있으면 약사와 삼의하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "• 어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "• 어린이 손이 탕지 않는 곳에 두세요,"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05027_package_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05027_package_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05027_package_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05027_package_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05027_package_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05027_package_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "용법·용량",
+     "pred": "용법-용량"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05027_package_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05027_package_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05027_package_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해 실운에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸일 수 있요니 문전에 주의하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "테스트용 가상 샘플 (실제 제품 아님)",
+     "pred": "테스트용 가상 샘플 (실제 제용 아님)"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05028_two_column_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05028_two_column_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05028_two_column_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05028_two_column_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05028_two_column_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05028_two_column_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "* 테스트용 가상 생플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "어지러움 완화",
+     "pred": "어지리음 완화"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "예린미 손피 닿지 않는 곳께 두세요"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "헬압을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "쉽거나 투수지 말고 생하서 복정하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "어지러움 완화",
+     "pred": "어지터용 완화"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린미 손미 말지 않는 곳페 두세오"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전메 주의하세오"
+    },
+    {
+     "role": "name",
+     "gt": "메만빅정10mg",
+     "pred": "페만빅정10mg"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소파를 동는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직시광번을 피해 실에 보관하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 약하메게 문라하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "메만빅정10mg",
+      "times": 2,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "페만빅정10mg",
+       "check",
+       "페만빅정10mg"
+      ],
+      "times": [
+       2,
+       "ok",
+       "0.25정씩 2회 30일분"
+      ],
+      "days": [
+       30,
+       "ok",
+       "0.25정씩 2회 30일분"
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25정씩 2회 30일분"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05028_two_column_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해 실온에 보관하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05028_two_column_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05028_two_column_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운진에 주의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광산을 피해 실온에 보관하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05029_reordered_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05029_reordered_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05029_reordered_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05029_reordered_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05029_reordered_table_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05029_reordered_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 샘플 (실제 처방 아닙)"
+    },
+    {
+     "role": "head",
+     "gt": "처방의약품의 명칭",
+     "pred": "처방의약품의 명침"
+    },
+    {
+     "role": "head",
+     "gt": "1일투여횟수",
+     "pred": "1일두어횟수"
+    },
+    {
+     "role": "name",
+     "gt": "본비안플러스정",
+     "pred": "본비안플려스점"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해염, 진통, 소염제"
+    },
+    {
+     "role": "name",
+     "gt": "피나드론정",
+     "pred": "피나트론정"
+    },
+    {
+     "role": "etc",
+     "gt": "기침, 가래 완화",
+     "pred": "키침, 카래 원화"
+    },
+    {
+     "role": "name",
+     "gt": "디아미크롱서방정60mg(글리클라지드)",
+     "pred": "티아미크롭서방정60mg(글리클라지트)"
+    },
+    {
+     "role": "etc",
+     "gt": "알레르기 증상 완화",
+     "pred": "알레르키 증삼 원화"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이샴 증샴이 있으번 약사와 샴의하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "• 졸릴 수 있으니 문전에 주의하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 약사에케 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "본비안플러스정",
+      "times": 4,
+      "days": 7,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "본비안플려스점",
+       "check",
+       "본비안플려스점"
+      ],
+      "times": [
+       4,
+       "ok",
+       "4"
+      ],
+      "days": [
+       7,
+       "ok",
+       "7"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "피나드론정",
+      "times": 1,
+      "days": 7,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "피나트론정",
+       "check",
+       "피나트론정"
+      ],
+      "times": [
+       1,
+       "ok",
+       "1"
+      ],
+      "days": [
+       7,
+       "ok",
+       "7"
+      ],
+      "amount": [
+       1.5,
+       "ok",
+       "1.5"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "디아미크롱서방정60mg(글리클라지드)",
+      "times": 1,
+      "days": 7,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "티아미크롭서방정60mg(글리클라지트)",
+       "check",
+       "티아미크롭서방정60mg(글리클라지트)"
+      ],
+      "times": [
+       1,
+       "ok",
+       "1"
+      ],
+      "days": [
+       7,
+       "ok",
+       "7"
+      ],
+      "amount": [
+       1.0,
+       "check",
+       "1.00"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_05029_reordered_table_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05029_reordered_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_05029_reordered_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "김가상 님",
+     "pred": "갑가상 님"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "수 배스용용 가상 번용 (형제 제량 약님)"
+    },
+    {
+     "role": "head",
+     "gt": "처방의약품의 명칭",
+     "pred": ""
+    },
+    {
+     "role": "head",
+     "gt": "총투약일수",
+     "pred": "총주약일수"
+    },
+    {
+     "role": "head",
+     "gt": "1일투여횟수",
+     "pred": "1일투세요수"
+    },
+    {
+     "role": "head",
+     "gt": "1회투약량",
+     "pred": "1월부박원"
+    },
+    {
+     "role": "head",
+     "gt": "약효",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "본비안플러스정",
+     "pred": "본바만홀이스형"
+    },
+    {
+     "role": "days",
+     "gt": "7",
+     "pred": "2"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "이E.05, 609"
+    },
+    {
+     "role": "name",
+     "gt": "피나드론정",
+     "pred": "피니드콘정"
+    },
+    {
+     "role": "days",
+     "gt": "7",
+     "pred": "2"
+    },
+    {
+     "role": "times",
+     "gt": "1",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "기침, 가래 완화",
+     "pred": "이원, 정행 본회"
+    },
+    {
+     "role": "name",
+     "gt": "디아미크롱서방정60mg(글리클라지드)",
+     "pred": "디매의3총서방정60mg공리플라직드)"
+    },
+    {
+     "role": "amount",
+     "gt": "1.00",
+     "pred": "L.00"
+    },
+    {
+     "role": "etc",
+     "gt": "알레르기 증상 완화",
+     "pred": "문하로지 장성 동화"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "요용 공방의 요리면 맥시와 일의하명요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "테스트건강약국",
+     "pred": "테스트건감약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL,000-0000-0000"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "메한 부주에에 문이하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "본비안플러스정",
+      "times": 4,
+      "days": 7,
+      "amount": "1"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "피나드론정",
+      "times": 1,
+      "days": 7,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "피니드콘정",
+       "check",
+       "피니드콘정"
+      ],
+      "times": [
+       null,
+       "missing",
+       ""
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "디아미크롱서방정60mg(글리클라지드)",
+      "times": 1,
+      "days": 7,
+      "amount": "1"
+     },
+     "pred": null
+    }
+   ]
+  }
+ ]
+}

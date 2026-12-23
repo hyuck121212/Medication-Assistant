@@ -20,6 +20,11 @@ FONTS = {
         "gowundodum/GowunDodum-Regular.ttf", "dohyeon/DoHyeon-Regular.ttf",
         "ibmplexsanskr/IBMPlexSansKR-Regular.ttf", "ibmplexsanskr/IBMPlexSansKR-Bold.ttf",
     ],
+    "train2": [  # 6회차부터 글자 줄 만들기에 더한 글꼴
+        "notoserifkr/NotoSerifKR%5Bwght%5D.ttf", "songmyung/SongMyung-Regular.ttf", "sunflower/Sunflower-Medium.ttf", "orbit/Orbit-Regular.ttf",
+        "gothica1/GothicA1-Light.ttf", "gothica1/GothicA1-Bold.ttf", "nanumgothic/NanumGothic-ExtraBold.ttf", "nanummyeongjo/NanumMyeongjo-ExtraBold.ttf",
+        "ibmplexsanskr/IBMPlexSansKR-Light.ttf", "diphylleia/Diphylleia-Regular.ttf", "gugi/Gugi-Regular.ttf", "stylish/Stylish-Regular.ttf",
+    ],
     "val": ["gowunbatang/GowunBatang-Regular.ttf", "gowunbatang/GowunBatang-Bold.ttf"],
     "test": ["notosanskr/NotoSansKR%5Bwght%5D.ttf", "hahmlet/Hahmlet%5Bwght%5D.ttf"],
 }

@@ -13,13 +13,14 @@ def main():
     ap.add_argument("--name", required=True)
     ap.add_argument("--mix", default="0,0.3,0.5,0.7,0.85,1", help="쉼표로 여러 개. 체크포인트가 둘이면 0.2+0.1 처럼 적는다")
     ap.add_argument("--save", default="", help="마지막 조합을 이 이름의 체크포인트로 저장")
+    ap.add_argument("--real", default="real_dev", help="실제 사진 줄 묶음, 쉼표로 여러 개")
     ap.add_argument("--threads", type=int, default=8)
     a = ap.parse_args()
     torch.set_num_threads(a.threads)
     model = Rec().eval()
     base = {k: v.clone() for k, v in model.state_dict().items()}
     tuned = [torch.load(c, weights_only=True)["model"] for c in a.ckpt.split(",")]
-    val, real, rows = Crops("val", 2400), Crops("real_dev", 2400), []
+    val, real, rows = Crops("val", 2400), Crops(a.real, 2400), []
     for m in a.mix.split(","):
         ws = list(map(float, m.split("+")))
         model.load_state_dict({k: b + sum(w * (t[k] - b) for w, t in zip(ws, tuned)) if b.is_floating_point() else b for k, b in base.items()})

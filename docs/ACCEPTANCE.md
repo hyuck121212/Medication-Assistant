@@ -1,6 +1,6 @@
 # 완료 기준 점검표
 
-근거가 있는 항목만 PASS로 적었습니다. `api`는 `tests/test_api.py`(79개), `ocr`은 `tests/test_ocr.py`(24개), `e2e`는 `tests/e2e.py`(실제 브라우저와 실제 인식 모델, 19개 항목), `android`는 Gradle 빌드와 단위 시험입니다.
+근거가 있는 항목만 PASS로 적었습니다. `api`는 `tests/test_api.py`(79개), `ocr`은 `tests/test_ocr.py`(32개), `e2e`는 `tests/e2e.py`(실제 브라우저와 실제 인식 모델, 19개 항목), `android`는 Gradle 빌드와 단위 시험입니다.
 
 ## 화면과 앱 흐름
 

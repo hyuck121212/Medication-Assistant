@@ -153,3 +153,49 @@ def test_blurry_photo_is_reported():
     jpg = lambda im: cv2.imencode(".jpg", im)[1].tobytes()  # noqa: E731
     assert svc.read(jpg(img))["blurry"] is False
     assert svc.read(jpg(cv2.GaussianBlur(img, (0, 0), 6)))["blurry"] is True
+
+
+@needs_db
+@pytest.mark.parametrize("heads", [("약품명", "두약량", "회수", "충일수"), ("약출명/효능", "1회명", "1일환수", "총일수")])
+def test_blurred_headers_keep_their_columns(parse, heads):
+    m = parse(table([(NAMES[0], "1", "3", "5"), (NAMES[1], "0.5", "2", "7")], heads))["medications"]
+    assert [(x["amount"]["value"], x["times"]["value"], x["days"]["value"]) for x in m] == [(1, 3, 5), (0.5, 2, 7)]
+
+
+@needs_db
+def test_unreadable_header_uses_only_units_in_the_cell(parse):
+    r = parse(table([(NAMES[0], "1정", "3회", "5일"), (NAMES[1], "2정", "2회", "7일")], ("약품명", "%6", "횟수", "일수")))["medications"]
+    assert [x["amount"]["value"] for x in r] == [1, 2]
+    r = parse(table([(NAMES[0], "1", "3", "5"), (NAMES[1], "2", "2", "7")], ("약품명", "%6", "횟수", "일수")))["medications"]
+    assert all(x["amount"]["value"] is None for x in r)  # 단위도 제목도 없으면 비워 둔다
+
+
+@needs_db
+def test_blurred_unit_and_lost_decimal_point(parse):
+    m = parse(table([(NAMES[0], "1캠슐", "3회", "5일"), (NAMES[1], "05정", "2회", "7일")]))["medications"]
+    assert (m[0]["amount"]["value"], m[0]["amount"]["status"]) == (1, "check")
+    assert m[1]["amount"]["value"] is None
+
+
+@needs_db
+def test_receipt_prices_are_not_medicines(parse):
+    lines = table([(NAMES[0], "1", "3", "5"), (NAMES[1], "1", "2", "5")]) + [ln("약제비총액", 60, 330), ln("5,200원", 860, 330)]
+    assert len(parse(lines)["medications"]) == 2
+
+
+def test_blurry_photo_asks_about_everything():
+    from ocr.parse import ask_all, field
+    p = {"medications": [{"name": field("가", ok=True), "days": field(None), "unit": "정"}], "common": {"times": field(3, ok=True)}, "warnings": []}
+    ask_all(p, "사진이 흐려요")
+    assert (p["medications"][0]["name"]["status"], p["medications"][0]["days"]["status"], p["common"]["times"]["status"]) == ("check", "missing", "check")
+
+
+@needs_db
+def test_candidates_prefer_similar_shapes():
+    assert INDEX.search("타이레눌정500밀리그람", 1)[0]["name"].startswith("타이레놀정500")
+
+
+@needs_db
+def test_typo_inside_parentheses_is_flagged(parse):
+    rows = [("이바넬주(이반드론산나트름일수화물)", "1정", "3회", "5일"), ("이바넬주(이반드론산나트륨일수화물)", "1정", "3회", "5일")]
+    assert [m["name"]["status"] for m in parse(table(rows))["medications"]] == ["check", "ok"]

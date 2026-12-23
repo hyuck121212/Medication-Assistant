@@ -116,7 +116,7 @@ def summary(line: dict, fld: dict | None, times: list[float]) -> dict:
         for k in KEYS:
             out[f"{k}_acc"] = pct(fld[k]["ok"], fld[k]["n"])
         n = sum(fld[k]["n"] for k in KEYS)
-        out |= {"med_all_ok": pct(fld["all_ok"], fld["meds"]), "cand_top5": pct(fld["cand5"], fld["meds"]),
+        out |= {"med_all_ok": pct(fld["all_ok"], fld["meds"]), "cand_top1": pct(fld["cand1"], fld["meds"]), "cand_top5": pct(fld["cand5"], fld["meds"]),
                 "missing": pct(sum(fld[k]["missing"] for k in KEYS), n), "wrong_confirmed": pct(sum(fld[k]["confirmed_wrong"] for k in KEYS), n),
                 "check_rate": pct(sum(fld[k]["check"] for k in KEYS), n), "extra_meds": fld["extra"], "meds": fld["meds"]}
     if times:

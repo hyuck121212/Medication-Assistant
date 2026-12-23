@@ -1,0 +1,4729 @@
+{
+ "config": {
+  "data": "synthetic/test",
+  "engine": "onnx",
+  "det": null,
+  "rec": null,
+  "side": 1280,
+  "pre": "illumination",
+  "conditions": "",
+  "every": 1,
+  "limit": 0,
+  "name": "t1_new"
+ },
+ "images": 270,
+ "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+ "results": {
+  "all": {
+   "cer": 2.31,
+   "line_acc": 94.75,
+   "det_recall": 99.36,
+   "name_acc": 94.89,
+   "times_acc": 97.9,
+   "days_acc": 97.8,
+   "amount_acc": 97.7,
+   "med_all_ok": 94.59,
+   "cand_top1": 95.4,
+   "cand_top5": 98.2,
+   "missing": 2.03,
+   "wrong_confirmed": 0.0,
+   "check_rate": 12.54,
+   "extra_meds": 2,
+   "meds": 999,
+   "p50_s": 2.407,
+   "p95_s": 3.672
+  },
+  "cond:clean": {
+   "cer": 0.0,
+   "line_acc": 100.0,
+   "det_recall": 100.0,
+   "name_acc": 100.0,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 100.0,
+   "cand_top1": 97.3,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 5.41,
+   "extra_meds": 0,
+   "meds": 111,
+   "p50_s": 2.45,
+   "p95_s": 3.69
+  },
+  "layout:two_column": {
+   "cer": 2.41,
+   "line_acc": 94.14,
+   "det_recall": 99.34,
+   "name_acc": 95.17,
+   "times_acc": 98.55,
+   "days_acc": 98.55,
+   "amount_acc": 97.83,
+   "med_all_ok": 95.17,
+   "cand_top1": 93.72,
+   "cand_top5": 98.31,
+   "missing": 1.51,
+   "wrong_confirmed": 0.0,
+   "check_rate": 13.53,
+   "extra_meds": 0,
+   "meds": 414,
+   "p50_s": 3.048,
+   "p95_s": 3.885
+  },
+  "cond:rotate": {
+   "cer": 0.0,
+   "line_acc": 100.0,
+   "det_recall": 100.0,
+   "name_acc": 100.0,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 100.0,
+   "cand_top1": 97.3,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 5.86,
+   "extra_meds": 0,
+   "meds": 111,
+   "p50_s": 2.459,
+   "p95_s": 3.629
+  },
+  "cond:perspective": {
+   "cer": 0.0,
+   "line_acc": 100.0,
+   "det_recall": 100.0,
+   "name_acc": 100.0,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 100.0,
+   "cand_top1": 97.3,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 6.08,
+   "extra_meds": 0,
+   "meds": 111,
+   "p50_s": 2.303,
+   "p95_s": 3.551
+  },
+  "cond:shadow": {
+   "cer": 0.0,
+   "line_acc": 100.0,
+   "det_recall": 100.0,
+   "name_acc": 100.0,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 100.0,
+   "cand_top1": 97.3,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 5.86,
+   "extra_meds": 0,
+   "meds": 111,
+   "p50_s": 2.413,
+   "p95_s": 3.568
+  },
+  "cond:glare": {
+   "cer": 0.3,
+   "line_acc": 98.8,
+   "det_recall": 100.0,
+   "name_acc": 100.0,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 100.0,
+   "cand_top1": 97.3,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 6.31,
+   "extra_meds": 0,
+   "meds": 111,
+   "p50_s": 2.355,
+   "p95_s": 3.745
+  },
+  "cond:blur": {
+   "cer": 3.46,
+   "line_acc": 85.71,
+   "det_recall": 100.0,
+   "name_acc": 86.49,
+   "times_acc": 97.3,
+   "days_acc": 97.3,
+   "amount_acc": 97.3,
+   "med_all_ok": 85.59,
+   "cand_top1": 96.4,
+   "cand_top5": 99.1,
+   "missing": 2.25,
+   "wrong_confirmed": 0.0,
+   "check_rate": 47.97,
+   "extra_meds": 1,
+   "meds": 111,
+   "p50_s": 2.558,
+   "p95_s": 3.715
+  },
+  "cond:lowres": {
+   "cer": 0.53,
+   "line_acc": 95.86,
+   "det_recall": 100.0,
+   "name_acc": 99.1,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 99.1,
+   "cand_top1": 97.3,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 3.83,
+   "extra_meds": 0,
+   "meds": 111,
+   "p50_s": 2.355,
+   "p95_s": 3.49
+  },
+  "cond:crumple": {
+   "cer": 0.02,
+   "line_acc": 99.87,
+   "det_recall": 99.87,
+   "name_acc": 100.0,
+   "times_acc": 99.1,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 99.1,
+   "cand_top1": 97.3,
+   "cand_top5": 100.0,
+   "missing": 0.23,
+   "wrong_confirmed": 0.0,
+   "check_rate": 4.73,
+   "extra_meds": 0,
+   "meds": 111,
+   "p50_s": 2.5,
+   "p95_s": 3.492
+  },
+  "cond:mixed": {
+   "cer": 16.48,
+   "line_acc": 72.5,
+   "det_recall": 94.39,
+   "name_acc": 68.47,
+   "times_acc": 84.68,
+   "days_acc": 82.88,
+   "amount_acc": 81.98,
+   "med_all_ok": 67.57,
+   "cand_top1": 81.08,
+   "cand_top5": 84.68,
+   "missing": 15.77,
+   "wrong_confirmed": 0.0,
+   "check_rate": 26.8,
+   "extra_meds": 1,
+   "meds": 111,
+   "p50_s": 2.151,
+   "p95_s": 3.494
+  },
+  "layout:reordered_table": {
+   "cer": 2.44,
+   "line_acc": 94.91,
+   "det_recall": 99.28,
+   "name_acc": 93.74,
+   "times_acc": 96.97,
+   "days_acc": 96.77,
+   "amount_acc": 97.17,
+   "med_all_ok": 93.13,
+   "cand_top1": 95.96,
+   "cand_top5": 97.78,
+   "missing": 2.83,
+   "wrong_confirmed": 0.0,
+   "check_rate": 10.81,
+   "extra_meds": 2,
+   "meds": 495,
+   "p50_s": 2.895,
+   "p95_s": 3.55
+  },
+  "layout:package": {
+   "cer": 1.63,
+   "line_acc": 95.83,
+   "det_recall": 99.86,
+   "name_acc": 100.0,
+   "times_acc": 100.0,
+   "days_acc": 100.0,
+   "amount_acc": 100.0,
+   "med_all_ok": 100.0,
+   "cand_top1": 100.0,
+   "cand_top5": 100.0,
+   "missing": 0.0,
+   "wrong_confirmed": 0.0,
+   "check_rate": 17.5,
+   "extra_meds": 0,
+   "meds": 90,
+   "p50_s": 1.534,
+   "p95_s": 1.81
+  }
+ },
+ "details": [
+  {
+   "image": "test_00000_two_column_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00000_two_column_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00000_two_column_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00000_two_column_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00000_two_column_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00000_two_column_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열, 진통, 소업제"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해 실운에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해 실운에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 문전에 주의하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00000_two_column_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00000_two_column_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00000_two_column_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "조제일자 2026-10-24",
+     "pred": "조제0020-1525"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "•스6용 가정 생% (에 처방 50)"
+    },
+    {
+     "role": "name",
+     "gt": "한서파모티딘정20mg",
+     "pred": "한서파5티단정20mg"
+    },
+    {
+     "role": "etc",
+     "gt": "근육 이완제",
+     "pred": "2우 56게"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "클라진정500mg(클래리트로마이신)",
+     "pred": "졸라진정500mg(토래리트코파이의)"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "제조,책봉,48제"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "9E 일E 90005요"
+    },
+    {
+     "role": "name",
+     "gt": "로베돌정10mg",
+     "pred": "포해를정10mg"
+    },
+    {
+     "role": "etc",
+     "gt": "기침, 가래 완화",
+     "pred": "기침, 자해6청"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "지45월 지월 22에 오0542"
+    },
+    {
+     "role": "name",
+     "gt": "센티렉스실버어드밴스정",
+     "pred": "센티회스실바어드텐스정"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "0455월 -50 2803856E"
+    },
+    {
+     "role": "name",
+     "gt": "트라글립틴듀오정2.5/500mg",
+     "pred": "트라글월민등오정2.5/500mg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "한중황금작약탕혼합단미엑스산",
+     "pred": "천중향공작약방훈정문피엑스산"
+    },
+    {
+     "role": "usage",
+     "gt": "0.25포씩 2회 5일분",
+     "pred": "0.25포씩 2회 5일보"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "견본온누리약국",
+     "pred": "견본온누리역국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "1L,095-0999-0990"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": ""
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "한서파모티딘정20mg",
+      "times": 2,
+      "days": 5,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "한서파5티단정20mg",
+       "check",
+       "한서파5티단정20mg"
+      ],
+      "times": [
+       2,
+       "check",
+       "1.5정씩 2회 5일분"
+      ],
+      "days": [
+       5,
+       "check",
+       "1.5정씩 2회 5일분"
+      ],
+      "amount": [
+       1.5,
+       "check",
+       "1.5정씩 2회 5일분"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "클라진정500mg(클래리트로마이신)",
+      "times": 2,
+      "days": 5,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "졸라진정500mg(토래리트코파이의)",
+       "check",
+       "졸라진정500mg(토래리트코파이의)"
+      ],
+      "times": [
+       2,
+       "check",
+       "1정씩 2회 5일분"
+      ],
+      "days": [
+       5,
+       "check",
+       "1정씩 2회 5일분"
+      ],
+      "amount": [
+       1.0,
+       "check",
+       "1정씩 2회 5일분"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "로베돌정10mg",
+      "times": 2,
+      "days": 5,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "포해를정10mg",
+       "check",
+       "포해를정10mg"
+      ],
+      "times": [
+       2,
+       "check",
+       "1정씩 2회 5일분"
+      ],
+      "days": [
+       5,
+       "check",
+       "1정씩 2회 5일분"
+      ],
+      "amount": [
+       1.0,
+       "check",
+       "1정씩 2회 5일분"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "센티렉스실버어드밴스정",
+      "times": 2,
+      "days": 3,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "센티회스실바어드텐스정",
+       "check",
+       "센티회스실바어드텐스정"
+      ],
+      "times": [
+       2,
+       "check",
+       "0.25정씩 2회 3일분"
+      ],
+      "days": [
+       3,
+       "check",
+       "0.25정씩 2회 3일분"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정씩 2회 3일분"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "트라글립틴듀오정2.5/500mg",
+      "times": 2,
+      "days": 5,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "트라글월민등오정2.5/500mg",
+       "check",
+       "트라글월민등오정2.5/500mg"
+      ],
+      "times": [
+       2,
+       "check",
+       "0.25정씩 2회 5일분"
+      ],
+      "days": [
+       5,
+       "check",
+       "0.25정씩 2회 5일분"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정씩 2회 5일분"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "한중황금작약탕혼합단미엑스산",
+      "times": 2,
+      "days": 5,
+      "amount": "0.25"
+     },
+     "pred": null
+    }
+   ]
+  },
+  {
+   "image": "test_00001_reordered_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00001_reordered_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00001_reordered_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00001_reordered_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00001_reordered_table_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00001_reordered_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "콜레스테물을 낮추는 약"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00001_reordered_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "콜레스테톨을 낮추는 약"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00001_reordered_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00001_reordered_table_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00002_package_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00002_package_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00002_package_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00002_package_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00002_package_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00002_package_blur.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00002_package_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00002_package_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00002_package_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00003_two_column_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00003_two_column_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00003_two_column_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00003_two_column_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00003_two_column_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전에 주의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00003_two_column_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸일 수 있으니 운전에 주의하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 역사에게 문의하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00003_two_column_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전에 주의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해 실온에 보관하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00003_two_column_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00003_two_column_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00004_reordered_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00004_reordered_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00004_reordered_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00004_reordered_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00004_reordered_table_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00004_reordered_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "head",
+     "gt": "처방의약품의 명칭",
+     "pred": "처방의약물의 명침"
+    },
+    {
+     "role": "name",
+     "gt": "바스필린정300밀리그람",
+     "pred": "바스릴린정300밀리그람"
+    },
+    {
+     "role": "etc",
+     "gt": "세균 감염 치료제",
+     "pred": "세근 감명 치료제"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "클레스테용을 낮추는 맥"
+    },
+    {
+     "role": "etc",
+     "gt": "근육 이완제",
+     "pred": "근육 이번제"
+    },
+    {
+     "role": "etc",
+     "gt": "세균 감염 치료제",
+     "pred": "세군 감명 치료제"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소화를 않는 맥"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "위장운동 조실제"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "액은 액사에게 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "바스필린정300밀리그람",
+      "times": 2,
+      "days": 60,
+      "amount": "2"
+     },
+     "pred": {
+      "name": [
+       "바스릴린정300밀리그람",
+       "check",
+       "바스릴린정300밀리그람"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       60,
+       "check",
+       "60일"
+      ],
+      "amount": [
+       2.0,
+       "check",
+       "2정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_00004_reordered_table_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00004_reordered_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00004_reordered_table_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00005_package_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00005_package_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00005_package_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00005_package_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00005_package_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00005_package_blur.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00005_package_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00005_package_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00005_package_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "이한이 손이 낮지않는 곳에 두세요"
+    },
+    {
+     "role": "etc",
+     "gt": "• 이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "-이상 총상이 있으면 맥사와 성의하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "테스트용 가상 샘플 (실제 제품 아님)",
+     "pred": "베스조을 가상 방용 RB"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00006_two_column_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00006_two_column_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00006_two_column_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00006_two_column_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00006_two_column_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "세균 감염 치료제",
+     "pred": "세균 감염 치르제"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광간 을메 보관하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00006_two_column_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "알레르기 증상 완화",
+     "pred": "열레르기 증상 완화"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광산을 피해 실온에 보관하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00006_two_column_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해 실온에 보관하세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00006_two_column_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00006_two_column_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 메스으를 가용 배플 (실제 치방 아일)"
+    },
+    {
+     "role": "etc",
+     "gt": "알레르기 증상 완화",
+     "pred": "필메르가좋성 만화"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "이정의 용이 일지 맞는 온매 두용요."
+    },
+    {
+     "role": "etc",
+     "gt": "기침, 가래 완화",
+     "pred": "기침, 가해 관화"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "※일 수 필의니 올전에 주의하세요"
+    },
+    {
+     "role": "name",
+     "gt": "탐솔캡슐(탐스로신염산염)",
+     "pred": "탐솔캡슐(탕스로신엠산염)"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "공세스테용을 낮하는 액"
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "5일 수 있0시 유번에 주세하세요"
+    },
+    {
+     "role": "name",
+     "gt": "동인당알벤다졸정400mg",
+     "pred": "동연당알벤다출정400mg"
+    },
+    {
+     "role": "etc",
+     "gt": "세균 감염 치료제",
+     "pred": "세관 감명 직료제"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "정시광인을 0일 실인에 50정제400"
+    },
+    {
+     "role": "etc",
+     "gt": "가상약국",
+     "pred": "가상맥국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL 000-0000- E3"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "먹은 약사에에 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "탐솔캡슐(탐스로신염산염)",
+      "times": 1,
+      "days": 7,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "탐솔캡슐(탕스로신엠산염)",
+       "check",
+       "탐솔캡슐(탕스로신엠산염)"
+      ],
+      "times": [
+       1,
+       "check",
+       "0.25캡슐씩 1회 7일분"
+      ],
+      "days": [
+       7,
+       "check",
+       "0.25캡슐씩 1회 7일분"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25캡슐씩 1회 7일분"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "동인당알벤다졸정400mg",
+      "times": 3,
+      "days": 5,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "동연당알벤다출정400mg",
+       "check",
+       "동연당알벤다출정400mg"
+      ],
+      "times": [
+       3,
+       "check",
+       "0.25정씩 3회 5일분"
+      ],
+      "days": [
+       5,
+       "check",
+       "0.25정씩 3회 5일분"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정씩 3회 5일분"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_00007_reordered_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00007_reordered_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00007_reordered_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00007_reordered_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00007_reordered_table_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00007_reordered_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "조제일자 2026-06-16",
+     "pred": "조제밀파 2026-06-16"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가방 생플 (실제처방 따님)"
+    },
+    {
+     "role": "head",
+     "gt": "처방의약품의 명칭",
+     "pred": "처방의맥증의 평령"
+    },
+    {
+     "role": "head",
+     "gt": "총투약일수",
+     "pred": "총투맥필수"
+    },
+    {
+     "role": "head",
+     "gt": "1일투여횟수",
+     "pred": "T밀투피파슈"
+    },
+    {
+     "role": "head",
+     "gt": "1회투약량",
+     "pred": "1피투맥량"
+    },
+    {
+     "role": "head",
+     "gt": "약효",
+     "pred": "약호"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "질말을 낮주는 때"
+    },
+    {
+     "role": "name",
+     "gt": "유한메디카덱사메타손정",
+     "pred": "비텍사메타손평"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "위정온동 프절제"
+    },
+    {
+     "role": "name",
+     "gt": "뉴비그라정100mg",
+     "pred": "뉴비그래정100mg"
+    },
+    {
+     "role": "amount",
+     "gt": "1.00",
+     "pred": "1L00"
+    },
+    {
+     "role": "etc",
+     "gt": "기침, 가래 완화",
+     "pred": "기집, 과래 관과"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "· 필사광베을 피해 필온제 보관하세오"
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "- 졸릴 수 있의니 운전메 주믹하세오"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "맥은 맥하베게 문직하베오"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "모사톤정",
+      "times": 3,
+      "days": 14,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "모사톤정",
+       "check",
+       "모사톤정"
+      ],
+      "times": [
+       null,
+       "missing",
+       ""
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "유한메디카덱사메타손정",
+      "times": 1,
+      "days": 14,
+      "amount": "0.5"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "뉴비그라정100mg",
+      "times": 3,
+      "days": 14,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "뉴비그래정100mg",
+       "check",
+       "뉴비그래정100mg"
+      ],
+      "times": [
+       null,
+       "missing",
+       ""
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_00007_reordered_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "• 즐릴 수 있으니 운전에 주의하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00007_reordered_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00007_reordered_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "• 직사광산을 피해 실은에 보관하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00008_package_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00008_package_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00008_package_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00008_package_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00008_package_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00008_package_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "쉽거나 부수지 말고 삼켜서 복물하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00008_package_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00008_package_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00008_package_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "용법·용량",
+     "pred": "용법-용량"
+    },
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씹거나 부수지 알고 상켜서 높용하세요"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    },
+    {
+     "role": "etc",
+     "gt": "테스트용 가상 샘플 (실제 제품 아님)",
+     "pred": "1스트용 가상 생할 (실제 제용 아님)"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00009_two_column_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00009_two_column_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00009_two_column_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00009_two_column_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00009_two_column_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00009_two_column_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "조제일자 2026-02-15",
+     "pred": "조제일자 2026-0215"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 살플 (실제 처방 여님)"
+    },
+    {
+     "role": "name",
+     "gt": "딜라젠정12.5mg(카르베딜롤)",
+     "pred": "틸라젠정12.5mg(카르베딜롤)"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "유산분의 억제제"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광산을 확해 실운에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복문하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "역은 약사에게 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "딜라젠정12.5mg(카르베딜롤)",
+      "times": 3,
+      "days": 7,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "틸라젠정12.5mg(카르베딜롤)",
+       "check",
+       "틸라젠정12.5mg(카르베딜롤)"
+      ],
+      "times": [
+       3,
+       "check",
+       "1.5정씩 3회 7일분"
+      ],
+      "days": [
+       7,
+       "check",
+       "1.5정씩 3회 7일분"
+      ],
+      "amount": [
+       1.5,
+       "check",
+       "1.5정씩 3회 7일분"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_00009_two_column_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00009_two_column_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00009_two_column_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "name",
+     "gt": "딜라젠정12.5mg(카르베딜롤)",
+     "pred": "딜라젠정12.5mg(카르베딜몰)"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "딜라젠정12.5mg(카르베딜롤)",
+      "times": 3,
+      "days": 7,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "딜라젠정12.5mg(카르베딜몰)",
+       "check",
+       "딜라젠정12.5mg(카르베딜몰)"
+      ],
+      "times": [
+       3,
+       "check",
+       "1.5정씩 3회 7일분"
+      ],
+      "days": [
+       7,
+       "check",
+       "1.5정씩 3회 7일분"
+      ],
+      "amount": [
+       1.5,
+       "check",
+       "1.5정씩 3회 7일분"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_00010_reordered_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00010_reordered_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00010_reordered_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00010_reordered_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00010_reordered_table_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00010_reordered_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "head",
+     "gt": "처방의약품의 명칭",
+     "pred": "처발의약품의 명침"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "콜레스테몰을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "콜레스테몰을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "콜레스테물을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "세균 감염 치료제",
+     "pred": "세균 감업 치료제"
+    },
+    {
+     "role": "etc",
+     "gt": "어지러움 완화",
+     "pred": "어지려물 완화"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열, 진통, 소업제"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00010_reordered_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "콜레스테몰을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "콜레스테올을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "콜레스테몰을 낮추는 약"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00010_reordered_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00010_reordered_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "정샘플 님",
+     "pred": "정성플 님"
+    },
+    {
+     "role": "etc",
+     "gt": "조제일자 2026-06-16",
+     "pred": "E2 22 2-"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "9스트용 거정 영동 (에 2"
+    },
+    {
+     "role": "head",
+     "gt": "처방의약품의 명칭",
+     "pred": ""
+    },
+    {
+     "role": "head",
+     "gt": "총투약일수",
+     "pred": ""
+    },
+    {
+     "role": "head",
+     "gt": "1일투여횟수",
+     "pred": ""
+    },
+    {
+     "role": "head",
+     "gt": "1회투약량",
+     "pred": ""
+    },
+    {
+     "role": "head",
+     "gt": "약효",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "와이투아토로정10mg",
+     "pred": ""
+    },
+    {
+     "role": "days",
+     "gt": "7일",
+     "pred": "75"
+    },
+    {
+     "role": "times",
+     "gt": "3회",
+     "pred": "35"
+    },
+    {
+     "role": "amount",
+     "gt": "0.25정",
+     "pred": "0.2정"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "나누비아정50mg",
+     "pred": ""
+    },
+    {
+     "role": "times",
+     "gt": "3회",
+     "pred": "3R"
+    },
+    {
+     "role": "amount",
+     "gt": "0.25정",
+     "pred": "5.25정"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "바제칼디정",
+     "pred": ""
+    },
+    {
+     "role": "days",
+     "gt": "7일",
+     "pred": ""
+    },
+    {
+     "role": "times",
+     "gt": "3회",
+     "pred": "3"
+    },
+    {
+     "role": "amount",
+     "gt": "1정",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "바이엘아스피린정500mg",
+     "pred": ""
+    },
+    {
+     "role": "days",
+     "gt": "7일",
+     "pred": ""
+    },
+    {
+     "role": "times",
+     "gt": "3회",
+     "pred": "4"
+    },
+    {
+     "role": "amount",
+     "gt": "1정",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "세균 감염 치료제",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "레보실잔액",
+     "pred": ""
+    },
+    {
+     "role": "days",
+     "gt": "7일",
+     "pred": "온 RR R일"
+    },
+    {
+     "role": "times",
+     "gt": "3회",
+     "pred": "2일"
+    },
+    {
+     "role": "amount",
+     "gt": "10mL",
+     "pred": "om."
+    },
+    {
+     "role": "etc",
+     "gt": "어지러움 완화",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "쎄레노직캡슐100mg",
+     "pred": "3S00me"
+    },
+    {
+     "role": "days",
+     "gt": "7일",
+     "pred": ""
+    },
+    {
+     "role": "times",
+     "gt": "3회",
+     "pred": "23"
+    },
+    {
+     "role": "amount",
+     "gt": "0.5캡슐",
+     "pred": "2 505"
+    },
+    {
+     "role": "etc",
+     "gt": "기침, 가래 완화",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "프록스코정",
+     "pred": "E요스2정"
+    },
+    {
+     "role": "days",
+     "gt": "7일",
+     "pred": ""
+    },
+    {
+     "role": "times",
+     "gt": "3회",
+     "pred": "2"
+    },
+    {
+     "role": "amount",
+     "gt": "1.5정",
+     "pred": "1.5"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "5%"
+    },
+    {
+     "role": "etc",
+     "gt": "• 어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "6이 지 2: 2정 두42"
+    },
+    {
+     "role": "etc",
+     "gt": "• 충분한 물과 함께 복용하세요.",
+     "pred": "-의번 되자 형 542"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "1E 095-05-0050"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": ""
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "와이투아토로정10mg",
+      "times": 3,
+      "days": 7,
+      "amount": "0.25"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "나누비아정50mg",
+      "times": 3,
+      "days": 7,
+      "amount": "0.25"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "바제칼디정",
+      "times": 3,
+      "days": 7,
+      "amount": "1"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "바이엘아스피린정500mg",
+      "times": 3,
+      "days": 7,
+      "amount": "1"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "레보실잔액",
+      "times": 3,
+      "days": 7,
+      "amount": "10"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "쎄레노직캡슐100mg",
+      "times": 3,
+      "days": 7,
+      "amount": "0.5"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "프록스코정",
+      "times": 3,
+      "days": 7,
+      "amount": "1.5"
+     },
+     "pred": null
+    }
+   ]
+  },
+  {
+   "image": "test_00011_package_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00011_package_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00011_package_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00011_package_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00011_package_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00011_package_blur.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00011_package_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00011_package_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00011_package_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "알레르기 증상 완화",
+     "pred": "알레르가 증상 완화"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 중상이 않으면 역사와 상의하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "• 졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "• 출일 수 있요니 문전에 주의하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "테스트용 가상 샘플 (실제 제품 아님)",
+     "pred": "테스트용 가상 생플 (실제제용 이님)"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00012_two_column_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00012_two_column_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00012_two_column_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00012_two_column_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00012_two_column_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00012_two_column_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "쉽거나 부수지 물고 삼켜서 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 물지 않는 곳에 두세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00012_two_column_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00012_two_column_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00012_two_column_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "클레스테롤을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "초분한 물과 함께 복용하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00013_reordered_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00013_reordered_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00013_reordered_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00013_reordered_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00013_reordered_table_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00013_reordered_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 생플 (실제 처방 아님)"
+    },
+    {
+     "role": "name",
+     "gt": "루트렐레프주3.2mg",
+     "pred": "루트빌레프주3.2mg"
+    },
+    {
+     "role": "etc",
+     "gt": "알레르기 증상 완화",
+     "pred": "밀레르기 증상 만화"
+    },
+    {
+     "role": "name",
+     "gt": "심바롤정",
+     "pred": "심바물정"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "열업을 낮추는 맥"
+    },
+    {
+     "role": "etc",
+     "gt": "기침, 가래 완화",
+     "pred": "기침, 가래 관화"
+    },
+    {
+     "role": "etc",
+     "gt": "근육 이완제",
+     "pred": "근육 이원제"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "빛당을 낮추는 액"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "알립을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "씹거나 부수지 말고 상켜서 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 액사에게 문의하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "루트렐레프주3.2mg",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "루트빌레프주3.2mg",
+       "check",
+       "루트빌레프주3.2mg"
+      ],
+      "times": [
+       3,
+       "check",
+       "3"
+      ],
+      "days": [
+       4,
+       "check",
+       "4"
+      ],
+      "amount": [
+       1.0,
+       "check",
+       "1"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "심바롤정",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "심바물정",
+       "check",
+       "심바물정"
+      ],
+      "times": [
+       3,
+       "check",
+       "3"
+      ],
+      "days": [
+       4,
+       "check",
+       "4"
+      ],
+      "amount": [
+       1.0,
+       "check",
+       "1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_00013_reordered_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00013_reordered_table_crumple.jpg",
+   "wrong_lines": [
+    {
+     "role": "times",
+     "gt": "1",
+     "pred": ""
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "지미인산",
+      "times": 1,
+      "days": 30,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "지미인산",
+       "ok",
+       "지미인산"
+      ],
+      "times": [
+       null,
+       "missing",
+       ""
+      ],
+      "days": [
+       30,
+       "ok",
+       "30"
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_00013_reordered_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "head",
+     "gt": "처방의약품의 명칭",
+     "pred": "처방의약품의 명징"
+    },
+    {
+     "role": "name",
+     "gt": "루트렐레프주3.2mg",
+     "pred": "루트텔레프주3.2mg"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "루트렐레프주3.2mg",
+      "times": 3,
+      "days": 4,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "루트텔레프주3.2mg",
+       "check",
+       "루트텔레프주3.2mg"
+      ],
+      "times": [
+       3,
+       "ok",
+       "3"
+      ],
+      "days": [
+       4,
+       "ok",
+       "4"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_00014_package_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00014_package_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00014_package_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00014_package_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00014_package_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00014_package_blur.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00014_package_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00014_package_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00014_package_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "일반의약품",
+     "pred": "일번의약률"
+    },
+    {
+     "role": "etc",
+     "gt": "어지러움 완화",
+     "pred": "어지러울 완화"
+    },
+    {
+     "role": "etc",
+     "gt": "용법·용량",
+     "pred": "용법-용량"
+    },
+    {
+     "role": "etc",
+     "gt": "• 이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "의4오."
+    },
+    {
+     "role": "etc",
+     "gt": "• 어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "-이원이 은이동지 2 곳젝 주제요"
+    },
+    {
+     "role": "etc",
+     "gt": "테스트용 가상 샘플 (실제 제품 아님)",
+     "pred": "베스트용 가방 방출(방제 제중 약능)"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00015_two_column_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00015_two_column_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00015_two_column_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00015_two_column_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00015_two_column_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00015_two_column_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸일 수 있으니 운전에 주의하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00015_two_column_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00015_two_column_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00015_two_column_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸일 수 있으니 문전에 주의하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00016_reordered_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00016_reordered_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00016_reordered_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00016_reordered_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00016_reordered_table_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00016_reordered_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 개상 챔플 (실제처방 애님)"
+    },
+    {
+     "role": "head",
+     "gt": "처방의약품의 명칭",
+     "pred": "체방의맥증의 명정"
+    },
+    {
+     "role": "head",
+     "gt": "총투약일수",
+     "pred": "총투맥밀수"
+    },
+    {
+     "role": "head",
+     "gt": "1일투여횟수",
+     "pred": "1밀투예핑수"
+    },
+    {
+     "role": "head",
+     "gt": "1회투약량",
+     "pred": "1피투맥광"
+    },
+    {
+     "role": "head",
+     "gt": "약효",
+     "pred": "맥호"
+    },
+    {
+     "role": "etc",
+     "gt": "근육 이완제",
+     "pred": "근옥 때관제"
+    },
+    {
+     "role": "name",
+     "gt": "헤모잘플러스캡슐",
+     "pred": "헤모잘플레스캡슬"
+    },
+    {
+     "role": "amount",
+     "gt": "0.5캡슐",
+     "pred": "0.5캡슬"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "플레스테를을 낮추는 액"
+    },
+    {
+     "role": "name",
+     "gt": "바로콕스캡슐200mg(세레콕시브)",
+     "pred": "바로록스캡슬200mg(세레콕시브)"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "위보문레 액제제"
+    },
+    {
+     "role": "name",
+     "gt": "아미듀오시럽",
+     "pred": "아피듀오시랩"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소파를 동는 액"
+    },
+    {
+     "role": "name",
+     "gt": "올로벨라0.2에스디점안액",
+     "pred": "올로벨라0.2메스디팜안액"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "위반문비 액제제"
+    },
+    {
+     "role": "name",
+     "gt": "엑세라민에이정",
+     "pred": "멕세라민메이정"
+    },
+    {
+     "role": "amount",
+     "gt": "1정",
+     "pred": "1명"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "플레스페플을 낮추는 액"
+    },
+    {
+     "role": "etc",
+     "gt": "기침, 가래 완화",
+     "pred": "계품, 자래 판화"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "따생 증생때 있으면 맥세와 생의하세오."
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "졸릴 수 있으니 운전페 주의하세오."
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "액은 액하메게 문라하세오"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "헤모잘플러스캡슐",
+      "times": 2,
+      "days": 60,
+      "amount": "0.5"
+     },
+     "pred": {
+      "name": [
+       "헤모잘플레스캡슬",
+       "check",
+       "헤모잘플레스캡슬"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       60,
+       "ok",
+       "60일"
+      ],
+      "amount": [
+       0.5,
+       "check",
+       "0.5캡슬"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "바로콕스캡슐200mg(세레콕시브)",
+      "times": 2,
+      "days": 60,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "바로록스캡슬200mg(세레콕시브)",
+       "check",
+       "바로록스캡슬200mg(세레콕시브)"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       60,
+       "ok",
+       "60일"
+      ],
+      "amount": [
+       0.25,
+       "ok",
+       "0.25캡슐"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "아미듀오시럽",
+      "times": 2,
+      "days": 60,
+      "amount": "15"
+     },
+     "pred": {
+      "name": [
+       "아피듀오시랩",
+       "check",
+       "아피듀오시랩"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       60,
+       "ok",
+       "60일"
+      ],
+      "amount": [
+       15.0,
+       "ok",
+       "15mL"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "올로벨라0.2에스디점안액",
+      "times": 1,
+      "days": 5,
+      "amount": "10"
+     },
+     "pred": {
+      "name": [
+       "올로벨라0.2메스디팜안액",
+       "check",
+       "올로벨라0.2메스디팜안액"
+      ],
+      "times": [
+       1,
+       "ok",
+       "1회"
+      ],
+      "days": [
+       5,
+       "ok",
+       "5일"
+      ],
+      "amount": [
+       10.0,
+       "ok",
+       "10mL"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "엑세라민에이정",
+      "times": 2,
+      "days": 60,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "멕세라민메이정",
+       "check",
+       "멕세라민메이정"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       60,
+       "ok",
+       "60일"
+      ],
+      "amount": [
+       1.0,
+       "check",
+       "1명"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_00016_reordered_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "콜레스테볼을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "위산분비 역제제"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "콜레스테톨을 낮추는 약"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00016_reordered_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00016_reordered_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "head",
+     "gt": "처방의약품의 명칭",
+     "pred": "처방의약품의 명청"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "클레스테물을 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "바로콕스캡슐200mg(세레콕시브)",
+     "pred": "바로콕스캡슐200mg(세레록시브)"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "플레스테폴을 낮추는 약"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "바로콕스캡슐200mg(세레콕시브)",
+      "times": 2,
+      "days": 60,
+      "amount": "0.25"
+     },
+     "pred": {
+      "name": [
+       "바로콕스캡슐200mg(세레록시브)",
+       "check",
+       "바로콕스캡슐200mg(세레록시브)"
+      ],
+      "times": [
+       2,
+       "ok",
+       "2회"
+      ],
+      "days": [
+       60,
+       "ok",
+       "60일"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25캡슐"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_00017_package_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00017_package_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00017_package_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00017_package_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00017_package_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00017_package_blur.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00017_package_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00017_package_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00017_package_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00018_two_column_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00018_two_column_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00018_two_column_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00018_two_column_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00018_two_column_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00018_two_column_blur.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00018_two_column_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "콜레스테물을 낮추는 약"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00018_two_column_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00018_two_column_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "박예시 님",
+     "pred": "박에시 님"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "=테스로을카실 생플 (실체정9 이님)"
+    },
+    {
+     "role": "name",
+     "gt": "청계에르도스테인캡슐",
+     "pred": "성게에르토스테인랩슐"
+    },
+    {
+     "role": "usage",
+     "gt": "1캡슐씩 2회 5일분",
+     "pred": "1램슐씩 2회 5일분"
+    },
+    {
+     "role": "etc",
+     "gt": "세균 감염 치료제",
+     "pred": "세관 관원지보세"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "유콕스캡슐200mg",
+     "pred": "유족스램슐200mg"
+    },
+    {
+     "role": "usage",
+     "gt": "1캡슐씩 2회 5일분",
+     "pred": "1램슐씩 2회 5일분"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "태원, 민용, 소세제"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "용보린물리원께서용하세요."
+    },
+    {
+     "role": "name",
+     "gt": "가미탈정5mg",
+     "pred": "카미탈정5mg"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "플레스테플을 보추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "용보린물과원에하용하세요."
+    },
+    {
+     "role": "name",
+     "gt": "알파클로닉신리신정",
+     "pred": "얇바클로닉선리선정"
+    },
+    {
+     "role": "etc",
+     "gt": "소화를 돕는 약",
+     "pred": "소하를 플는약"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "하사플신을 의해 정용해보용하세요"
+    },
+    {
+     "role": "name",
+     "gt": "솔리안정200밀리그램",
+     "pred": "슐리안정200밀리크램"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "플레스테플을 넣우는의"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "이원의 손의용서분는 교에우세요"
+    },
+    {
+     "role": "etc",
+     "gt": "가상약국",
+     "pred": "카상약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "FBL 000-0000-0000"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "목은 바사에게 문하하세요"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "청계에르도스테인캡슐",
+      "times": 2,
+      "days": 5,
+      "amount": "1"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "유콕스캡슐200mg",
+      "times": 2,
+      "days": 5,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "유족스램슐200mg",
+       "check",
+       "유족스램슐200mg"
+      ],
+      "times": [
+       2,
+       "check",
+       "1램슐씩 2회 5일분"
+      ],
+      "days": [
+       5,
+       "check",
+       "1램슐씩 2회 5일분"
+      ],
+      "amount": [
+       0.25,
+       "check",
+       "0.25정씩 2회 5일분"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "가미탈정5mg",
+      "times": 2,
+      "days": 5,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "카미탈정5mg",
+       "check",
+       "카미탈정5mg"
+      ],
+      "times": [
+       2,
+       "check",
+       "1정씩 2회 5일분"
+      ],
+      "days": [
+       5,
+       "check",
+       "1정씩 2회 5일분"
+      ],
+      "amount": [
+       1.0,
+       "check",
+       "1정씩 2회 5일분"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "알파클로닉신리신정",
+      "times": 2,
+      "days": 5,
+      "amount": "0.25"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "솔리안정200밀리그램",
+      "times": 2,
+      "days": 5,
+      "amount": "1"
+     },
+     "pred": null
+    }
+   ]
+  },
+  {
+   "image": "test_00019_reordered_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00019_reordered_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00019_reordered_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00019_reordered_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00019_reordered_table_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00019_reordered_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "head",
+     "gt": "처방의약품의 명칭",
+     "pred": "처방의약품의 명침"
+    },
+    {
+     "role": "etc",
+     "gt": "근육 이완제",
+     "pred": "근육 이원제"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "혈담을 낮추는 약"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00019_reordered_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열, 진동, 소염제"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00019_reordered_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00019_reordered_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "한모의 님",
+     "pred": "한오의 님"
+    },
+    {
+     "role": "etc",
+     "gt": "조제일자 2026-05-15",
+     "pred": "3개일자 2026-05-15"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "* 테스트용 지용 제 (20 자방 왕니)"
+    },
+    {
+     "role": "head",
+     "gt": "처방의약품의 명칭",
+     "pred": "체방의아중의 명정"
+    },
+    {
+     "role": "head",
+     "gt": "총투약일수",
+     "pred": "54억일4"
+    },
+    {
+     "role": "head",
+     "gt": "1일투여횟수",
+     "pred": "1일50g4"
+    },
+    {
+     "role": "head",
+     "gt": "1회투약량",
+     "pred": "1회5약원"
+    },
+    {
+     "role": "head",
+     "gt": "약효",
+     "pred": "92"
+    },
+    {
+     "role": "name",
+     "gt": "리페리달정0.5mg(리스페리돈)",
+     "pred": "리페리달정0.5mg(리스페리터)"
+    },
+    {
+     "role": "etc",
+     "gt": "근육 이완제",
+     "pred": "3옥9에"
+    },
+    {
+     "role": "name",
+     "gt": "잘토맥정(잘토프로펜))",
+     "pred": "줄토백정(장토조로제)"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "아이월드택사엑스산",
+     "pred": "아이일드백사의스준"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "33-"
+    },
+    {
+     "role": "name",
+     "gt": "현대에르도스테인캡슐",
+     "pred": "한대메테도스의인센슐"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "9E,패통,40"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사5선을 피해일6에 전하세2"
+    },
+    {
+     "role": "etc",
+     "gt": "• 충분한 물과 함께 복용하세요.",
+     "pred": "-중만 일주868542"
+    },
+    {
+     "role": "etc",
+     "gt": "샘플종로약국",
+     "pred": "생플종로약국"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "TEL698-0090-0590"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": "약은 약사에게 원의하세2"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "리페리달정0.5mg(리스페리돈)",
+      "times": 3,
+      "days": 10,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "리페리달정0.5mg(리스페리터)",
+       "check",
+       "리페리달정0.5mg(리스페리터)"
+      ],
+      "times": [
+       null,
+       "missing",
+       ""
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "잘토맥정(잘토프로펜))",
+      "times": 3,
+      "days": 10,
+      "amount": "2"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "아이월드택사엑스산",
+      "times": 3,
+      "days": 10,
+      "amount": "1"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "현대에르도스테인캡슐",
+      "times": 3,
+      "days": 10,
+      "amount": "1.5"
+     },
+     "pred": null
+    }
+   ]
+  },
+  {
+   "image": "test_00020_package_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00020_package_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00020_package_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00020_package_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00020_package_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00020_package_blur.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00020_package_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00020_package_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00020_package_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "일반의약품",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "철당을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "용법·용량",
+     "pred": "용법,용량"
+    },
+    {
+     "role": "etc",
+     "gt": "• 직사광선을 피해 실온에 보관하세요.",
+     "pred": "•직서용성을 카해 상용에 보관하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "졸릴 수 있으니 운전에 주의하세요.",
+     "pred": "총일 수 있요서 용선에 주사하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "테스트용 가상 샘플 (실제 제품 아님)",
+     "pred": "테스트용 가용 생플 (실에 세통 아4)"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00021_two_column_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00021_two_column_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00021_two_column_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00021_two_column_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00021_two_column_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00021_two_column_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "위산분비 역제제"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "콜레스테몰을 낮추는 약"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00021_two_column_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00021_two_column_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00021_two_column_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함에 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "콜레스테를을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 몸과 함께 복용하세요."
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "행압을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": "이상 증상이 있으면 역사와 상의하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00022_reordered_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00022_reordered_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00022_reordered_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00022_reordered_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00022_reordered_table_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00022_reordered_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "head",
+     "gt": "처방의약품의 명칭",
+     "pred": "처방의약품의 명청"
+    },
+    {
+     "role": "name",
+     "gt": "세레코원캡슐200mg(세레콕시브)",
+     "pred": "세레코원캡슐200mg(세레록시브)"
+    },
+    {
+     "role": "etc",
+     "gt": "어지러움 완화",
+     "pred": "어지리움 완화"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "클레스테볼을 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "스틸녹스CR정12.5mg(졸피뎀타르타르산염)",
+     "pred": "스틸녹스CR정12.5mg(졸피덤타르타르산염)"
+    },
+    {
+     "role": "name",
+     "gt": "리바셀론캡슐4.5mg",
+     "pred": "리바셀본캡슐4.5mg"
+    },
+    {
+     "role": "etc",
+     "gt": "혈압을 낮추는 약",
+     "pred": "혈입을 낮추는 약"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "세레코원캡슐200mg(세레콕시브)",
+      "times": 1,
+      "days": 14,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "세레코원캡슐200mg(세레록시브)",
+       "check",
+       "세레코원캡슐200mg(세레록시브)"
+      ],
+      "times": [
+       1,
+       "check",
+       "1"
+      ],
+      "days": [
+       14,
+       "check",
+       "14"
+      ],
+      "amount": [
+       1.5,
+       "check",
+       "1.5"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "스틸녹스CR정12.5mg(졸피뎀타르타르산염)",
+      "times": 4,
+      "days": 3,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "스틸녹스CR정12.5mg(졸피덤타르타르산염)",
+       "check",
+       "스틸녹스CR정12.5mg(졸피덤타르타르산염)"
+      ],
+      "times": [
+       4,
+       "check",
+       "4"
+      ],
+      "days": [
+       3,
+       "check",
+       "3"
+      ],
+      "amount": [
+       1.0,
+       "check",
+       "1.0"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "리바셀론캡슐4.5mg",
+      "times": 3,
+      "days": 3,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "리바셀본캡슐4.5mg",
+       "check",
+       "리바셀본캡슐4.5mg"
+      ],
+      "times": [
+       3,
+       "check",
+       "3"
+      ],
+      "days": [
+       3,
+       "check",
+       "3"
+      ],
+      "amount": [
+       1.5,
+       "check",
+       "1.5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_00022_reordered_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "name",
+     "gt": "스틸녹스CR정12.5mg(졸피뎀타르타르산염)",
+     "pred": "스틸녹스CR정12.5mg(졸피템타르타르산염)"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "스틸녹스CR정12.5mg(졸피뎀타르타르산염)",
+      "times": 4,
+      "days": 3,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "스틸녹스CR정12.5mg(졸피템타르타르산염)",
+       "check",
+       "스틸녹스CR정12.5mg(졸피템타르타르산염)"
+      ],
+      "times": [
+       4,
+       "ok",
+       "4"
+      ],
+      "days": [
+       3,
+       "ok",
+       "3"
+      ],
+      "amount": [
+       1.0,
+       "ok",
+       "1.0"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_00022_reordered_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00022_reordered_table_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "name",
+     "gt": "세레코원캡슐200mg(세레콕시브)",
+     "pred": "세레코원캡슐200mg(세레록시브)"
+    },
+    {
+     "role": "etc",
+     "gt": "어지러움 완화",
+     "pred": "어지려움 완화"
+    },
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "클레스테홀을 낮추는 약"
+    },
+    {
+     "role": "name",
+     "gt": "스틸녹스CR정12.5mg(졸피뎀타르타르산염)",
+     "pred": "스틸녹스CR정12.5mg(졸피엠타르타르산염)"
+    },
+    {
+     "role": "name",
+     "gt": "리바셀론캡슐4.5mg",
+     "pred": "리바셀몬캡슐4.5mg"
+    },
+    {
+     "role": "days",
+     "gt": "3",
+     "pred": ""
+    },
+    {
+     "role": "days",
+     "gt": "4",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해열, 친통, 소염제"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "세레코원캡슐200mg(세레콕시브)",
+      "times": 1,
+      "days": 14,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "세레코원캡슐200mg(세레록시브)",
+       "check",
+       "세레코원캡슐200mg(세레록시브)"
+      ],
+      "times": [
+       1,
+       "check",
+       "1"
+      ],
+      "days": [
+       14,
+       "check",
+       "14"
+      ],
+      "amount": [
+       1.5,
+       "check",
+       "1.5"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "스틸녹스CR정12.5mg(졸피뎀타르타르산염)",
+      "times": 4,
+      "days": 3,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "스틸녹스CR정12.5mg(졸피엠타르타르산염)",
+       "check",
+       "스틸녹스CR정12.5mg(졸피엠타르타르산염)"
+      ],
+      "times": [
+       4,
+       "check",
+       "4"
+      ],
+      "days": [
+       3,
+       "check",
+       "3"
+      ],
+      "amount": [
+       1.0,
+       "check",
+       "1.0"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "리바셀론캡슐4.5mg",
+      "times": 3,
+      "days": 3,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "리바셀몬캡슐4.5mg",
+       "check",
+       "리바셀몬캡슐4.5mg"
+      ],
+      "times": [
+       3,
+       "check",
+       "3"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       1.5,
+       "check",
+       "1.5"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "페라스텔원샷액(과아세트산액)",
+      "times": 3,
+      "days": 4,
+      "amount": "5"
+     },
+     "pred": {
+      "name": [
+       "페라스텔원샷액(과아세트산액)",
+       "check",
+       "페라스텔원샷액(과아세트산액)"
+      ],
+      "times": [
+       3,
+       "check",
+       "3"
+      ],
+      "days": [
+       null,
+       "missing",
+       ""
+      ],
+      "amount": [
+       5.0,
+       "check",
+       "5.00"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_00023_package_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00023_package_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00023_package_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00023_package_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00023_package_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00023_package_blur.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00023_package_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00023_package_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00023_package_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": "직사광선을 피해 실온에 로간"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00024_two_column_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00024_two_column_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00024_two_column_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00024_two_column_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00024_two_column_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00024_two_column_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "콜레스테롤을 낮추는 약",
+     "pred": "콜레스테돌을 낮추는 약"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00024_two_column_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00024_two_column_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00024_two_column_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": "충분한 물과 함께 복용기"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00025_reordered_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00025_reordered_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00025_reordered_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00025_reordered_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00025_reordered_table_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "위산문비 억제제"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해플 진통, 소염제"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "험탕을 낮추는 약"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00025_reordered_table_blur.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00025_reordered_table_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해역, 진통, 소염제"
+    },
+    {
+     "role": "etc",
+     "gt": "혈당을 낮추는 약",
+     "pred": "협담을 낮추는 약"
+    },
+    {
+     "role": "etc",
+     "gt": "해열, 진통, 소염제",
+     "pred": "해업, 진통,소염제"
+    },
+    {
+     "role": "etc",
+     "gt": "• 충분한 물과 함께 복용하세요.",
+     "pred": "• 중분한 울과 함께 복용하세요."
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00025_reordered_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00025_reordered_table_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00026_package_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00026_package_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00026_package_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00026_package_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00026_package_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00026_package_blur.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00026_package_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00026_package_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00026_package_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00027_two_column_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00027_two_column_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00027_two_column_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00027_two_column_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00027_two_column_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00027_two_column_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": "위산문비 억제제"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00027_two_column_lowres.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "• 테스트용 가상 샘플 (실제 처방 아님)"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "어린이 손이 닿지 않는 곳에 두세요"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00027_two_column_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00027_two_column_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "조제일자 2026-01-01",
+     "pred": "5일지 92028-6-0"
+    },
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "을 기  (4F5)"
+    },
+    {
+     "role": "name",
+     "gt": "니라벤캡슐",
+     "pred": "니라벨캡슐"
+    },
+    {
+     "role": "usage",
+     "gt": "1캡슐씩 3회 7일분",
+     "pred": "1캡술씩 3회7일분"
+    },
+    {
+     "role": "etc",
+     "gt": "기침, 가래 완화",
+     "pred": "기용,기에하화"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "훼로바프리미엄캡슐",
+     "pred": "보바프서비엄슐"
+    },
+    {
+     "role": "usage",
+     "gt": "2캡슐씩 1회 3일분",
+     "pred": "2램술씩 1회 3일분"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "이상 증상이 있으면 약사와 상의하세요.",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "에제심바정10/10밀리그램",
+     "pred": "에제심비정10/10일리그램"
+    },
+    {
+     "role": "etc",
+     "gt": "알레르기 증상 완화",
+     "pred": ""
+    },
+    {
+     "role": "etc",
+     "gt": "충분한 물과 함께 복용하세요.",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "징코리프정80mg",
+     "pred": "정코리프정80mg"
+    },
+    {
+     "role": "usage",
+     "gt": "1.5정씩 3회 7일분",
+     "pred": "1.6정씩 3회 7일분"
+    },
+    {
+     "role": "etc",
+     "gt": "어지러움 완화",
+     "pred": "이기사을 광화"
+    },
+    {
+     "role": "etc",
+     "gt": "직사광선을 피해 실온에 보관하세요.",
+     "pred": ""
+    },
+    {
+     "role": "name",
+     "gt": "몬테루칸속붕해정5mg",
+     "pred": "문세후칸속형해성5mg"
+    },
+    {
+     "role": "etc",
+     "gt": "위산분비 억제제",
+     "pred": " 이세세"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "의4성 일사30 3에 940"
+    },
+    {
+     "role": "etc",
+     "gt": "테스트건강약국",
+     "pred": "테스트건람약력"
+    },
+    {
+     "role": "etc",
+     "gt": "TEL 000-0000-0000",
+     "pred": "18.600:0066-0009"
+    },
+    {
+     "role": "etc",
+     "gt": "약은 약사에게 문의하세요",
+     "pred": ""
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "니라벤캡슐",
+      "times": 3,
+      "days": 7,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "니라벨캡슐",
+       "check",
+       "니라벨캡슐"
+      ],
+      "times": [
+       3,
+       "check",
+       "1캡술씩 3회7일분"
+      ],
+      "days": [
+       7,
+       "check",
+       "1캡술씩 3회7일분"
+      ],
+      "amount": [
+       null,
+       "missing",
+       ""
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "훼로바프리미엄캡슐",
+      "times": 1,
+      "days": 3,
+      "amount": "2"
+     },
+     "pred": null
+    },
+    {
+     "gt": {
+      "name": "에제심바정10/10밀리그램",
+      "times": 3,
+      "days": 7,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "에제심비정10/10일리그램",
+       "check",
+       "에제심비정10/10일리그램"
+      ],
+      "times": [
+       3,
+       "check",
+       "1.5정씩 3회 7일분"
+      ],
+      "days": [
+       7,
+       "check",
+       "1.5정씩 3회 7일분"
+      ],
+      "amount": [
+       1.5,
+       "check",
+       "1.5정씩 3회 7일분"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "징코리프정80mg",
+      "times": 3,
+      "days": 7,
+      "amount": "1.5"
+     },
+     "pred": {
+      "name": [
+       "정코리프정80mg",
+       "check",
+       "정코리프정80mg"
+      ],
+      "times": [
+       3,
+       "check",
+       "1.6정씩 3회 7일분"
+      ],
+      "days": [
+       7,
+       "check",
+       "1.6정씩 3회 7일분"
+      ],
+      "amount": [
+       1.6,
+       "check",
+       "1.6정씩 3회 7일분"
+      ]
+     }
+    },
+    {
+     "gt": {
+      "name": "몬테루칸속붕해정5mg",
+      "times": 3,
+      "days": 7,
+      "amount": "1"
+     },
+     "pred": null
+    }
+   ]
+  },
+  {
+   "image": "test_00028_reordered_table_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00028_reordered_table_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00028_reordered_table_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00028_reordered_table_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00028_reordered_table_glare.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "※ 테스트용 가상 샘플 (실제 처방 아님)",
+     "pred": "※ 테스트용 가상 를 (인비 처방 아님)"
+    },
+    {
+     "role": "head",
+     "gt": "처방의약품의 명칭",
+     "pred": "처방의약품의 명정"
+    }
+   ],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00028_reordered_table_blur.jpg",
+   "wrong_lines": [
+    {
+     "role": "name",
+     "gt": "영풍아톨민정",
+     "pred": "영풍아돌민정"
+    },
+    {
+     "role": "etc",
+     "gt": "위장운동 조절제",
+     "pred": "위장운동 조질제"
+    }
+   ],
+   "bad_fields": [
+    {
+     "gt": {
+      "name": "영풍아톨민정",
+      "times": 2,
+      "days": 7,
+      "amount": "1"
+     },
+     "pred": {
+      "name": [
+       "영풍아돌민정",
+       "check",
+       "영풍아돌민정"
+      ],
+      "times": [
+       2,
+       "check",
+       "2회"
+      ],
+      "days": [
+       7,
+       "check",
+       "7일"
+      ],
+      "amount": [
+       1.0,
+       "check",
+       "1정"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "image": "test_00028_reordered_table_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00028_reordered_table_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00028_reordered_table_mixed.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00029_package_clean.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00029_package_rotate.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00029_package_perspective.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00029_package_shadow.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00029_package_glare.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00029_package_blur.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00029_package_lowres.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00029_package_crumple.jpg",
+   "wrong_lines": [],
+   "bad_fields": []
+  },
+  {
+   "image": "test_00029_package_mixed.jpg",
+   "wrong_lines": [
+    {
+     "role": "etc",
+     "gt": "용법·용량",
+     "pred": "용법-용량"
+    },
+    {
+     "role": "usage",
+     "gt": "성인 1회 0.25정, 1일 1회 복용",
+     "pred": "성연 1회 0.25정, 1일 1회 복용"
+    },
+    {
+     "role": "etc",
+     "gt": "어린이 손이 닿지 않는 곳에 두세요.",
+     "pred": "여렵의 손이 닿지 않는 곳에 두의"
+    },
+    {
+     "role": "etc",
+     "gt": "씹거나 부수지 말고 삼켜서 복용하세요.",
+     "pred": "없거나 부수지 알고 삼켜서 목분이내드"
+    },
+    {
+     "role": "etc",
+     "gt": "테스트용 가상 샘플 (실제 제품 아님)",
+     "pred": "테스트용 가상 생플 (실제 제중 아님)"
+    }
+   ],
+   "bad_fields": []
+  }
+ ]
+}

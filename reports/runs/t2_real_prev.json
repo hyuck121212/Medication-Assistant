@@ -1,0 +1,46 @@
+{
+ "config": {
+  "data": "real/test2",
+  "engine": "onnx",
+  "det": null,
+  "rec": null,
+  "side": 1280,
+  "pre": "illumination",
+  "conditions": "",
+  "every": 1,
+  "limit": 0,
+  "name": "t2_real_prev"
+ },
+ "images": 4,
+ "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+ "results": {
+  "all": {
+   "cer": 15.7,
+   "line_acc": 36.21,
+   "det_recall": 93.1,
+   "p50_s": 3.757,
+   "p95_s": 4.011
+  },
+  "cond:real": {
+   "cer": 15.7,
+   "line_acc": 36.21,
+   "det_recall": 93.1,
+   "p50_s": 3.757,
+   "p95_s": 4.011
+  },
+  "layout:receipt": {
+   "cer": 16.15,
+   "line_acc": 42.11,
+   "det_recall": 89.47,
+   "p50_s": 3.757,
+   "p95_s": 3.81
+  },
+  "layout:product_label": {
+   "cer": 15.27,
+   "line_acc": 25.0,
+   "det_recall": 100.0,
+   "p50_s": 3.802,
+   "p95_s": 4.021
+  }
+ }
+}

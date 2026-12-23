@@ -58,7 +58,7 @@ def crop_quad(img: np.ndarray, quad: np.ndarray) -> np.ndarray:
 
 
 class Detector:
-    def __init__(self, path: Path, side: int = 1280, thresh=0.3, box_thresh=0.55, unclip=1.6):
+    def __init__(self, path: Path, side: int = 1280, thresh=0.4, box_thresh=0.4, unclip=1.6):
         self.s, self.side, self.thresh, self.box_thresh, self.unclip = session(path), side, thresh, box_thresh, unclip
 
     def __call__(self, img: np.ndarray) -> list[np.ndarray]:
